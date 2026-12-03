@@ -1,0 +1,6047 @@
+[
+  {
+    "id": "mat1",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "15 sayısının 2 fazlasının 3 eksiği kaçtır?",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "15 + 2 = 17, 17 - 3 = 14."
+  },
+  {
+    "id": "mat2",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "5x = 45 ise x kaçtır?",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "11"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Her iki tarafı 5'e bölersek x = 9 bulunur."
+  },
+  {
+    "id": "mat3",
+    "subject": "Matematik",
+    "topic": "Geometri",
+    "text": "Kısa kenarı 5 cm, uzun kenarı 8 cm olan dikdörtgenin çevresi kaç cm'dir?",
+    "options": [
+      "13",
+      "26",
+      "40",
+      "56"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Çevre = 2 · (5 + 8) = 2 · 13 = 26 cm."
+  },
+  {
+    "id": "mat4",
+    "subject": "Matematik",
+    "topic": "Fonksiyonlar",
+    "text": "f(x) = 2x + 3 ise f(4) kaçtır?",
+    "options": [
+      "8",
+      "10",
+      "11",
+      "14"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "f(4) = 2 · 4 + 3 = 11."
+  },
+  {
+    "id": "mat5",
+    "subject": "Matematik",
+    "topic": "Olasılık ve İstatistik",
+    "text": "Bir torbada 3 kırmızı, 5 mavi bilye vardır. Rastgele çekilen bir bilyenin mavi olma olasılığı kaçtır?",
+    "options": [
+      "3/8",
+      "5/8",
+      "1/2",
+      "3/5"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Toplam 8 bilye, mavi 5 tanedir. Olasılık 5/8'dir."
+  },
+  {
+    "id": "mat6",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "3/4 kesrinin ondalık gösterimi nedir?",
+    "options": [
+      "0,75",
+      "0,375",
+      "0,34",
+      "0,8"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "3 ÷ 4 = 0,75'tir."
+  },
+  {
+    "id": "mat7",
+    "subject": "Matematik",
+    "topic": "Problemler",
+    "text": "Bir sayının %20'si 40 ise bu sayı kaçtır?",
+    "options": [
+      "80",
+      "160",
+      "200",
+      "400"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Sayıya x dersek x · 20/100 = 40, x = 200."
+  },
+  {
+    "id": "tur1",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Yazım Kuralları",
+    "text": "Aşağıdaki sözcüklerden hangisinin yazımı yanlıştır?",
+    "options": [
+      "yalnız",
+      "yada",
+      "şiir",
+      "mavi"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "\"ya da\" bağlacı ayrı yazılır; \"yada\" yazımı yanlıştır."
+  },
+  {
+    "id": "tur2",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Sözcükte Anlam",
+    "text": "\"Küçük\" sözcüğünün zıt (karşıt) anlamlısı hangisidir?",
+    "options": [
+      "Ufak",
+      "Geniş",
+      "Büyük",
+      "Kısa"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "\"Küçük\" sözcüğünün zıt anlamlısı \"büyük\"tür."
+  },
+  {
+    "id": "tur3",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Paragrafta Anlam",
+    "text": "Bir paragrafın ana düşüncesi nerede aranır?",
+    "options": [
+      "Sadece ilk cümlede",
+      "Sadece son cümlede",
+      "Paragrafın bütününde",
+      "Yalnızca başlığında"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Ana düşünce, parçanın tamamından çıkarılan temel yargıdır."
+  },
+  {
+    "id": "tur4",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Yazım Kuralları",
+    "text": "\"da/de\" bağlacının yazımı hangi cümlede doğrudur?",
+    "options": [
+      "Ben de geleceğim.",
+      "Bende geleceğim.",
+      "Sende mi okula gideceksin?",
+      "Annemde bu filmi izledi."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Bağlaç olan \"de\" ayrı yazılır: \"Ben de geleceğim.\" Diğer cümlelerde bağlaç bitişik yazılmıştır."
+  },
+  {
+    "id": "tur5",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Edebi Türler",
+    "text": "Aşağıdakilerden hangisi bir edebî türdür?",
+    "options": [
+      "Roman",
+      "Dergi",
+      "Gazete",
+      "Ansiklopedi"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Roman; hikâye, şiir ve tiyatro gibi bir edebî türdür."
+  },
+  {
+    "id": "tur6",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Noktalama İşaretleri",
+    "text": "Aşağıdaki noktalama işaretlerinden hangisi cümle sonunda kullanılmaz?",
+    "options": [
+      "Nokta",
+      "Soru işareti",
+      "Noktalı virgül",
+      "Ünlem"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Noktalı virgül; sıralı cümlelerde, virgülle ayrılmış cümleler arasında kullanılır."
+  },
+  {
+    "id": "tur7",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Cümlede Anlam",
+    "text": "\"Dün akşam eve gelir gelmez ödevini yaptı.\" cümlesinde zarf-fiil (ulaç) olan söz öbeği hangisidir?",
+    "options": [
+      "Dün akşam",
+      "Eve",
+      "Gelir gelmez",
+      "Ödevini"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "\"Gelir gelmez\" fiilden türemiş, zaman bildiren bir zarf-fiildir."
+  },
+  {
+    "id": "fiz1",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Kuvvetin birimi nedir?",
+    "options": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Pascal"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Kuvvetin birimi Newton (N)'dur."
+  },
+  {
+    "id": "fiz2",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Bir cismin birim zamanda aldığı yola ne ad verilir?",
+    "options": [
+      "Hız",
+      "İvme",
+      "Sürat",
+      "Kuvvet"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Sürat = alınan yol / geçen süre biçiminde hesaplanır."
+  },
+  {
+    "id": "fiz3",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "Elektrik devresinde akım şiddetini hangi alet ölçer?",
+    "options": [
+      "Voltmetre",
+      "Ampermetre",
+      "Termometre",
+      "Barometre"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Akım ampermetre, gerilim ise voltmetre ile ölçülür."
+  },
+  {
+    "id": "fiz4",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Bir cisme, hareket yönüne ters yönde kuvvet uygulanırsa cisim nasıl hareket eder?",
+    "options": [
+      "Hızlanır",
+      "Yavaşlar",
+      "Yön değiştirir",
+      "Sabit hızla gider"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Hareket yönüne ters kuvvet cismi yavaşlatır."
+  },
+  {
+    "id": "fiz5",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "İşin birimi nedir?",
+    "options": [
+      "Newton",
+      "Watt",
+      "Joule",
+      "Pascal"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "İş = Kuvvet × yol; birimi Joule (J)'dür."
+  },
+  {
+    "id": "fiz6",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "Seri bağlı 4 Ω ve 6 Ω'luk iki direncin toplam direnci kaç Ω'dur?",
+    "options": [
+      "2,4",
+      "10",
+      "24",
+      "12"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Seri bağlı dirençler toplanır: 4 + 6 = 10 Ω."
+  },
+  {
+    "id": "kim1",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "Suyun kimyasal formülü nedir?",
+    "options": [
+      "CO₂",
+      "H₂O",
+      "O₂",
+      "NaCl"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Su, 2 hidrojen ve 1 oksijen atomundan oluşur: H₂O."
+  },
+  {
+    "id": "kim2",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Elementler periyodik tabloda neye göre dizilir?",
+    "options": [
+      "Atom numarasına",
+      "Kütle numarasına",
+      "Elektron sayısına",
+      "Nötron sayısına"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Elementler artan atom numarasına göre dizilmiştir."
+  },
+  {
+    "id": "kim3",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Maddenin en küçük yapı birimi nedir?",
+    "options": [
+      "Molekül",
+      "Atom",
+      "İyon",
+      "Hücre"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Maddenin en küçük yapı birimi atomdur."
+  },
+  {
+    "id": "kim4",
+    "subject": "Kimya",
+    "topic": "Asitler ve Bazlar",
+    "text": "Bir çözeltinin asit olması için pH değeri ne olmalıdır?",
+    "options": [
+      "7'den büyük",
+      "7'ye eşit",
+      "7'den küçük",
+      "0 olamaz"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Asitlerin pH değeri 7'den küçüktür."
+  },
+  {
+    "id": "kim5",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "Sofra tuzu (NaCl) hangi iyonlardan oluşur?",
+    "options": [
+      "Na⁺ ve Cl⁻",
+      "Na⁻ ve Cl⁺",
+      "H⁺ ve OH⁻",
+      "K⁺ ve Cl⁻"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "NaCl, sodyum (Na⁺) ve klorür (Cl⁻) iyonlarından oluşur."
+  },
+  {
+    "id": "kim6",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "Aşağıdakilerden hangisi bir kimyasal değişim örneğidir?",
+    "options": [
+      "Kâğıdın yırtılması",
+      "Buzun erimesi",
+      "Demirin paslanması",
+      "Suyun buharlaşması"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Paslanma sırasında yeni maddeler oluşur, bu bir kimyasal değişimdir."
+  },
+  {
+    "id": "biy1",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Kalıtsal bilgiyi taşıyan molekül aşağıdakilerden hangisidir?",
+    "options": [
+      "Protein",
+      "DNA",
+      "Karbonhidrat",
+      "Vitamin"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "DNA, canlıların kalıtsal bilgilerini taşır."
+  },
+  {
+    "id": "biy2",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "Hücrede besinlerin enerjiye dönüştürüldüğü organel hangisidir?",
+    "options": [
+      "Kloroplast",
+      "Mitokondri",
+      "Golgi",
+      "Çekirdek"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Oksijenli solunum mitokondride gerçekleşir."
+  },
+  {
+    "id": "biy3",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "Fotosentez hücrenin hangi organelinde gerçekleşir?",
+    "options": [
+      "Kloroplast",
+      "Mitokondri",
+      "Ribozom",
+      "Lizozom"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Fotosentez, klorofil taşıyan kloroplastlarda yapılır."
+  },
+  {
+    "id": "biy4",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "Böbreklerin temel görevi nedir?",
+    "options": [
+      "Besinleri sindirmek",
+      "Kanı süzerek atıkları uzaklaştırmak",
+      "Oksijeni taşımak",
+      "Hormon üretmek"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Böbrekler kanı süzer, atık maddeleri idrarla dışarı atarlar."
+  },
+  {
+    "id": "biy5",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "Canlıların sınıflandırılmasında en geniş kategoriden en dar kategoriye doğru sıralama hangisidir?",
+    "options": [
+      "Âlem - Şube - Sınıf - Takım",
+      "Tür - Cins - Familya - Takım",
+      "Takım - Sınıf - Şube - Âlem",
+      "Cins - Tür - Âlem - Sınıf"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Sıralama: Âlem, Şube (Filum), Sınıf, Takım, Familya, Cins, Tür."
+  },
+  {
+    "id": "biy6",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Aşağıdakilerden hangisi bir ekosistemde üretici canlıya örnektir?",
+    "options": [
+      "Aslan",
+      "Bitki",
+      "Mantar",
+      "Kurt"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Bitkiler fotosentezle kendi besinlerini ürettikleri için üreticidir."
+  },
+  {
+    "id": "tar1",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Mustafa Kemal, Kurtuluş Savaşı'nı başlatmak için 19 Mayıs 1919'da nereye çıkmıştır?",
+    "options": [
+      "İstanbul",
+      "Samsun",
+      "Ankara",
+      "Erzurum"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Mustafa Kemal 19 Mayıs 1919'da Samsun'a çıktı."
+  },
+  {
+    "id": "tar2",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "TBMM hangi tarihte açılmıştır?",
+    "options": [
+      "19 Mayıs 1919",
+      "23 Nisan 1920",
+      "29 Ekim 1923",
+      "23 Ağustos 1921"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "TBMM, 23 Nisan 1920'de Ankara'da açılmıştır."
+  },
+  {
+    "id": "tar3",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Cumhuriyet hangi tarihte ilan edilmiştir?",
+    "options": [
+      "23 Nisan 1920",
+      "30 Ağustos 1922",
+      "29 Ekim 1923",
+      "10 Kasım 1938"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Cumhuriyet 29 Ekim 1923'te ilan edildi."
+  },
+  {
+    "id": "tar4",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "\"Yurtta sulh, cihanda sulh\" sözü Atatürk'ün hangi ilkesini ifade eder?",
+    "options": [
+      "Devletçilik",
+      "Cumhuriyetçilik",
+      "Barışçılık",
+      "Laiklik"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Bu söz, Atatürk'ün barışçı dış politika anlayışını yansıtır."
+  },
+  {
+    "id": "tar5",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "Birinci Dünya Savaşı'nda Osmanlı Devleti hangi devletler grubunda yer almıştır?",
+    "options": [
+      "İtilaf Devletleri",
+      "İttifak Devletleri",
+      "Tarafsız Devletler",
+      "Müttefik Devletleri"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Osmanlı, Almanya ve Avusturya-Macaristan ile İttifak grubundaydı."
+  },
+  {
+    "id": "tar6",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Türk Medeni Kanunu hangi yıl kabul edilmiştir?",
+    "options": [
+      "1923",
+      "1924",
+      "1926",
+      "1928"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Medeni Kanun 1926 yılında kabul edildi."
+  },
+  {
+    "id": "cog1",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "Türkiye'nin başkenti neresidir?",
+    "options": [
+      "İstanbul",
+      "İzmir",
+      "Ankara",
+      "Bursa"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Türkiye'nin başkenti Ankara'dır."
+  },
+  {
+    "id": "cog2",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Türkiye'nin en uzun akarsuyu hangisidir?",
+    "options": [
+      "Sakarya",
+      "Kızılırmak",
+      "Dicle",
+      "Yeşilırmak"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Kızılırmak, Türkiye'nin en uzun akarsuyudur ve Karadeniz'e dökülür."
+  },
+  {
+    "id": "cog3",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Ekvator'un kuzeyinde kalan yarım küreye ne ad verilir?",
+    "options": [
+      "Güney Yarım Küre",
+      "Kuzey Yarım Küre",
+      "Doğu Yarım Küre",
+      "Batı Yarım Küre"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Ekvator'un kuzeyi Kuzey Yarım Küre olarak adlandırılır."
+  },
+  {
+    "id": "cog4",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Türkiye'nin en kalabalık ili hangisidir?",
+    "options": [
+      "Ankara",
+      "İzmir",
+      "İstanbul",
+      "Bursa"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "İstanbul, Türkiye'nin en kalabalık ilidir."
+  },
+  {
+    "id": "cog5",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Karadeniz ikliminin en belirgin özelliği aşağıdakilerden hangisidir?",
+    "options": [
+      "Yazları çok sıcak olması",
+      "Her mevsim yağışlı olması",
+      "Kışların çok karlı geçmesi",
+      "Çok kurak olması"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Karadeniz iklimi her mevsim yağışlıdır."
+  },
+  {
+    "id": "cog6",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Haritadaki uzunluk ile gerçek uzunluk arasındaki orana ne ad verilir?",
+    "options": [
+      "Ölçek",
+      "Yön",
+      "İzdüşüm",
+      "Koordinat"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Haritada küçültme oranına ölçek denir."
+  },
+  {
+    "id": "mat8",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "(-3)² - 2³ işleminin sonucu kaçtır?",
+    "options": [
+      "-17",
+      "17",
+      "-1",
+      "1"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "(-3)² = 9 ve 2³ = 8 olduğundan 9 - 8 = 1."
+  },
+  {
+    "id": "mat9",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "48 ile 60 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+    "options": [
+      "6",
+      "24",
+      "240",
+      "12"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "48 = 2⁴ · 3, 60 = 2² · 3 · 5. Ortak çarpanlar 2² · 3 = 12."
+  },
+  {
+    "id": "mat10",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "√50 + √18 - √8 işleminin sonucu kaçtır?",
+    "options": [
+      "6√2",
+      "4√2",
+      "8√2",
+      "√60"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "√50 = 5√2, √18 = 3√2, √8 = 2√2. 5√2 + 3√2 - 2√2 = 6√2."
+  },
+  {
+    "id": "mat11",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "2⁵ · 2³ ifadesi aşağıdakilerden hangisine eşittir?",
+    "options": [
+      "2¹⁵",
+      "4⁸",
+      "2²",
+      "2⁸"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Tabanları aynı üslü sayılar çarpılırken üsler toplanır: 2⁵⁺³ = 2⁸."
+  },
+  {
+    "id": "mat12",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "a ve b pozitif tam sayılar ve a · b = 36 ise a + b toplamının alabileceği en küçük değer kaçtır?",
+    "options": [
+      "12",
+      "13",
+      "15",
+      "20"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Çarpımı sabit iki sayının toplamı, sayılar birbirine en yakın olduğunda en küçüktür: 6 + 6 = 12."
+  },
+  {
+    "id": "mat13",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "3x - 7 = 11 denkleminin çözümü kaçtır?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "3x = 11 + 7 = 18, x = 18 / 3 = 6."
+  },
+  {
+    "id": "mat14",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "x² - 5x + 6 = 0 denkleminin kökler toplamı kaçtır?",
+    "options": [
+      "-5",
+      "6",
+      "5",
+      "1"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "x² - 5x + 6 = (x - 2)(x - 3) = 0, kökler 2 ve 3; toplam 5."
+  },
+  {
+    "id": "mat15",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "x + y = 10 ve x - y = 4 ise x · y kaçtır?",
+    "options": [
+      "24",
+      "16",
+      "28",
+      "21"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Denklemler toplanırsa 2x = 14, x = 7; y = 3. x · y = 21."
+  },
+  {
+    "id": "mat16",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "2(x - 3) ≥ x + 1 eşitsizliğini sağlayan en küçük x tam sayısı kaçtır?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "2x - 6 ≥ x + 1 ⇒ x ≥ 7. En küçük tam sayı 7'dir."
+  },
+  {
+    "id": "mat17",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "x ≠ 3 olmak üzere (x² - 9) / (x - 3) ifadesinin en sade hâli hangisidir?",
+    "options": [
+      "x - 3",
+      "x + 3",
+      "x + 9",
+      "x² + 3"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "x² - 9 = (x - 3)(x + 3) olduğundan sadeleşince x + 3 kalır."
+  },
+  {
+    "id": "mat18",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "|2x - 5| = 7 denklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "-1"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "2x - 5 = 7 ⇒ x = 6; 2x - 5 = -7 ⇒ x = -1. Toplam 6 + (-1) = 5."
+  },
+  {
+    "id": "mat19",
+    "subject": "Matematik",
+    "topic": "Fonksiyonlar",
+    "text": "f(x) = x² - 1 ise f(3) kaçtır?",
+    "options": [
+      "5",
+      "9",
+      "10",
+      "8"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "f(3) = 3² - 1 = 9 - 1 = 8."
+  },
+  {
+    "id": "mat20",
+    "subject": "Matematik",
+    "topic": "Fonksiyonlar",
+    "text": "f(x) = 3x - 2 ve g(x) = x + 4 ise (f∘g)(1) kaçtır?",
+    "options": [
+      "13",
+      "5",
+      "9",
+      "7"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Önce g(1) = 1 + 4 = 5, sonra f(5) = 3 · 5 - 2 = 13."
+  },
+  {
+    "id": "mat21",
+    "subject": "Matematik",
+    "topic": "Fonksiyonlar",
+    "text": "f(x) = 2x + 6 fonksiyonunun tersi f⁻¹(x) aşağıdakilerden hangisidir?",
+    "options": [
+      "(x + 6) / 2",
+      "(x - 6) / 2",
+      "2x - 6",
+      "x / 2 + 6"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "y = 2x + 6 ⇒ x = (y - 6) / 2. Değişkenler yer değiştirince f⁻¹(x) = (x - 6) / 2."
+  },
+  {
+    "id": "mat22",
+    "subject": "Matematik",
+    "topic": "Fonksiyonlar",
+    "text": "f(x + 1) = 3x + 5 ise f(4) kaçtır?",
+    "options": [
+      "17",
+      "11",
+      "14",
+      "20"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "x + 1 = 4 için x = 3 alınır: f(4) = 3 · 3 + 5 = 14."
+  },
+  {
+    "id": "mat23",
+    "subject": "Matematik",
+    "topic": "Geometri",
+    "text": "Bir üçgenin iki iç açısı 50° ve 70° ise üçüncü iç açısı kaç derecedir?",
+    "options": [
+      "50",
+      "70",
+      "120",
+      "60"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Üçgende iç açılar toplamı 180°'dir: 180 - (50 + 70) = 60°."
+  },
+  {
+    "id": "mat24",
+    "subject": "Matematik",
+    "topic": "Geometri",
+    "text": "Dik kenarları 6 cm ve 8 cm olan bir dik üçgenin hipotenüsü kaç cm'dir?",
+    "options": [
+      "10",
+      "14",
+      "12",
+      "7"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Pisagor bağıntısı: 6² + 8² = 36 + 64 = 100, hipotenüs √100 = 10 cm."
+  },
+  {
+    "id": "mat25",
+    "subject": "Matematik",
+    "topic": "Geometri",
+    "text": "Düzgün altıgenin bir iç açısı kaç derecedir?",
+    "options": [
+      "108",
+      "120",
+      "135",
+      "60"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "İç açılar toplamı (6 - 2) · 180 = 720°; bir iç açı 720 / 6 = 120°."
+  },
+  {
+    "id": "mat26",
+    "subject": "Matematik",
+    "topic": "Geometri",
+    "text": "Bir kenarı 4 cm olan eşkenar üçgenin alanı kaç cm²'dir?",
+    "options": [
+      "8√3",
+      "16",
+      "4√3",
+      "2√3"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Eşkenar üçgenin alanı a²√3 / 4 = 16√3 / 4 = 4√3 cm²."
+  },
+  {
+    "id": "mat27",
+    "subject": "Matematik",
+    "topic": "Geometri",
+    "text": "Yarıçapı 3 cm olan bir dairenin alanı kaç cm²'dir? (π = 3 alınız)",
+    "options": [
+      "18",
+      "9",
+      "36",
+      "27"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Daire alanı πr² = 3 · 3² = 27 cm²."
+  },
+  {
+    "id": "mat28",
+    "subject": "Matematik",
+    "topic": "Olasılık ve İstatistik",
+    "text": "2, 4, 6, 8, 10 sayılarının aritmetik ortalaması kaçtır?",
+    "options": [
+      "6",
+      "5",
+      "8",
+      "30"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Toplam 30, sayı adedi 5'tir: 30 / 5 = 6."
+  },
+  {
+    "id": "mat29",
+    "subject": "Matematik",
+    "topic": "Olasılık ve İstatistik",
+    "text": "Bir zar atıldığında üst yüze asal sayı gelme olasılığı kaçtır?",
+    "options": [
+      "1/3",
+      "1/2",
+      "2/3",
+      "1/6"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Zardaki asal sayılar 2, 3 ve 5'tir: 3/6 = 1/2."
+  },
+  {
+    "id": "mat30",
+    "subject": "Matematik",
+    "topic": "Olasılık ve İstatistik",
+    "text": "5 kişilik bir gruptan 2 kişilik bir komisyon kaç farklı şekilde seçilebilir?",
+    "options": [
+      "20",
+      "25",
+      "10",
+      "5"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(5, 2) = (5 · 4) / 2 = 10."
+  },
+  {
+    "id": "mat31",
+    "subject": "Matematik",
+    "topic": "Olasılık ve İstatistik",
+    "text": "İki madeni para birlikte atıldığında en az birinin yazı gelme olasılığı kaçtır?",
+    "options": [
+      "1/2",
+      "1/4",
+      "2/3",
+      "3/4"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Tüm durumlar YY, YT, TY, TT'dir. Hiç yazı gelmeme (TT) olasılığı 1/4; 1 - 1/4 = 3/4."
+  },
+  {
+    "id": "mat32",
+    "subject": "Matematik",
+    "topic": "Olasılık ve İstatistik",
+    "text": "3, 7, 5, 9, 5, 11, 2 veri grubunun medyanı kaçtır?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Veriler sıralanınca 2, 3, 5, 5, 7, 9, 11 olur. Ortadaki (4.) değer 5'tir."
+  },
+  {
+    "id": "mat33",
+    "subject": "Matematik",
+    "topic": "Problemler",
+    "text": "Saatte 80 km hızla giden bir otomobil 3 saatte kaç km yol alır?",
+    "options": [
+      "83",
+      "240",
+      "160",
+      "320"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Yol = hız × zaman = 80 · 3 = 240 km."
+  },
+  {
+    "id": "mat34",
+    "subject": "Matematik",
+    "topic": "Problemler",
+    "text": "Ali'nin yaşı Ayşe'nin yaşının 3 katıdır. Yaşları toplamı 48 ise Ali kaç yaşındadır?",
+    "options": [
+      "12",
+      "24",
+      "36",
+      "32"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Ayşe x, Ali 3x olsun: 4x = 48, x = 12. Ali 3 · 12 = 36 yaşındadır."
+  },
+  {
+    "id": "mat35",
+    "subject": "Matematik",
+    "topic": "Problemler",
+    "text": "Bir işi Ahmet tek başına 6 günde, Mehmet tek başına 12 günde bitirebiliyor. İkisi birlikte bu işi kaç günde bitirir?",
+    "options": [
+      "9",
+      "6",
+      "3",
+      "4"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Bir günde yapılan iş 1/6 + 1/12 = 3/12 = 1/4'tür. İş 4 günde biter."
+  },
+  {
+    "id": "mat36",
+    "subject": "Matematik",
+    "topic": "Problemler",
+    "text": "Fiyatı 250 TL olan bir ürüne %20 indirim yapılırsa yeni fiyatı kaç TL olur?",
+    "options": [
+      "200",
+      "230",
+      "50",
+      "210"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "İndirim 250 · 20/100 = 50 TL'dir. Yeni fiyat 250 - 50 = 200 TL."
+  },
+  {
+    "id": "mat37",
+    "subject": "Matematik",
+    "topic": "Problemler",
+    "text": "Bir miktar para önce %10 artırılıyor, ardından yeni değer %10 azaltılıyor. Son değer ilk değere göre nasıl değişir?",
+    "options": [
+      "Değişmez",
+      "%1 azalır",
+      "%1 artar",
+      "%10 azalır"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "100 → 110 → 110 · 0,9 = 99. Son değer ilkinden %1 azdır."
+  },
+  {
+    "id": "tur8",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Sözcükte Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde \"kırmak\" sözcüğü mecaz anlamda kullanılmıştır?",
+    "options": [
+      "Bardağı yanlışlıkla kırdı.",
+      "Odunları baltayla kırdı.",
+      "Çocuk oyuncağını kırdı.",
+      "Arkadaşının kalbini kırdı."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "\"Kalbini kırmak\" üzmek anlamında mecazdır; diğerlerinde somut olarak parçalamak anlamı vardır."
+  },
+  {
+    "id": "tur9",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Sözcükte Anlam",
+    "text": "Aşağıdaki sözcük çiftlerinden hangisi eş anlamlıdır?",
+    "options": [
+      "siyah - beyaz",
+      "cevap - yanıt",
+      "uzun - kısa",
+      "gelmek - gitmek"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "\"Cevap\" ve \"yanıt\" aynı anlamı taşır; diğer çiftler zıt anlamlıdır."
+  },
+  {
+    "id": "tur10",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Sözcükte Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde \"yüz\" sözcüğü sayı anlamında kullanılmıştır?",
+    "options": [
+      "Yüzünü soğuk suyla yıkadı.",
+      "Yazın her gün denizde yüzdü.",
+      "Yastığın yüzünü değiştirdi.",
+      "Kitabın yüz sayfasını bir günde okudu."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "\"Yüz sayfa\" ifadesinde sözcük 100 sayısını bildirir; diğerlerinde organ, eylem ve kılıf anlamındadır."
+  },
+  {
+    "id": "tur11",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Sözcükte Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde terim anlamlı bir sözcük kullanılmıştır?",
+    "options": [
+      "Bu konuya farklı bir açıdan bakmalıyız.",
+      "Annem bize sıcak bir çorba yaptı.",
+      "Yolun sonunda küçük bir köy vardı.",
+      "Üçgenin iç açıları toplamı 180 derecedir."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "\"Açı\" ilk cümlede geometri terimi olarak kullanılmıştır; ikinci cümlede ise \"bakış açısı\" anlamında mecazdır."
+  },
+  {
+    "id": "tur12",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Cümlede Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi vardır?",
+    "options": [
+      "Yağmur yağdığı için maç ertelendi.",
+      "Sınavı kazanmak için çok çalıştı.",
+      "Erken yatarsan sabah dinç kalkarsın.",
+      "Kardeşi ondan daha uzundur."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Maçın ertelenmesinin nedeni yağmurdur. Diğerlerinde amaç, koşul ve karşılaştırma vardır."
+  },
+  {
+    "id": "tur13",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Cümlede Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde amaç-sonuç ilişkisi vardır?",
+    "options": [
+      "Hava soğuk olduğundan kalın giyindi.",
+      "Treni yakalamak için koşarak istasyona gitti.",
+      "Çalışırsan başarırsın.",
+      "Ev, okula yürüme mesafesindeydi."
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Koşmanın amacı treni yakalamaktır; amaç henüz gerçekleşmemiş bir hedeftir."
+  },
+  {
+    "id": "tur14",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Cümlede Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde nesnel bir yargı vardır?",
+    "options": [
+      "Bu roman, yazarın en etkileyici eseridir.",
+      "Sonbahar, yılın en hüzünlü mevsimidir.",
+      "Filmin müzikleri insanı derinden etkiliyor.",
+      "Türkiye'nin başkenti Ankara'dır."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Nesnel yargı kanıtlanabilir bilgi içerir. Diğer cümleler kişisel görüş bildirir."
+  },
+  {
+    "id": "tur15",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Cümlede Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde koşul (şart) anlamı vardır?",
+    "options": [
+      "Bu kitabı okursan çok şey öğrenirsin.",
+      "Kitabı okuduğu için konuyu iyi biliyordu.",
+      "Kitabı okumak için kütüphaneye gitti.",
+      "Kitabı okurken uyuyakaldı."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "\"-sa/-se\" eki öğrenmeyi okuma koşuluna bağlamıştır."
+  },
+  {
+    "id": "tur16",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Cümlede Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde örtülü (dolaylı) bir anlam vardır?",
+    "options": [
+      "Sınav sabah dokuzda başladı.",
+      "Bu yıl da sınavı kazanamadı.",
+      "Öğrenciler sınıfa sessizce girdi.",
+      "Sınavda yirmi soru vardı."
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "\"da\" bağlacı, kişinin daha önce de sınavı kazanamadığını dolaylı olarak anlatır."
+  },
+  {
+    "id": "tur17",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Paragrafta Anlam",
+    "text": "Bir paragrafta ana düşünceyi desteklemek için kullanılan düşüncelere ne ad verilir?",
+    "options": [
+      "Konu",
+      "Yardımcı düşünce",
+      "Başlık",
+      "Giriş cümlesi"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Ana düşünceyi açıklayan ve destekleyen düşüncelere yardımcı düşünce denir."
+  },
+  {
+    "id": "tur18",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Paragrafta Anlam",
+    "text": "\"Kitap okumak, insanın hayal gücünü geliştirir; farklı hayatları tanımasını ve empati kurmasını sağlar. Okuyan insan, olaylara tek bir pencereden bakmaz. Bu yüzden düzenli okuma alışkanlığı, kişinin dünyayı daha geniş bir bakış açısıyla değerlendirmesine katkı sağlar.\" Bu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+    "options": [
+      "Kitap okumak yalnızca hayal gücünü geliştirir.",
+      "İnsanlar olaylara tek bir pencereden bakmalıdır.",
+      "Okuma alışkanlığı, kişinin bakış açısını genişletir.",
+      "Empati kurmak için seyahat etmek gerekir."
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Parçanın sonuç cümlesi, okumanın kişinin bakış açısını genişlettiğini vurgular."
+  },
+  {
+    "id": "tur19",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Paragrafta Anlam",
+    "text": "\"Deprem, zamanı önceden kesin olarak bilinemeyen bir doğal afettir. Bu nedenle depreme karşı alınacak en etkili önlem, binaların sağlam zemine ve yönetmeliklere uygun olarak inşa edilmesidir. Bunun yanında her ailenin bir afet çantası hazırlaması ve toplanma alanlarını önceden öğrenmesi hayat kurtarabilir.\" Bu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?",
+    "options": [
+      "Depremlerin zamanı bilimsel yöntemlerle kesin olarak tahmin edilebilir.",
+      "Afet çantası, depreme karşı alınabilecek tek önlemdir.",
+      "Toplanma alanları yalnızca deprem anında öğrenilmelidir.",
+      "Depremin zararlarını azaltmak için önceden hazırlıklı olmak gerekir."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Parçada sağlam yapı, afet çantası ve toplanma alanı gibi önceden alınacak önlemler vurgulanmaktadır."
+  },
+  {
+    "id": "tur20",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Paragrafta Anlam",
+    "text": "\"Sonuç olarak, kısacası, bu nedenle\" gibi ifadelerle başlayan cümleler genellikle paragrafın hangi bölümünde yer alır?",
+    "options": [
+      "Sonuç bölümünde",
+      "Giriş bölümünde",
+      "Gelişme bölümünün başında",
+      "Başlıkta"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Bu ifadeler bir yargıyı toparladığı için genellikle paragrafın sonunda kullanılır."
+  },
+  {
+    "id": "tur21",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Yazım Kuralları",
+    "text": "Aşağıdaki cümlelerin hangisinde \"ki\"nin yazımı yanlıştır?",
+    "options": [
+      "Duydum ki yarın okula gelmeyecekmişsin.",
+      "Senin ki daha güzel olmuş.",
+      "Bahçedeki çiçekler soldu.",
+      "Öyle yorgundu ki hemen uyudu."
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "İlgi zamiri olan \"-ki\" bitişik yazılır: \"Seninki daha güzel olmuş.\""
+  },
+  {
+    "id": "tur22",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Yazım Kuralları",
+    "text": "Aşağıdaki sözcüklerden hangisinin yazımı doğrudur?",
+    "options": [
+      "herkez",
+      "yanlız",
+      "herkes",
+      "şöför"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Doğru yazımlar: herkes, yalnız, şoför."
+  },
+  {
+    "id": "tur23",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Yazım Kuralları",
+    "text": "Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımıyla ilgili bir yanlışlık yapılmıştır?",
+    "options": [
+      "Ankara'ya 29 Ekim'de gittik.",
+      "Türkçe dersinde Yunus Emre'yi işledik.",
+      "Kardeşim Sabahattin Ali'nin romanlarını çok seviyor.",
+      "Yazın ailemle Ege denizi kıyısında tatil yaptık."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Deniz adlarında tür adı da büyük harfle başlar: \"Ege Denizi\"."
+  },
+  {
+    "id": "tur24",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Yazım Kuralları",
+    "text": "Aşağıdaki cümlelerin hangisinde sayının yazımı yanlıştır?",
+    "options": [
+      "Toplantı 3'ncü katta yapılacak.",
+      "Yarışmada 2'nci oldu.",
+      "Saat 14.30'da buluşalım.",
+      "Sınıfta yirmi beş öğrenci var."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Sıra sayısı rakamla \"3.\" ya da \"3'üncü\" biçiminde yazılır; \"3'ncü\" yanlıştır."
+  },
+  {
+    "id": "tur25",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Noktalama İşaretleri",
+    "text": "Aşağıdaki cümlelerden hangisinin sonuna soru işareti (?) konmalıdır?",
+    "options": [
+      "Ne güzel bir gün",
+      "Yarın bize gelecek misin",
+      "Yarın okul tatil",
+      "Kapıyı kapat"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "\"mi\" soru eki içeren cümle soru cümlesidir ve sonuna soru işareti konur."
+  },
+  {
+    "id": "tur26",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Noktalama İşaretleri",
+    "text": "Aşağıdakilerin hangisinde kesme işareti (') yanlış kullanılmıştır?",
+    "options": [
+      "İzmir'e gidiyoruz.",
+      "Atatürk'ün sözleri",
+      "Okul'a erken gittim.",
+      "TDK'nin sözlüğü"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Kesme işareti özel adlara ve kısaltmalara gelen ekleri ayırır; \"okul\" cins ad olduğundan \"okula\" yazılır."
+  },
+  {
+    "id": "tur27",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Noktalama İşaretleri",
+    "text": "Atatürk, \"Hayatta en hakiki mürşit ilimdir.\" demiştir. Bu cümlede tırnak işareti hangi amaçla kullanılmıştır?",
+    "options": [
+      "Bir ara sözü belirtmek için",
+      "Cümleyi soru cümlesi yapmak için",
+      "Bir kısaltmayı göstermek için",
+      "Başkasından aynen aktarılan sözü göstermek için"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Başkasına ait sözler aynen aktarılırken tırnak içine alınır."
+  },
+  {
+    "id": "tur28",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Noktalama İşaretleri",
+    "text": "Aşağıdaki cümlelerin hangisinde virgül, sıralı cümleleri ayırmak için kullanılmıştır?",
+    "options": [
+      "Kapıyı açtı, içeri girdi, ışığı yaktı.",
+      "Ahmet, buraya gel.",
+      "Evet, yarın geleceğim.",
+      "Kalem, defter ve silgi aldım."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "İlk cümlede virgül, yüklemi olan sıralı cümleleri ayırır. Diğerlerinde hitap, cevap ve eş görevli sözcükler ayrılmıştır."
+  },
+  {
+    "id": "tur29",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Edebi Türler",
+    "text": "Olaylar çevresinde gelişen; kişi, yer ve zaman unsurlarına geniş yer veren uzun anlatı türü hangisidir?",
+    "options": [
+      "Deneme",
+      "Roman",
+      "Makale",
+      "Fıkra"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Roman, olay çevresinde gelişen uzun soluklu bir anlatı türüdür. Diğerleri düşünce yazısıdır."
+  },
+  {
+    "id": "tur30",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Edebi Türler",
+    "text": "Sahnede oynanmak üzere yazılan edebî tür hangisidir?",
+    "options": [
+      "Deneme",
+      "Anı",
+      "Tiyatro",
+      "Biyografi"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Tiyatro eserleri sahnelenmek amacıyla yazılır."
+  },
+  {
+    "id": "tur31",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Edebi Türler",
+    "text": "Bir kişinin hayatının başka biri tarafından anlatıldığı edebî türe ne ad verilir?",
+    "options": [
+      "Otobiyografi",
+      "Anı",
+      "Gezi yazısı",
+      "Biyografi"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Biyografide hayat başkası tarafından, otobiyografide ise kişinin kendisi tarafından anlatılır."
+  },
+  {
+    "id": "tur32",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Edebi Türler",
+    "text": "Yazarın herhangi bir konudaki kişisel görüşlerini, kanıtlama amacı gütmeden samimi bir dille anlattığı düşünce yazısı türü hangisidir?",
+    "options": [
+      "Deneme",
+      "Makale",
+      "Eleştiri",
+      "Söyleşi"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Denemede kesinlik ve kanıtlama amacı yoktur; makale ise düşünceleri kanıtlarla savunur."
+  },
+  {
+    "id": "tur33",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Edebi Türler",
+    "text": "Aşağıdaki eserlerden hangisi Türk edebiyatının ilk yerli romanı kabul edilir?",
+    "options": [
+      "Araba Sevdası",
+      "Taaşşuk-ı Talat ve Fıtnat",
+      "İntibah",
+      "Eylül"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Şemsettin Sami'nin 1872'de yayımlanan Taaşşuk-ı Talat ve Fıtnat'ı ilk yerli roman kabul edilir."
+  },
+  {
+    "id": "fiz7",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Kütlesi 4 kg olan bir cisme 20 N net kuvvet uygulanırsa cismin ivmesi kaç m/s² olur?",
+    "options": [
+      "5",
+      "80",
+      "16",
+      "24"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "F = m · a ⇒ a = F / m = 20 / 4 = 5 m/s²."
+  },
+  {
+    "id": "fiz8",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Durgun hâlden harekete başlayan bir araç 2 m/s² sabit ivmeyle 5 saniye hızlanıyor. 5. saniyenin sonunda aracın hızı kaç m/s olur?",
+    "options": [
+      "25",
+      "7",
+      "2,5",
+      "10"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "v = a · t = 2 · 5 = 10 m/s."
+  },
+  {
+    "id": "fiz9",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Durgun hâlden 2 m/s² sabit ivmeyle hızlanan bir aracın ilk 4 saniyede aldığı yol kaç metredir?",
+    "options": [
+      "8",
+      "32",
+      "4",
+      "16"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "x = ½ · a · t² = ½ · 2 · 4² = 16 m."
+  },
+  {
+    "id": "fiz10",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Yerden 45 m yükseklikten serbest bırakılan bir cisim kaç saniyede yere düşer? (g = 10 m/s², hava direnci önemsiz)",
+    "options": [
+      "3",
+      "4,5",
+      "9",
+      "2"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "h = ½ · g · t² ⇒ 45 = 5 · t² ⇒ t² = 9, t = 3 s."
+  },
+  {
+    "id": "fiz11",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Newton'un üçüncü hareket yasası olarak bilinen ilke hangisidir?",
+    "options": [
+      "Etki-tepki prensibi",
+      "Eylemsizlik prensibi",
+      "Kütle çekim yasası",
+      "Enerjinin korunumu"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Üçüncü yasaya göre her etkiye eşit büyüklükte ve zıt yönde bir tepki vardır."
+  },
+  {
+    "id": "fiz12",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "Kütlesi 2 kg, hızı 4 m/s olan bir cismin kinetik enerjisi kaç J'dür?",
+    "options": [
+      "8",
+      "32",
+      "16",
+      "64"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Ek = ½ · m · v² = ½ · 2 · 4² = 16 J."
+  },
+  {
+    "id": "fiz13",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "Bir cisme uygulanan 30 N'luk kuvvet, cismi kuvvet doğrultusunda 5 m hareket ettiriyor. Yapılan iş kaç J'dür?",
+    "options": [
+      "6",
+      "35",
+      "300",
+      "150"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "W = F · x = 30 · 5 = 150 J."
+  },
+  {
+    "id": "fiz14",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "Kütlesi 5 kg olan bir cisim yerden 4 m yüksekliğe çıkarılıyor. Cismin kazandığı potansiyel enerji kaç J'dür? (g = 10 m/s²)",
+    "options": [
+      "20",
+      "100",
+      "50",
+      "200"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Ep = m · g · h = 5 · 10 · 4 = 200 J."
+  },
+  {
+    "id": "fiz15",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "600 J'lük iş 20 saniyede yapılıyorsa ortalama güç kaç W'tır?",
+    "options": [
+      "30",
+      "12000",
+      "620",
+      "580"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "P = W / t = 600 / 20 = 30 W."
+  },
+  {
+    "id": "fiz16",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "Sürtünmesiz ortamda 20 m yükseklikten serbest bırakılan bir cismin yere çarpma hızı kaç m/s'dir? (g = 10 m/s²)",
+    "options": [
+      "10",
+      "40",
+      "20",
+      "200"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Enerji korunumu: m · g · h = ½ · m · v² ⇒ v = √(2 · 10 · 20) = √400 = 20 m/s."
+  },
+  {
+    "id": "fiz17",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "Gücün birimi olan watt (W) aşağıdakilerden hangisine eşittir?",
+    "options": [
+      "N · m",
+      "kg · m/s",
+      "J/s",
+      "N/m²"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Güç, birim zamanda yapılan iştir: 1 W = 1 J/s."
+  },
+  {
+    "id": "fiz18",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "Direnci 5 Ω olan bir iletkenin uçları arasına 20 V gerilim uygulanırsa iletkenden geçen akım kaç A olur?",
+    "options": [
+      "100",
+      "25",
+      "0,25",
+      "4"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Ohm yasası: I = V / R = 20 / 5 = 4 A."
+  },
+  {
+    "id": "fiz19",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "6 Ω'luk iki özdeş direnç paralel bağlanırsa eşdeğer direnç kaç Ω olur?",
+    "options": [
+      "3",
+      "12",
+      "6",
+      "36"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Paralel bağlı özdeş n direnç için Reş = R / n = 6 / 2 = 3 Ω."
+  },
+  {
+    "id": "fiz20",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "220 V gerilimle çalışan bir ütüden 5 A akım geçmektedir. Ütünün gücü kaç W'tır?",
+    "options": [
+      "44",
+      "1100",
+      "225",
+      "215"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "P = V · I = 220 · 5 = 1100 W."
+  },
+  {
+    "id": "fiz21",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "3 Ω ve 6 Ω'luk dirençler paralel bağlanıyor ve bu gruba 2 Ω'luk bir direnç seri bağlanıyor. Sistemin eşdeğer direnci kaç Ω'dur?",
+    "options": [
+      "11",
+      "6",
+      "4",
+      "2"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Paralel kısım: (3 · 6) / (3 + 6) = 2 Ω. Seri eklenince 2 + 2 = 4 Ω."
+  },
+  {
+    "id": "fiz22",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "Gerilimin (potansiyel farkının) birimi nedir?",
+    "options": [
+      "Amper",
+      "Ohm",
+      "Watt",
+      "Volt"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Gerilim volt (V), akım amper (A), direnç ohm (Ω) ile ölçülür."
+  },
+  {
+    "id": "fiz23",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "Aralarında d uzaklığı bulunan iki noktasal yük arasındaki uzaklık 2d yapılırsa aralarındaki elektriksel kuvvet nasıl değişir?",
+    "options": [
+      "Dörtte birine iner",
+      "Yarıya iner",
+      "2 katına çıkar",
+      "4 katına çıkar"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Coulomb yasasına göre F, uzaklığın karesiyle ters orantılıdır: F' = F / 2² = F / 4."
+  },
+  {
+    "id": "fiz24",
+    "subject": "Fizik",
+    "topic": "Basınç",
+    "text": "Basıncın SI birimi nedir?",
+    "options": [
+      "Newton",
+      "Pascal",
+      "Joule",
+      "Watt"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Basınç birimi pascaldır: 1 Pa = 1 N/m²."
+  },
+  {
+    "id": "fiz25",
+    "subject": "Fizik",
+    "topic": "Basınç",
+    "text": "Ağırlığı 200 N olan bir cisim yere 0,5 m²'lik yüzeyle temas ediyor. Cismin yere uyguladığı basınç kaç Pa'dır?",
+    "options": [
+      "100",
+      "40",
+      "400",
+      "4000"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "P = F / A = 200 / 0,5 = 400 Pa."
+  },
+  {
+    "id": "fiz26",
+    "subject": "Fizik",
+    "topic": "Basınç",
+    "text": "Yoğunluğu 1000 kg/m³ olan suyun 5 m derinliğindeki bir noktada oluşturduğu sıvı basıncı kaç Pa'dır? (g = 10 m/s²)",
+    "options": [
+      "5000",
+      "500000",
+      "2000",
+      "50000"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "P = d · g · h = 1000 · 10 · 5 = 50000 Pa."
+  },
+  {
+    "id": "fiz27",
+    "subject": "Fizik",
+    "topic": "Basınç",
+    "text": "Durgun bir sıvının bir noktada yaptığı basınç aşağıdakilerden hangisine bağlıdır?",
+    "options": [
+      "Noktanın sıvı yüzeyinden derinliğine",
+      "Kabın şekline",
+      "Sıvının toplam hacmine",
+      "Kabın taban alanına"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Sıvı basıncı P = d · g · h bağıntısıyla bulunur; derinliğe ve sıvının yoğunluğuna bağlıdır."
+  },
+  {
+    "id": "fiz28",
+    "subject": "Fizik",
+    "topic": "Basınç",
+    "text": "Deniz seviyesinden yükseklere çıkıldıkça açık hava basıncı ve suyun kaynama sıcaklığı nasıl değişir?",
+    "options": [
+      "İkisi de artar",
+      "İkisi de azalır",
+      "Basınç azalır, kaynama sıcaklığı artar",
+      "Basınç artar, kaynama sıcaklığı azalır"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Yükseldikçe hava basıncı azalır; dış basınç azaldığı için su daha düşük sıcaklıkta kaynar."
+  },
+  {
+    "id": "fiz29",
+    "subject": "Fizik",
+    "topic": "Işık",
+    "text": "Düz bir aynaya 30°'lik gelme açısıyla gelen ışın kaç derecelik yansıma açısıyla yansır?",
+    "options": [
+      "60",
+      "90",
+      "30",
+      "15"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Yansıma yasasına göre gelme açısı yansıma açısına eşittir."
+  },
+  {
+    "id": "fiz30",
+    "subject": "Fizik",
+    "topic": "Işık",
+    "text": "Işığın bir ortamdan farklı bir ortama geçerken doğrultu değiştirmesine ne ad verilir?",
+    "options": [
+      "Yansıma",
+      "Soğurulma",
+      "Gölge oluşumu",
+      "Kırılma"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Işığın ortam değiştirirken hızının ve doğrultusunun değişmesine kırılma denir."
+  },
+  {
+    "id": "fiz31",
+    "subject": "Fizik",
+    "topic": "Işık",
+    "text": "Düz aynada oluşan görüntü için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Sanaldır ve cisimle aynı boydadır.",
+      "Gerçektir ve terstir.",
+      "Sanaldır ve cisimden büyüktür.",
+      "Gerçektir ve cisimden küçüktür."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Düz aynada görüntü sanal, düz ve cisimle aynı boydadır."
+  },
+  {
+    "id": "fiz32",
+    "subject": "Fizik",
+    "topic": "Işık",
+    "text": "Odak uzaklığı 10 cm olan ince kenarlı (yakınsak) merceğin 20 cm önüne konan bir cismin görüntüsü nerede oluşur?",
+    "options": [
+      "Merceğin arkasında, 10 cm uzaklıkta",
+      "Merceğin arkasında, 20 cm uzaklıkta",
+      "Merceğin önünde, 20 cm uzaklıkta",
+      "Sonsuzda"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "1/f = 1/do + 1/di ⇒ 1/10 = 1/20 + 1/di ⇒ di = 20 cm. Cisim 2F'de olduğundan görüntü diğer taraftaki 2F'de, ters ve aynı boyda oluşur."
+  },
+  {
+    "id": "fiz33",
+    "subject": "Fizik",
+    "topic": "Işık",
+    "text": "Beyaz ışığın prizmadan geçerken renklerine ayrılmasına ne ad verilir?",
+    "options": [
+      "Tam yansıma",
+      "Soğurulma",
+      "Dağılma (renklere ayrılma)",
+      "Gölge oluşumu"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Her rengin kırılma indisi farklı olduğundan beyaz ışık prizmada renklerine ayrılır; buna dağılma denir."
+  },
+  {
+    "id": "kim7",
+    "subject": "Kimya",
+    "topic": "Madde ve Özellikleri",
+    "text": "Aşağıdakilerden hangisi homojen bir karışımdır?",
+    "options": [
+      "Saf su",
+      "Zeytinyağı-su karışımı",
+      "Kum-su karışımı",
+      "Tuzlu su"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Tuz suda tamamen çözünerek her noktada aynı özelliği gösteren homojen bir karışım oluşturur. Saf su ise karışım değildir."
+  },
+  {
+    "id": "kim8",
+    "subject": "Kimya",
+    "topic": "Madde ve Özellikleri",
+    "text": "Aşağıdakilerden hangisi bir elementtir?",
+    "options": [
+      "Su (H₂O)",
+      "Karbondioksit (CO₂)",
+      "Sofra tuzu (NaCl)",
+      "Demir (Fe)"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Element tek tür atomdan oluşur. Diğerleri bileşiktir."
+  },
+  {
+    "id": "kim9",
+    "subject": "Kimya",
+    "topic": "Madde ve Özellikleri",
+    "text": "Kütlesi 60 g, hacmi 20 cm³ olan bir maddenin yoğunluğu kaç g/cm³'tür?",
+    "options": [
+      "1200",
+      "40",
+      "3",
+      "0,33"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "d = m / V = 60 / 20 = 3 g/cm³."
+  },
+  {
+    "id": "kim10",
+    "subject": "Kimya",
+    "topic": "Madde ve Özellikleri",
+    "text": "Aşağıdakilerden hangisi maddeler için ayırt edici bir özellik değildir?",
+    "options": [
+      "Yoğunluk",
+      "Erime noktası",
+      "Kaynama noktası",
+      "Kütle"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Kütle, madde miktarına bağlıdır ve her maddede bulunur; maddeyi tanımlamaz."
+  },
+  {
+    "id": "kim11",
+    "subject": "Kimya",
+    "topic": "Madde ve Özellikleri",
+    "text": "Su ve zeytinyağından oluşan bir karışımı ayırmak için en uygun yöntem hangisidir?",
+    "options": [
+      "Ayırma hunisi kullanmak",
+      "Süzme",
+      "Mıknatısla ayırma",
+      "Eleme"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Birbiri içinde çözünmeyen ve yoğunlukları farklı sıvılar ayırma hunisiyle ayrılır."
+  },
+  {
+    "id": "kim12",
+    "subject": "Kimya",
+    "topic": "Madde ve Özellikleri",
+    "text": "Saf bir katı ısıtılırken erime süresince sıcaklığı nasıl değişir?",
+    "options": [
+      "Sürekli artar",
+      "Sabit kalır",
+      "Sürekli azalır",
+      "Önce artar sonra azalır"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Hâl değişimi sırasında alınan ısı tanecikler arası çekimi yenmek için kullanılır; sıcaklık sabit kalır."
+  },
+  {
+    "id": "kim13",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Atom çekirdeğinde bulunan pozitif yüklü tanecik hangisidir?",
+    "options": [
+      "Elektron",
+      "Nötron",
+      "Proton",
+      "Foton"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Çekirdekte pozitif yüklü protonlar ve yüksüz nötronlar bulunur."
+  },
+  {
+    "id": "kim14",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Atom numarası 11, kütle numarası 23 olan sodyum atomunun nötron sayısı kaçtır?",
+    "options": [
+      "11",
+      "23",
+      "34",
+      "12"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Nötron sayısı = kütle numarası - atom numarası = 23 - 11 = 12."
+  },
+  {
+    "id": "kim15",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Atom numarası 17 olan klor atomunun periyodik sistemdeki yeri neresidir?",
+    "options": [
+      "3. periyot, 7A grubu",
+      "2. periyot, 7A grubu",
+      "3. periyot, 1A grubu",
+      "4. periyot, 7A grubu"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Elektron dizilimi 2, 8, 7'dir: 3 katman → 3. periyot, son katmanda 7 elektron → 7A grubu."
+  },
+  {
+    "id": "kim16",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Periyodik sistemde 8A grubunda bulunan elementlere ne ad verilir?",
+    "options": [
+      "Halojenler",
+      "Soy gazlar",
+      "Alkali metaller",
+      "Toprak alkali metaller"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "8A grubu elementleri kararlı elektron dizilimine sahip soy gazlardır."
+  },
+  {
+    "id": "kim17",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Proton sayıları aynı, nötron sayıları farklı olan atomlara ne ad verilir?",
+    "options": [
+      "İzobar",
+      "İzoton",
+      "İzotop",
+      "İzoelektronik"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Aynı elementin nötron sayısı farklı atomlarına izotop denir."
+  },
+  {
+    "id": "kim18",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Periyodik sistemde aynı periyotta soldan sağa doğru gidildikçe atom yarıçapı genel olarak nasıl değişir?",
+    "options": [
+      "Artar",
+      "Değişmez",
+      "Önce azalır sonra artar",
+      "Azalır"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Proton sayısı arttıkça çekirdeğin elektronları çekim gücü artar, yarıçap küçülür."
+  },
+  {
+    "id": "kim19",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "Aşağıdakilerden hangisi bir iyondur?",
+    "options": [
+      "Cl⁻",
+      "O₂",
+      "He",
+      "H₂O"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Cl⁻ elektron almış, negatif yüklü bir taneciktir; diğerleri yüksüzdür."
+  },
+  {
+    "id": "kim20",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "Atom numarası 12 olan magnezyum (Mg) atomu kararlı hâle geçerken kaç elektron verir?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Elektron dizilimi 2, 8, 2'dir; son katmandaki 2 elektronu vererek Mg²⁺ iyonu oluşturur."
+  },
+  {
+    "id": "kim21",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "Aşağıdaki bileşiklerden hangisinde atomlar arasında iyonik bağ bulunur?",
+    "options": [
+      "H₂O",
+      "CH₄",
+      "KCl",
+      "NH₃"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "İyonik bağ metal ile ametal arasında oluşur; K bir metal, Cl bir ametaldir."
+  },
+  {
+    "id": "kim22",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "H₂O molekülünde hidrojen ile oksijen atomları arasındaki bağın türü nedir?",
+    "options": [
+      "Apolar kovalent bağ",
+      "İyonik bağ",
+      "Metalik bağ",
+      "Polar kovalent bağ"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Farklı elektronegatifliğe sahip iki ametal arasında elektronlar ortaklaşa ve eşit olmayan biçimde kullanılır."
+  },
+  {
+    "id": "kim23",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "Aşağıdakilerden hangisi zayıf etkileşimlere (moleküller arası etkileşimlere) örnektir?",
+    "options": [
+      "Hidrojen bağı",
+      "İyonik bağ",
+      "Kovalent bağ",
+      "Metalik bağ"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Hidrojen bağı moleküller arasında oluşan zayıf bir etkileşimdir; diğerleri güçlü etkileşimlerdir."
+  },
+  {
+    "id": "kim24",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "Kimyasal tepkimelerde aşağıdakilerden hangisi her zaman korunur?",
+    "options": [
+      "Molekül sayısı",
+      "Toplam kütle",
+      "Toplam hacim",
+      "Fiziksel hâl"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Kütlenin korunumu yasasına göre tepkimeye girenlerin kütlesi ürünlerin kütlesine eşittir."
+  },
+  {
+    "id": "kim25",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "H₂ + O₂ → H₂O tepkimesi en küçük tam sayılarla denkleştirildiğinde H₂O'nun katsayısı kaç olur?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Denkleşmiş tepkime: 2H₂ + O₂ → 2H₂O."
+  },
+  {
+    "id": "kim26",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "1 mol CH₄'ün tamamen yanması için kaç mol O₂ gerekir?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O denklemine göre 2 mol O₂ gerekir."
+  },
+  {
+    "id": "kim27",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "Mol kütlesi 18 g/mol olan sudan 36 g kaç moldür?",
+    "options": [
+      "2",
+      "0,5",
+      "18",
+      "648"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "n = m / M = 36 / 18 = 2 mol."
+  },
+  {
+    "id": "kim28",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "Aşağıdakilerden hangisi bir yanma tepkimesine örnektir?",
+    "options": [
+      "Şekerin suda çözünmesi",
+      "Doğal gazın ocakta yakılması",
+      "Buzun erimesi",
+      "Camın kırılması"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Doğal gaz (metan) oksijenle tepkimeye girerek CO₂ ve H₂O oluşturur; diğerleri fiziksel değişimdir."
+  },
+  {
+    "id": "kim29",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "Zn + 2HCl → ZnCl₂ + H₂ tepkimesinin türü nedir?",
+    "options": [
+      "Sentez (birleşme)",
+      "Analiz (ayrışma)",
+      "Yer değiştirme",
+      "Nötralleşme"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Çinko, HCl'deki hidrojenin yerine geçmiş ve H₂ açığa çıkmıştır."
+  },
+  {
+    "id": "kim30",
+    "subject": "Kimya",
+    "topic": "Asitler ve Bazlar",
+    "text": "Bazların turnusol kâğıdına etkisi nasıldır?",
+    "options": [
+      "Mavi turnusolü kırmızıya çevirir.",
+      "Turnusolün rengini değiştirmez.",
+      "Turnusolü sarıya çevirir.",
+      "Kırmızı turnusolü maviye çevirir."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Bazlar kırmızı turnusolü maviye, asitler mavi turnusolü kırmızıya çevirir."
+  },
+  {
+    "id": "kim31",
+    "subject": "Kimya",
+    "topic": "Asitler ve Bazlar",
+    "text": "Asit ile bazın tepkimeye girerek tuz ve su oluşturmasına ne ad verilir?",
+    "options": [
+      "Nötralleşme",
+      "Yanma",
+      "Çözünme",
+      "Elektroliz"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Asit-baz tepkimesine nötralleşme denir."
+  },
+  {
+    "id": "kim32",
+    "subject": "Kimya",
+    "topic": "Asitler ve Bazlar",
+    "text": "HCl + NaOH → ? + H₂O tepkimesinde oluşan tuz hangisidir?",
+    "options": [
+      "NaH",
+      "NaCl",
+      "HClO",
+      "Na₂O"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Asidin H⁺ iyonu ile bazın OH⁻ iyonu su oluşturur; kalan Na⁺ ve Cl⁻ iyonları NaCl tuzunu oluşturur."
+  },
+  {
+    "id": "kim33",
+    "subject": "Kimya",
+    "topic": "Asitler ve Bazlar",
+    "text": "25 °C'de pH değeri 3 olan bir çözelti için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Baziktir; OH⁻ derişimi H⁺ derişiminden büyüktür.",
+      "Nötrdür; H⁺ ve OH⁻ derişimleri eşittir.",
+      "Asidiktir; H⁺ derişimi OH⁻ derişiminden büyüktür.",
+      "Asidiktir; OH⁻ derişimi H⁺ derişiminden büyüktür."
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "pH < 7 olan çözeltiler asidiktir ve [H⁺] > [OH⁻] olur."
+  },
+  {
+    "id": "kim34",
+    "subject": "Kimya",
+    "topic": "Asitler ve Bazlar",
+    "text": "Aşağıdakilerden hangisi bir bazdır?",
+    "options": [
+      "HNO₃",
+      "H₂SO₄",
+      "CH₃COOH",
+      "NaOH"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "NaOH suda OH⁻ iyonu verir; diğerleri asittir."
+  },
+  {
+    "id": "biy7",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Hücre zarının temel görevi nedir?",
+    "options": [
+      "Protein sentezlemek",
+      "Fotosentez yapmak",
+      "Madde giriş-çıkışını kontrol etmek",
+      "Kalıtsal bilgiyi taşımak"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Hücre zarı seçici geçirgendir ve madde alışverişini düzenler."
+  },
+  {
+    "id": "biy8",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Protein sentezinin gerçekleştiği organel hangisidir?",
+    "options": [
+      "Lizozom",
+      "Koful",
+      "Sentrozom",
+      "Ribozom"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Proteinler ribozomlarda amino asitlerin birleştirilmesiyle sentezlenir."
+  },
+  {
+    "id": "biy9",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Aşağıdakilerden hangisi bitki hücresinde bulunup hayvan hücresinde bulunmaz?",
+    "options": [
+      "Mitokondri",
+      "Ribozom",
+      "Hücre duvarı",
+      "Hücre zarı"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Selülozdan yapılmış hücre duvarı bitki hücrelerine özgüdür."
+  },
+  {
+    "id": "biy10",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "2n = 46 kromozomlu bir insan vücut hücresi mitoz bölünme geçirdiğinde oluşan her bir yavru hücrede kaç kromozom bulunur?",
+    "options": [
+      "23",
+      "92",
+      "69",
+      "46"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Mitozda kromozom sayısı korunur; yavru hücreler ana hücreyle aynı sayıda (46) kromozom taşır."
+  },
+  {
+    "id": "biy11",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Mayoz bölünme ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Kromozom sayısı yarıya iner.",
+      "İki yavru hücre oluşur.",
+      "Yalnızca vücut hücrelerinde görülür.",
+      "Oluşan hücreler ana hücreyle genetik olarak aynıdır."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Mayozda 2n'li bir hücreden n kromozomlu dört hücre oluşur ve genetik çeşitlilik sağlanır."
+  },
+  {
+    "id": "biy12",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Krossing-over (parça değişimi) hangi bölünmenin hangi evresinde görülür?",
+    "options": [
+      "Mitoz - Metafaz",
+      "Mayoz II - Anafaz II",
+      "Mayoz I - Profaz I",
+      "Mitoz - Telofaz"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Homolog kromozomlar Profaz I'de sinaps yaparak parça değişimi gerçekleştirir."
+  },
+  {
+    "id": "biy13",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Prokaryot hücrelerde aşağıdakilerden hangisi bulunmaz?",
+    "options": [
+      "Ribozom",
+      "Hücre zarı",
+      "DNA",
+      "Zarla çevrili çekirdek"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Prokaryotlarda DNA sitoplazmada serbest hâldedir; zarla çevrili çekirdek yoktur."
+  },
+  {
+    "id": "biy14",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Aşağıdaki organik bazlardan hangisi DNA'nın yapısında bulunmaz?",
+    "options": [
+      "Adenin",
+      "Guanin",
+      "Sitozin",
+      "Urasil"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "DNA'da A, G, C ve T bulunur; urasil yalnızca RNA'da bulunur."
+  },
+  {
+    "id": "biy15",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Enzimlerle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Tepkimeden sonra yapıları bozularak tükenirler.",
+      "Genellikle protein yapılıdırlar.",
+      "Kimyasal tepkimeleri hızlandırırlar.",
+      "Sıcaklık ve pH'tan etkilenirler."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Enzimler tepkimeden değişmeden çıkar ve tekrar tekrar kullanılabilir."
+  },
+  {
+    "id": "biy16",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "Sınıflandırmada en küçük (en dar) kategori hangisidir?",
+    "options": [
+      "Cins",
+      "Familya",
+      "Tür",
+      "Âlem"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "En dar kategori tür, en geniş kategori âlemdir."
+  },
+  {
+    "id": "biy17",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "İkili adlandırma sistemini geliştiren bilim insanı kimdir?",
+    "options": [
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Carl Linnaeus",
+      "Louis Pasteur"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Linnaeus, canlıları cins ve tür adıyla adlandıran ikili adlandırmayı geliştirmiştir."
+  },
+  {
+    "id": "biy18",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "İkili adlandırmada kullanılan iki kelime sırasıyla neyi belirtir?",
+    "options": [
+      "Âlem ve şube adını",
+      "Familya ve takım adını",
+      "Sınıf ve tür adını",
+      "Cins adını ve tür adını"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Örneğin Homo sapiens'te \"Homo\" cins adı, \"sapiens\" tür adıdır."
+  },
+  {
+    "id": "biy19",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "Aşağıdaki canlılardan hangisi omurgalılar alt şubesinde yer almaz?",
+    "options": [
+      "Ahtapot",
+      "Kurbağa",
+      "Yarasa",
+      "Penguen"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Ahtapot bir yumuşakçadır ve omurgası yoktur."
+  },
+  {
+    "id": "biy20",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "Aşağıdaki canlı gruplarından hangisi prokaryot hücre yapısına sahiptir?",
+    "options": [
+      "Mantarlar",
+      "Bakteriler",
+      "Protistler",
+      "Bitkiler"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Bakterilerde zarla çevrili çekirdek bulunmaz; diğer gruplar ökaryottur."
+  },
+  {
+    "id": "biy21",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "Aynı familyada bulunan iki canlı için aşağıdakilerden hangisi kesinlikle söylenebilir?",
+    "options": [
+      "Aynı cinste yer alırlar.",
+      "Aynı türdendirler.",
+      "Aynı takımda yer alırlar.",
+      "Çiftleşerek verimli döl oluşturabilirler."
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Familya, takımın alt kategorisidir; aynı familyadaki canlılar aynı takımdadır ancak farklı cins ve türlerde olabilirler."
+  },
+  {
+    "id": "biy22",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "Fotosentez sırasında atmosfere verilen gaz hangisidir?",
+    "options": [
+      "Karbondioksit",
+      "Azot",
+      "Hidrojen",
+      "Oksijen"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Fotosentezde CO₂ ve su kullanılarak glikoz üretilir, yan ürün olarak O₂ açığa çıkar."
+  },
+  {
+    "id": "biy23",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "Yoğun egzersiz sırasında insan kas hücrelerinde oksijensiz solunum sonucu biriken madde hangisidir?",
+    "options": [
+      "Laktik asit",
+      "Etil alkol",
+      "Glikoz",
+      "Üre"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Kas hücrelerinde laktik asit fermantasyonu gerçekleşir ve yorgunluğa neden olur."
+  },
+  {
+    "id": "biy24",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "Glikozun oksijenli solunumla tamamen yıkılması sonucu oluşan son ürünler hangileridir?",
+    "options": [
+      "O₂ ve glikoz",
+      "CO₂, H₂O ve ATP",
+      "Laktik asit ve ATP",
+      "Etil alkol ve CO₂"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Oksijenli solunumda glikoz CO₂ ve suya kadar yıkılır, ATP üretilir."
+  },
+  {
+    "id": "biy25",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "İnsanda proteinlerin kimyasal sindirimi ilk olarak nerede başlar?",
+    "options": [
+      "Ağız",
+      "İnce bağırsak",
+      "Mide",
+      "Kalın bağırsak"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Proteinlerin kimyasal sindirimi midede pepsin enzimiyle başlar."
+  },
+  {
+    "id": "biy26",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Ölü organizmaları parçalayarak maddelerin doğaya geri dönmesini sağlayan canlılara ne ad verilir?",
+    "options": [
+      "Üreticiler",
+      "Otçullar",
+      "Etçiller",
+      "Ayrıştırıcılar"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Bakteri ve mantarlar gibi ayrıştırıcılar madde döngüsünü sağlar."
+  },
+  {
+    "id": "biy27",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Ot → Çekirge → Kurbağa → Yılan besin zincirinde ikincil tüketici hangisidir?",
+    "options": [
+      "Kurbağa",
+      "Çekirge",
+      "Yılan",
+      "Ot"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Ot üretici, çekirge birincil, kurbağa ikincil, yılan üçüncül tüketicidir."
+  },
+  {
+    "id": "biy28",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Bir besin piramidinde üst basamaklara çıkıldıkça aktarılan enerji miktarı nasıl değişir?",
+    "options": [
+      "Artar",
+      "Azalır",
+      "Değişmez",
+      "Önce artar sonra azalır"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Her basamakta enerjinin büyük kısmı ısı olarak kaybolur; üst basamaklara yaklaşık %10'u aktarılır."
+  },
+  {
+    "id": "biy29",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Besin zincirinde DDT gibi zararlı maddelerin üst basamaklardaki canlılarda daha yoğun birikmesine ne ad verilir?",
+    "options": [
+      "Ötrofikasyon",
+      "Süksesyon",
+      "Biyolojik birikim",
+      "Fotosentez"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Parçalanamayan maddeler her basamakta birikerek üst tüketicilerde en yüksek derişime ulaşır."
+  },
+  {
+    "id": "biy30",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Belirli bir alanda yaşayan aynı türden bireylerin oluşturduğu topluluğa ne ad verilir?",
+    "options": [
+      "Komünite",
+      "Ekosistem",
+      "Biyosfer",
+      "Popülasyon"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Aynı türün bireyleri popülasyonu, farklı türlerin popülasyonları ise komüniteyi oluşturur."
+  },
+  {
+    "id": "biy31",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Baklagil köklerinde yaşayan ve havadaki azotu bağlayan bakteriler ile baklagiller arasındaki ilişki hangisidir?",
+    "options": [
+      "Mutualizm",
+      "Parazitlik",
+      "Kommensalizm",
+      "Avcılık"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Bakteri bitkiye azot sağlar, bitki de bakteriye besin ve barınak verir; iki taraf da yarar görür."
+  },
+  {
+    "id": "biy32",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Aşağıdakilerden hangisi ekosistemin cansız (abiyotik) bileşenlerindendir?",
+    "options": [
+      "Bakteri",
+      "Sıcaklık",
+      "Mantar",
+      "Yosun"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Sıcaklık, ışık, su ve mineraller cansız bileşenlerdir; diğerleri canlıdır."
+  },
+  {
+    "id": "tar7",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Kurtuluş Savaşı'nda düzenli ordunun kazandığı ilk zafer hangisidir?",
+    "options": [
+      "I. İnönü Muharebesi",
+      "Sakarya Meydan Muharebesi",
+      "Büyük Taarruz",
+      "II. İnönü Muharebesi"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Ocak 1921'deki I. İnönü Muharebesi, düzenli ordunun ilk zaferidir."
+  },
+  {
+    "id": "tar8",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Büyük Taarruz hangi yıl gerçekleştirilmiştir?",
+    "options": [
+      "1920",
+      "1921",
+      "1923",
+      "1922"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Büyük Taarruz 26 Ağustos 1922'de başlamış, 30 Ağustos'ta Başkomutanlık Meydan Muharebesi kazanılmıştır."
+  },
+  {
+    "id": "tar9",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Manda ve himayenin ilk kez reddedildiği kongre hangisidir?",
+    "options": [
+      "Sivas Kongresi",
+      "Balıkesir Kongresi",
+      "Alaşehir Kongresi",
+      "Erzurum Kongresi"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Erzurum Kongresi'nde (1919) manda ve himaye ilk kez kesin olarak reddedilmiştir."
+  },
+  {
+    "id": "tar10",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Amasya Genelgesi'ndeki \"Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.\" ifadesi aşağıdakilerden hangisini gösterir?",
+    "options": [
+      "Millî egemenliğe dayalı bir mücadele anlayışını",
+      "Saltanatın güçlendirileceğini",
+      "İtilaf Devletleri ile iş birliği yapılacağını",
+      "Manda yönetiminin kabul edildiğini"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Kurtuluşun millet eliyle sağlanacağı vurgusu, millî egemenlik anlayışını yansıtır."
+  },
+  {
+    "id": "tar11",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Sakarya Meydan Muharebesi'nden sonra TBMM tarafından Mustafa Kemal'e hangi rütbe ve unvan verilmiştir?",
+    "options": [
+      "Mareşal rütbesi ve Gazi unvanı",
+      "Başkomutanlık",
+      "Ordu müfettişliği",
+      "Paşa unvanı"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Sakarya zaferinin ardından TBMM, Mustafa Kemal'e mareşal rütbesi ve gazi unvanını vermiştir. Başkomutanlık ise savaştan önce verilmişti."
+  },
+  {
+    "id": "tar12",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Kurtuluş Savaşı'nın silahlı mücadele dönemini sona erdiren antlaşma hangisidir?",
+    "options": [
+      "Lozan Barış Antlaşması",
+      "Mondros Ateşkes Antlaşması",
+      "Sevr Antlaşması",
+      "Mudanya Ateşkes Antlaşması"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Büyük Taarruz'un ardından imzalanan Mudanya Ateşkesi (1922) ile silahlı mücadele sona ermiştir."
+  },
+  {
+    "id": "tar13",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "TBMM'nin uluslararası alanda imzaladığı ilk antlaşma hangisidir?",
+    "options": [
+      "Moskova Antlaşması",
+      "Ankara Antlaşması",
+      "Gümrü Antlaşması",
+      "Kars Antlaşması"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Doğu Cephesi'nde Ermenistan ile imzalanan Gümrü Antlaşması (1920), TBMM'nin ilk uluslararası antlaşmasıdır."
+  },
+  {
+    "id": "tar14",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "İstiklal Marşı'nın şairi kimdir?",
+    "options": [
+      "Namık Kemal",
+      "Ziya Gökalp",
+      "Tevfik Fikret",
+      "Mehmet Akif Ersoy"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "İstiklal Marşı, Mehmet Akif Ersoy tarafından yazılmış ve 1921'de TBMM'de kabul edilmiştir."
+  },
+  {
+    "id": "tar15",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "Osmanlı Devleti'nin Birinci Dünya Savaşı'ndan çekilmesini sağlayan Mondros Ateşkes Antlaşması hangi yıl imzalanmıştır?",
+    "options": [
+      "1918",
+      "1914",
+      "1919",
+      "1920"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Mondros Ateşkes Antlaşması 30 Ekim 1918'de imzalanmıştır."
+  },
+  {
+    "id": "tar16",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Saltanat hangi yıl kaldırılmıştır?",
+    "options": [
+      "1920",
+      "1922",
+      "1923",
+      "1924"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Saltanat 1 Kasım 1922'de TBMM kararıyla kaldırılmıştır."
+  },
+  {
+    "id": "tar17",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Halifelik hangi yıl kaldırılmıştır?",
+    "options": [
+      "1922",
+      "1923",
+      "1924",
+      "1926"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Halifelik 3 Mart 1924'te kaldırılmıştır."
+  },
+  {
+    "id": "tar18",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Türkiye'nin bağımsızlığının uluslararası alanda tanındığı antlaşma hangisidir?",
+    "options": [
+      "Sevr Antlaşması",
+      "Mudanya Ateşkes Antlaşması",
+      "Mondros Ateşkes Antlaşması",
+      "Lozan Barış Antlaşması"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "24 Temmuz 1923'te imzalanan Lozan Antlaşması ile yeni Türk devletinin bağımsızlığı tanınmıştır."
+  },
+  {
+    "id": "tar19",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Türk kadınlarına milletvekili seçme ve seçilme hakkı hangi yıl tanınmıştır?",
+    "options": [
+      "1934",
+      "1930",
+      "1926",
+      "1923"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Kadınlar 1930'da belediye, 1934'te milletvekili seçimlerinde seçme ve seçilme hakkı kazanmıştır."
+  },
+  {
+    "id": "tar20",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Yeni Türk harfleri hangi yıl kabul edilmiştir?",
+    "options": [
+      "1925",
+      "1928",
+      "1932",
+      "1934"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Latin esaslı yeni Türk harfleri 1 Kasım 1928'de kabul edilmiştir."
+  },
+  {
+    "id": "tar21",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Tevhid-i Tedrisat Kanunu ile aşağıdakilerden hangisi amaçlanmıştır?",
+    "options": [
+      "Kadınlara seçme hakkı verilmesi",
+      "Ölçü birimlerinin değiştirilmesi",
+      "Eğitim ve öğretimin birleştirilmesi",
+      "Soyadı kullanılmasının zorunlu hâle getirilmesi"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "1924'te çıkarılan Tevhid-i Tedrisat Kanunu ile tüm eğitim kurumları Maarif Vekâleti'ne bağlanmıştır."
+  },
+  {
+    "id": "tar22",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "Aşağıdakilerden hangisi Atatürk ilkelerinden biri değildir?",
+    "options": [
+      "Halkçılık",
+      "Laiklik",
+      "İnkılapçılık",
+      "Liberalizm"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Atatürk ilkeleri: Cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik ve inkılapçılıktır."
+  },
+  {
+    "id": "tar23",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "Din ve devlet işlerinin birbirinden ayrılmasını ifade eden Atatürk ilkesi hangisidir?",
+    "options": [
+      "Laiklik",
+      "Halkçılık",
+      "Devletçilik",
+      "Milliyetçilik"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Laiklik, devlet yönetiminde din ile devlet işlerinin ayrılmasıdır."
+  },
+  {
+    "id": "tar24",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "Özel sektörün yetersiz kaldığı alanlarda devletin ekonomik yatırım yapmasını öngören ilke hangisidir?",
+    "options": [
+      "Laiklik",
+      "Devletçilik",
+      "Halkçılık",
+      "İnkılapçılık"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Devletçilik ilkesi gereği 1930'larda devlet eliyle fabrikalar kurulmuştur."
+  },
+  {
+    "id": "tar25",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "Soyadı Kanunu ile ağa, bey, paşa gibi ayrıcalık bildiren unvanların kaldırılması en çok hangi ilkeyle ilgilidir?",
+    "options": [
+      "Devletçilik",
+      "Laiklik",
+      "Halkçılık",
+      "Cumhuriyetçilik"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Halkçılık, kanun önünde eşitliği ve sınıf ayrıcalıklarının kaldırılmasını savunur."
+  },
+  {
+    "id": "tar26",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "Millî egemenliği esas alan ve yönetimin halkın seçtiği temsilciler aracılığıyla yürütülmesini öngören ilke hangisidir?",
+    "options": [
+      "Devletçilik",
+      "İnkılapçılık",
+      "Milliyetçilik",
+      "Cumhuriyetçilik"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Cumhuriyetçilik, egemenliğin millete ait olduğu ve seçimle oluşan bir yönetimi esas alır."
+  },
+  {
+    "id": "tar27",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "Türk Tarih Kurumu ve Türk Dil Kurumu'nun kurulması doğrudan hangi ilkeyle ilişkilidir?",
+    "options": [
+      "Milliyetçilik",
+      "Devletçilik",
+      "Laiklik",
+      "Halkçılık"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Bu kurumlar Türk tarihini ve dilini araştırarak millî kültürü güçlendirmek amacıyla kurulmuştur."
+  },
+  {
+    "id": "tar28",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "İkinci Dünya Savaşı hangi yıl başlamıştır?",
+    "options": [
+      "1914",
+      "1939",
+      "1918",
+      "1945"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "İkinci Dünya Savaşı 1939'da Almanya'nın Polonya'yı işgaliyle başlamıştır."
+  },
+  {
+    "id": "tar29",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "Birinci Dünya Savaşı'nın başlamasına kıvılcım olan olay hangisidir?",
+    "options": [
+      "Almanya'nın Polonya'yı işgal etmesi",
+      "Japonya'nın Pearl Harbor'a saldırması",
+      "Avusturya-Macaristan veliahdının Saraybosna'da öldürülmesi",
+      "Rusya'da Bolşevik İhtilali'nin çıkması"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Veliaht Franz Ferdinand'ın 1914'te Saraybosna'da öldürülmesi savaşı başlatmıştır."
+  },
+  {
+    "id": "tar30",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "Birinci Dünya Savaşı'nda Osmanlı Devleti'nin kazandığı ve İstanbul'un işgalini geciktiren cephe hangisidir?",
+    "options": [
+      "Kafkas Cephesi",
+      "Kanal Cephesi",
+      "Irak Cephesi",
+      "Çanakkale Cephesi"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Çanakkale zaferi (1915) ile İtilaf Devletleri'nin boğazları geçip İstanbul'u alma planı başarısız olmuştur."
+  },
+  {
+    "id": "tar31",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "Birinci Dünya Savaşı sonunda Osmanlı Devleti ile imzalanan ancak hiçbir zaman yürürlüğe girmeyen antlaşma hangisidir?",
+    "options": [
+      "Sevr Antlaşması",
+      "Mondros Ateşkes Antlaşması",
+      "Versay Antlaşması",
+      "Lozan Barış Antlaşması"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Sevr Antlaşması (1920) Osmanlı Meclis-i Mebusanı'nda onaylanmadığı ve Kurtuluş Savaşı kazanıldığı için uygulanamamıştır."
+  },
+  {
+    "id": "tar32",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "İkinci Dünya Savaşı'nın ardından 1945'te uluslararası barışı korumak amacıyla kurulan örgüt hangisidir?",
+    "options": [
+      "Milletler Cemiyeti",
+      "Birleşmiş Milletler",
+      "Avrupa Birliği",
+      "Varşova Paktı"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Birleşmiş Milletler (BM) 1945'te kurulmuştur. Milletler Cemiyeti ise I. Dünya Savaşı'ndan sonra kurulmuştu."
+  },
+  {
+    "id": "cog7",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Akdeniz ikliminin doğal bitki örtüsü hangisidir?",
+    "options": [
+      "Bozkır",
+      "Tundra",
+      "Savan",
+      "Maki"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Akdeniz ikliminde yazları kurak geçtiği için maki adı verilen çalılıklar yaygındır."
+  },
+  {
+    "id": "cog8",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "İç Anadolu'da görülen karasal iklimin doğal bitki örtüsü hangisidir?",
+    "options": [
+      "Maki",
+      "Tropikal orman",
+      "Tundra",
+      "Bozkır"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Karasal iklimde ilkbahar yağışlarıyla yeşeren, yazın kuruyan bozkırlar görülür."
+  },
+  {
+    "id": "cog9",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Troposferde yükseltiye bağlı olarak sıcaklık her 100 metrede ortalama kaç °C azalır?",
+    "options": [
+      "0,5",
+      "1",
+      "2",
+      "5"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Sıcaklık yükseldikçe her 100 m'de ortalama 0,5 °C azalır."
+  },
+  {
+    "id": "cog10",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Kuzey Yarım Küre'de güneye bakan yamaçların kuzeye bakan yamaçlardan daha sıcak olmasının temel nedeni nedir?",
+    "options": [
+      "Denize daha yakın olması",
+      "Daha fazla yağış alması",
+      "Yükseltisinin daha az olması",
+      "Güneş ışınlarını daha dik açıyla alması"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Kuzey Yarım Küre'de güneş ışınları güneyden geldiği için güney yamaçlar ışınları daha dik açıyla alır."
+  },
+  {
+    "id": "cog11",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Türkiye'de yıllık yağış miktarının en fazla olduğu kıyı kesimi hangisidir?",
+    "options": [
+      "Doğu Karadeniz kıyıları",
+      "Akdeniz kıyıları",
+      "Ege kıyıları",
+      "Marmara kıyıları"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Nemli rüzgârların kıyıya paralel dağlara çarpmasıyla en fazla yağış Doğu Karadeniz'de (Rize çevresi) görülür."
+  },
+  {
+    "id": "cog12",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Aşağıdakilerden hangisi iklim elemanlarından biri değildir?",
+    "options": [
+      "Sıcaklık",
+      "Nem",
+      "Yer şekilleri",
+      "Rüzgâr"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Yer şekilleri iklimi etkileyen bir faktördür; sıcaklık, nem, rüzgâr ve basınç ise iklim elemanlarıdır."
+  },
+  {
+    "id": "cog13",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Dağların kıyıya paralel uzandığı bölgelerde aşağıdakilerden hangisi görülür?",
+    "options": [
+      "Kıyı ile iç kesimler arasındaki sıcaklık farkı azalır.",
+      "Yağış miktarı kıyıdan iç kesimlere doğru artar.",
+      "Deniz etkisi iç kesimlere kolayca sokulamaz.",
+      "Kıyıda karasal iklim görülür."
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Paralel dağlar nemli deniz havasının içeri girmesini engeller; kıyı ile iç kesim arasında iklim farkı belirginleşir."
+  },
+  {
+    "id": "cog14",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Türkiye'nin en yüksek dağı hangisidir?",
+    "options": [
+      "Erciyes Dağı",
+      "Uludağ",
+      "Süphan Dağı",
+      "Ağrı Dağı"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Ağrı Dağı yaklaşık 5137 m yükseltisiyle Türkiye'nin en yüksek dağıdır."
+  },
+  {
+    "id": "cog15",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Türkiye'nin yüzölçümü en büyük gölü hangisidir?",
+    "options": [
+      "Van Gölü",
+      "Tuz Gölü",
+      "Beyşehir Gölü",
+      "Eğirdir Gölü"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Van Gölü, Türkiye'nin en büyük gölüdür."
+  },
+  {
+    "id": "cog16",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Akarsular tarafından derin vadilerle yarılmış, çevresine göre yüksekte kalmış geniş düzlüklere ne ad verilir?",
+    "options": [
+      "Ova",
+      "Plato",
+      "Delta",
+      "Kıyı ovası"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Platolar yüksekte kalmış ve akarsularla derince yarılmış düzlüklerdir."
+  },
+  {
+    "id": "cog17",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Akarsuların taşıdığı malzemeleri denize döküldükleri yerde biriktirmesiyle oluşan yer şekli hangisidir?",
+    "options": [
+      "Kanyon",
+      "Peri bacası",
+      "Delta",
+      "Lapya"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Akıntısı zayıf, kıta sahanlığı geniş kıyılarda biriken alüvyonlar delta ovalarını oluşturur."
+  },
+  {
+    "id": "cog18",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Kalker (kireç taşı) gibi kayaçların suda çözünmesiyle oluşan karstik yer şekli hangisidir?",
+    "options": [
+      "Delta",
+      "Moren",
+      "Barkan",
+      "Obruk"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Obruk, kalkerin çözünmesi ve tavanın çökmesiyle oluşan karstik bir şekildir. Moren buzul, barkan rüzgâr kökenlidir."
+  },
+  {
+    "id": "cog19",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "1:500.000 ölçekli bir haritada 4 cm olarak ölçülen iki nokta arasındaki gerçek uzaklık kaç km'dir?",
+    "options": [
+      "20",
+      "2",
+      "200",
+      "125"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Gerçek uzaklık = 4 · 500.000 = 2.000.000 cm = 20 km."
+  },
+  {
+    "id": "cog20",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Bir yerde km²'ye düşen ortalama insan sayısına ne ad verilir?",
+    "options": [
+      "Nüfus artış hızı",
+      "Aritmetik nüfus yoğunluğu",
+      "Tarımsal nüfus yoğunluğu",
+      "Doğum oranı"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Aritmetik nüfus yoğunluğu = toplam nüfus / yüzölçüm (km²)."
+  },
+  {
+    "id": "cog21",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Bir ülkenin nüfus piramidinin tabanının geniş, tepesinin dar olması neyi gösterir?",
+    "options": [
+      "Yaşlı nüfus oranının yüksek olduğunu",
+      "Ortalama yaşam süresinin uzun olduğunu",
+      "Doğum oranının yüksek olduğunu",
+      "Nüfus artış hızının düşük olduğunu"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Geniş taban, genç ve çocuk nüfusun fazla, yani doğum oranının yüksek olduğunu gösterir."
+  },
+  {
+    "id": "cog22",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Yüzölçümü 800 km², nüfusu 40.000 olan bir ilçenin aritmetik nüfus yoğunluğu kaç kişi/km²'dir?",
+    "options": [
+      "500",
+      "20",
+      "5",
+      "50"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "40.000 / 800 = 50 kişi/km²."
+  },
+  {
+    "id": "cog23",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Türkiye'de nüfusun kıyılarda ve büyük şehirlerde yoğunlaşmasının temel nedeni aşağıdakilerden hangisidir?",
+    "options": [
+      "Sanayi, ticaret ve iş olanaklarının fazla olması",
+      "Yükseltinin fazla olması",
+      "Karasal iklimin görülmesi",
+      "Tarım alanlarının az olması"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Ekonomik faaliyetlerin çeşitli olduğu yerler iş olanağı sunduğu için nüfusu çeker."
+  },
+  {
+    "id": "cog24",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "İnsanların yaşadıkları yerden başka bir yere yerleşmek amacıyla yer değiştirmesine ne ad verilir?",
+    "options": [
+      "Nüfus sayımı",
+      "Göç",
+      "Nüfus yoğunluğu",
+      "Doğal artış"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Sürekli ya da uzun süreli yerleşmek amacıyla yapılan yer değiştirmeye göç denir."
+  },
+  {
+    "id": "cog25",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Bir ülkede doğum oranı binde 18, ölüm oranı binde 6 ise doğal nüfus artış hızı kaçtır?",
+    "options": [
+      "Binde 24",
+      "Binde 3",
+      "Binde 12",
+      "Binde 6"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Doğal artış hızı = doğum oranı - ölüm oranı = 18 - 6 = binde 12."
+  },
+  {
+    "id": "cog26",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Hakkari ve çevresinde nüfusun seyrek olmasının temel nedeni aşağıdakilerden hangisidir?",
+    "options": [
+      "Deniz kıyısında bulunması",
+      "Sanayinin çok gelişmiş olması",
+      "Geniş ve verimli ovalara sahip olması",
+      "Engebeli arazi ve sert iklim koşulları"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Yüksek ve engebeli arazi ile uzun, soğuk kışlar tarım ve ulaşımı zorlaştırır; bu da nüfusu azaltır."
+  },
+  {
+    "id": "cog27",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "Türkiye kaç coğrafi bölgeye ayrılmıştır?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Türkiye, 1941'deki I. Coğrafya Kongresi'nde 7 coğrafi bölgeye ayrılmıştır."
+  },
+  {
+    "id": "cog28",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "Türkiye'de fındık ve çay üretiminin en fazla yapıldığı bölge hangisidir?",
+    "options": [
+      "Marmara Bölgesi",
+      "Karadeniz Bölgesi",
+      "Ege Bölgesi",
+      "Akdeniz Bölgesi"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Her mevsim yağışlı iklimi nedeniyle fındık ve çay en çok Karadeniz Bölgesi'nde yetişir."
+  },
+  {
+    "id": "cog29",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "Türkiye'nin en az yağış alan bölgesi hangisidir?",
+    "options": [
+      "Karadeniz Bölgesi",
+      "Marmara Bölgesi",
+      "İç Anadolu Bölgesi",
+      "Akdeniz Bölgesi"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Çevresinin dağlarla çevrili olması nedeniyle İç Anadolu en az yağış alan bölgedir."
+  },
+  {
+    "id": "cog30",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "Türkiye'nin yüzölçümü en büyük coğrafi bölgesi hangisidir?",
+    "options": [
+      "İç Anadolu Bölgesi",
+      "Karadeniz Bölgesi",
+      "Akdeniz Bölgesi",
+      "Doğu Anadolu Bölgesi"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Doğu Anadolu, yüzölçümü en büyük bölgemizdir; İç Anadolu ikinci sıradadır."
+  },
+  {
+    "id": "cog31",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "GAP (Güneydoğu Anadolu Projesi) kapsamında başlıca hangi akarsulardan yararlanılmaktadır?",
+    "options": [
+      "Fırat ve Dicle",
+      "Kızılırmak ve Yeşilırmak",
+      "Sakarya ve Porsuk",
+      "Seyhan ve Ceyhan"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "GAP, Fırat ve Dicle üzerinde kurulan barajlarla sulama ve enerji üretimini amaçlar."
+  },
+  {
+    "id": "cog32",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "Türkiye'nin en kalabalık ili olan İstanbul hangi coğrafi bölgede yer alır?",
+    "options": [
+      "Karadeniz Bölgesi",
+      "Marmara Bölgesi",
+      "Ege Bölgesi",
+      "İç Anadolu Bölgesi"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "İstanbul, Marmara Bölgesi'nde yer alır."
+  },
+  {
+    "id": "mat38",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "24 sayısının pozitif bölenlerinin sayısı kaçtır?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "10"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "24 = 2³ · 3 olduğundan pozitif bölen sayısı (3 + 1) · (1 + 1) = 8'dir."
+  },
+  {
+    "id": "mat39",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "0,5 + 0,25 · 4 işleminin sonucu kaçtır?",
+    "options": [
+      "0,75",
+      "1,25",
+      "1,5",
+      "3"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Önce çarpma yapılır: 0,25 · 4 = 1. Sonra 0,5 + 1 = 1,5."
+  },
+  {
+    "id": "mat40",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "12 ile 18 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+    "options": [
+      "6",
+      "36",
+      "54",
+      "72"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "12 = 2² · 3 ve 18 = 2 · 3² olduğundan EKOK = 2² · 3² = 36."
+  },
+  {
+    "id": "mat41",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "Rakamları birbirinden farklı üç basamaklı en büyük çift sayı kaçtır?",
+    "options": [
+      "976",
+      "986",
+      "987",
+      "998"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Yüzler 9, onlar 8 seçilir; birler basamağı 9 ve 8'den farklı en büyük çift rakam olan 6'dır: 986."
+  },
+  {
+    "id": "mat42",
+    "subject": "Matematik",
+    "topic": "Sayılar",
+    "text": "a ve b birer rakam olmak üzere dört basamaklı 3a5b sayısı hem 5 hem de 9 ile tam bölünebilmektedir. a'nın alabileceği değerlerin toplamı kaçtır?",
+    "options": [
+      "1",
+      "5",
+      "6",
+      "10"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "5 ile bölünebilme için b = 0 veya 5'tir. 9 ile bölünebilme için 3 + a + 5 + b toplamı 9'un katı olmalıdır. b = 0 ise a = 1, b = 5 ise a = 5 olur. Toplam 1 + 5 = 6."
+  },
+  {
+    "id": "mat43",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "x/3 + 2 = 6 denkleminin çözümü kaçtır?",
+    "options": [
+      "8",
+      "12",
+      "18",
+      "24"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "x/3 = 6 − 2 = 4 olduğundan x = 4 · 3 = 12."
+  },
+  {
+    "id": "mat44",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "a = 3 ve b = −2 için 2a² − b ifadesinin değeri kaçtır?",
+    "options": [
+      "14",
+      "16",
+      "20",
+      "38"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "2 · 3² − (−2) = 18 + 2 = 20."
+  },
+  {
+    "id": "mat45",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "(x + 3)² ifadesinin açılımı aşağıdakilerden hangisidir?",
+    "options": [
+      "x² + 6x + 9",
+      "x² + 9",
+      "x² + 3x + 9",
+      "x² + 6x + 6"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "(a + b)² = a² + 2ab + b² olduğundan (x + 3)² = x² + 6x + 9."
+  },
+  {
+    "id": "mat46",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "3(x − 2) − 2(x + 1) = 4 denkleminin çözümü kaçtır?",
+    "options": [
+      "4",
+      "8",
+      "10",
+      "12"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "3x − 6 − 2x − 2 = 4 → x − 8 = 4 → x = 12."
+  },
+  {
+    "id": "mat47",
+    "subject": "Matematik",
+    "topic": "Cebir ve Denklemler",
+    "text": "x² − 4x + k = 0 denkleminin birbirine eşit (çakışık) iki kökü olması için k kaç olmalıdır?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Çakışık kök için diskriminant sıfır olmalıdır: Δ = (−4)² − 4 · 1 · k = 16 − 4k = 0 → k = 4."
+  },
+  {
+    "id": "mat48",
+    "subject": "Matematik",
+    "topic": "Fonksiyonlar",
+    "text": "f(x) = 5 − 2x ise f(−1) kaçtır?",
+    "options": [
+      "−7",
+      "3",
+      "4",
+      "7"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "f(−1) = 5 − 2 · (−1) = 5 + 2 = 7."
+  },
+  {
+    "id": "mat49",
+    "subject": "Matematik",
+    "topic": "Fonksiyonlar",
+    "text": "f(x) = 4x + 1 olmak üzere f(x) = 13 eşitliğini sağlayan x değeri kaçtır?",
+    "options": [
+      "3",
+      "4",
+      "12",
+      "53"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "4x + 1 = 13 → 4x = 12 → x = 3."
+  },
+  {
+    "id": "mat50",
+    "subject": "Matematik",
+    "topic": "Fonksiyonlar",
+    "text": "f(x) = x² + 2x ve g(x) = x − 1 ise (g∘f)(2) kaçtır?",
+    "options": [
+      "3",
+      "7",
+      "8",
+      "9"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Önce f(2) = 4 + 4 = 8 bulunur. Sonra g(8) = 8 − 1 = 7."
+  },
+  {
+    "id": "mat51",
+    "subject": "Matematik",
+    "topic": "Fonksiyonlar",
+    "text": "f(x) = ax + 3 fonksiyonunda f(2) = 11 ise a kaçtır?",
+    "options": [
+      "2",
+      "4",
+      "7",
+      "8"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "f(2) = 2a + 3 = 11 → 2a = 8 → a = 4."
+  },
+  {
+    "id": "mat52",
+    "subject": "Matematik",
+    "topic": "Fonksiyonlar",
+    "text": "x ≠ 3 olmak üzere f(x) = (2x + 1) / (x − 3) fonksiyonu için f⁻¹(3) kaçtır?",
+    "options": [
+      "−4",
+      "7",
+      "8",
+      "10"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "f⁻¹(3) = a ise f(a) = 3'tür: (2a + 1) / (a − 3) = 3 → 2a + 1 = 3a − 9 → a = 10. Kontrol: f(10) = 21/7 = 3."
+  },
+  {
+    "id": "mat53",
+    "subject": "Matematik",
+    "topic": "Geometri",
+    "text": "Bir kenarı 7 cm olan karenin alanı kaç cm²'dir?",
+    "options": [
+      "14",
+      "28",
+      "49",
+      "56"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Karenin alanı = kenar² = 7² = 49 cm²."
+  },
+  {
+    "id": "mat54",
+    "subject": "Matematik",
+    "topic": "Geometri",
+    "text": "Bütünler iki açıdan biri 65° ise diğeri kaç derecedir?",
+    "options": [
+      "25",
+      "105",
+      "115",
+      "125"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Bütünler açıların toplamı 180°'dir: 180 − 65 = 115°."
+  },
+  {
+    "id": "mat55",
+    "subject": "Matematik",
+    "topic": "Geometri",
+    "text": "Bir dik üçgende hipotenüsün uzunluğu 13 cm, dik kenarlardan biri 5 cm ise diğer dik kenar kaç cm'dir?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "18"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Pisagor bağıntısına göre 13² = 5² + x² → 169 = 25 + x² → x² = 144 → x = 12."
+  },
+  {
+    "id": "mat56",
+    "subject": "Matematik",
+    "topic": "Geometri",
+    "text": "Bir dış açısı 40° olan düzgün çokgen kaç kenarlıdır?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Düzgün çokgende dış açılar toplamı 360°'dir: 360 / 40 = 9 kenar."
+  },
+  {
+    "id": "mat57",
+    "subject": "Matematik",
+    "topic": "Geometri",
+    "text": "Ayrıtları 2 cm, 3 cm ve 4 cm olan dikdörtgenler prizmasının yüzey alanı kaç cm²'dir?",
+    "options": [
+      "24",
+      "26",
+      "48",
+      "52"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Yüzey alanı = 2 · (2·3 + 2·4 + 3·4) = 2 · (6 + 8 + 12) = 52 cm²."
+  },
+  {
+    "id": "mat58",
+    "subject": "Matematik",
+    "topic": "Olasılık ve İstatistik",
+    "text": "4, 7, 7, 9, 7, 3 veri grubunun tepe değeri (modu) kaçtır?",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "9"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Tepe değer en çok tekrar eden veridir; 7 sayısı 3 kez tekrar etmektedir."
+  },
+  {
+    "id": "mat59",
+    "subject": "Matematik",
+    "topic": "Olasılık ve İstatistik",
+    "text": "Bir zar atıldığında üst yüze 4'ten büyük bir sayı gelme olasılığı kaçtır?",
+    "options": [
+      "1/3",
+      "1/6",
+      "1/2",
+      "2/3"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "4'ten büyük sayılar 5 ve 6'dır. Olasılık = 2/6 = 1/3."
+  },
+  {
+    "id": "mat60",
+    "subject": "Matematik",
+    "topic": "Olasılık ve İstatistik",
+    "text": "4 kişi yan yana bir sıraya kaç farklı şekilde dizilebilir?",
+    "options": [
+      "4",
+      "12",
+      "16",
+      "24"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "n kişinin bir sıraya dizilişi n! kadardır: 4! = 4 · 3 · 2 · 1 = 24."
+  },
+  {
+    "id": "mat61",
+    "subject": "Matematik",
+    "topic": "Olasılık ve İstatistik",
+    "text": "12, 5, 20, 8, 15 veri grubunun açıklığı kaçtır?",
+    "options": [
+      "8",
+      "12",
+      "15",
+      "20"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Açıklık = en büyük değer − en küçük değer = 20 − 5 = 15."
+  },
+  {
+    "id": "mat62",
+    "subject": "Matematik",
+    "topic": "Olasılık ve İstatistik",
+    "text": "İki zar birlikte atıldığında üst yüzlerdeki sayıların toplamının 7 olma olasılığı kaçtır?",
+    "options": [
+      "1/6",
+      "1/12",
+      "5/36",
+      "7/36"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Toplam 36 eşit olası durum vardır. Toplamı 7 olanlar (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) olmak üzere 6 tanedir: 6/36 = 1/6."
+  },
+  {
+    "id": "mat63",
+    "subject": "Matematik",
+    "topic": "Problemler",
+    "text": "30 kişilik bir sınıftaki öğrencilerin %40'ı kızdır. Bu sınıfta kaç erkek öğrenci vardır?",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "20"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Kız öğrenci sayısı 30 · 40/100 = 12'dir. Erkek öğrenci sayısı 30 − 12 = 18."
+  },
+  {
+    "id": "mat64",
+    "subject": "Matematik",
+    "topic": "Problemler",
+    "text": "Ardışık üç doğal sayının toplamı 48 ise bu sayıların en büyüğü kaçtır?",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Sayılar n, n + 1, n + 2 olsun: 3n + 3 = 48 → n = 15. Sayılar 15, 16, 17'dir; en büyüğü 17."
+  },
+  {
+    "id": "mat65",
+    "subject": "Matematik",
+    "topic": "Problemler",
+    "text": "Bir annenin yaşı kızının yaşının 4 katıdır. 5 yıl sonra annenin yaşı kızının yaşının 3 katı olacaktır. Kızın bugünkü yaşı kaçtır?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "15"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Kızın yaşı k olsun. 4k + 5 = 3(k + 5) → 4k + 5 = 3k + 15 → k = 10."
+  },
+  {
+    "id": "mat66",
+    "subject": "Matematik",
+    "topic": "Problemler",
+    "text": "Maliyeti 80 TL olan bir ürün %25 kârla satılırsa satış fiyatı kaç TL olur?",
+    "options": [
+      "95",
+      "100",
+      "105",
+      "120"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Kâr = 80 · 25/100 = 20 TL. Satış fiyatı = 80 + 20 = 100 TL."
+  },
+  {
+    "id": "mat67",
+    "subject": "Matematik",
+    "topic": "Problemler",
+    "text": "Aralarında 360 km uzaklık bulunan iki araç, saatte 70 km ve 50 km hızlarla aynı anda birbirlerine doğru yola çıkıyor. Karşılaşmadan önce aralarındaki uzaklık kaç saat sonra 120 km olur?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Araçlar birbirine saatte 70 + 50 = 120 km yaklaşır. Kapanması gereken uzaklık 360 − 120 = 240 km'dir: 240 / 120 = 2 saat."
+  },
+  {
+    "id": "tur34",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Sözcükte Anlam",
+    "text": "Aşağıdaki sözcük çiftlerinden hangisi zıt (karşıt) anlamlıdır?",
+    "options": [
+      "okul - mektep",
+      "ak - kara",
+      "siyah - kara",
+      "kırmızı - al"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "\"Ak\" (beyaz) ile \"kara\" (siyah) zıt anlamlıdır. Diğer çiftler eş anlamlıdır."
+  },
+  {
+    "id": "tur35",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Sözcükte Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde \"tatlı\" sözcüğü mecaz anlamda kullanılmıştır?",
+    "options": [
+      "Yemekten sonra tatlı yedik.",
+      "Bu karpuz çok tatlıymış.",
+      "Annem bayram için tatlı yaptı.",
+      "Bize durumu tatlı bir dille anlattı."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "\"Tatlı bir dil\" ifadesinde sözcük \"hoşa giden, yumuşak\" anlamında mecaz olarak kullanılmıştır. Diğerlerinde tat ya da yiyecek anlamındadır."
+  },
+  {
+    "id": "tur36",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Sözcükte Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde ikileme kullanılmıştır?",
+    "options": [
+      "Kitabını masanın üstüne bıraktı.",
+      "Akşam eve geç döndü.",
+      "Bu yıl çok kar yağdı.",
+      "Çocuklar bahçede koşa koşa oynuyordu."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "\"Koşa koşa\" sözcüğün tekrarıyla oluşmuş bir ikilemedir."
+  },
+  {
+    "id": "tur37",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Sözcükte Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde \"göz\" sözcüğü yan anlamda kullanılmıştır?",
+    "options": [
+      "Gözüne toz kaçınca ağlamaya başladı.",
+      "Doktor gözlerini dikkatle muayene etti.",
+      "Havluları dolabın üst gözüne koydu.",
+      "Kedinin yeşil gözleri vardı."
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "\"Dolabın gözü\" ifadesinde sözcük, temel anlamıyla ilgili olarak \"bölme\" anlamında yan anlamda kullanılmıştır."
+  },
+  {
+    "id": "tur38",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Sözcükte Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde deyim kullanılmıştır?",
+    "options": [
+      "Sabah erkenden kalkıp kahvaltı yaptık.",
+      "Bu haberi duyunca küplere bindi.",
+      "Kardeşim yeni bir bisiklet aldı.",
+      "Yarınki toplantı saat onda başlayacak."
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "\"Küplere binmek\" (çok öfkelenmek) kalıplaşmış, mecaz anlamlı bir deyimdir."
+  },
+  {
+    "id": "tur39",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Cümlede Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde öznel bir yargı vardır?",
+    "options": [
+      "Film, saat 20.00'de başlayacak.",
+      "Su, deniz seviyesinde 100 °C'de kaynar.",
+      "Bu film, yılın en etkileyici yapımıydı.",
+      "Kitap 250 sayfadan oluşuyor."
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "\"En etkileyici\" değerlendirmesi kişiden kişiye değişebilen bir yargıdır; bu nedenle öznel bir anlatımdır."
+  },
+  {
+    "id": "tur40",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Cümlede Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde karşılaştırma yapılmıştır?",
+    "options": [
+      "Kar yağdığı için okullar tatil edildi.",
+      "Sabah erkenden kalkıp spor yaptı.",
+      "Bu yılki kış, geçen yılkinden daha soğuk geçti.",
+      "Kitap okumak için kütüphaneye gitti."
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Bu yılki kış ile geçen yılki kış \"daha\" sözcüğüyle karşılaştırılmıştır."
+  },
+  {
+    "id": "tur41",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Cümlede Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde abartma (mübalağa) vardır?",
+    "options": [
+      "Çantasını alıp hızla evden çıktı.",
+      "Yarın havanın yağmurlu olacağı söyleniyor.",
+      "Bu kitabı geçen ay okumuştum.",
+      "Bu çantanın içinde dünya kadar eşya var."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "\"Dünya kadar eşya\" ifadesinde eşyaların çokluğu gerçekte olduğundan çok büyük gösterilmiştir."
+  },
+  {
+    "id": "tur42",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Cümlede Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde olasılık (ihtimal) anlamı vardır?",
+    "options": [
+      "Akşam yemeğinden sonra yürüyüşe çıktık.",
+      "Akşama doğru yağmur yağabilir.",
+      "Yağmur yağdığı için şemsiyemi aldım.",
+      "Kardeşim her sabah süt içer."
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "\"Yağabilir\" ifadesi, olayın gerçekleşmesinin kesin olmadığını, olasılık bildirdiğini gösterir."
+  },
+  {
+    "id": "tur43",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Cümlede Anlam",
+    "text": "Aşağıdaki cümlelerin hangisinde ön yargı vardır?",
+    "options": [
+      "Onun yazdığı kitabı okumadım ama kesinlikle sıkıcıdır.",
+      "Kitabı okuduktan sonra yazarı daha iyi anladım.",
+      "Bu romanı okumayı çok istiyorum.",
+      "Yazarın son kitabı geçen hafta yayımlandı."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Kitabı okumadan onun sıkıcı olduğuna karar vermek, bir konuda yeterli bilgi edinmeden önceden yargıya varmaktır."
+  },
+  {
+    "id": "tur44",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Paragrafta Anlam",
+    "text": "Bir paragrafta \"Bu metin neyden söz ediyor?\" sorusunun cevabı aşağıdakilerden hangisidir?",
+    "options": [
+      "Ana düşünce",
+      "Yardımcı düşünce",
+      "Konu",
+      "Anlatım biçimi"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Paragrafta üzerinde durulan, söz edilen şey konudur. Ana düşünce ise \"Yazar ne demek istiyor?\" sorusunun cevabıdır."
+  },
+  {
+    "id": "tur45",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Paragrafta Anlam",
+    "text": "\"Arılar, çiçekten çiçeğe konarak bitkilerin tozlaşmasını sağlar. Bu sayede pek çok meyve ve sebzenin oluşumuna katkıda bulunurlar. Arıların azalması, tarımsal üretimin de azalması anlamına gelir.\" Bu parçanın konusu aşağıdakilerden hangisidir?",
+    "options": [
+      "Bal üretiminin aşamaları",
+      "Çiçeklerin renkleri",
+      "Meyve ve sebzelerin besin değeri",
+      "Arıların tarım için önemi"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Parçada arıların tozlaşma yoluyla tarımsal üretime katkısı anlatılmaktadır."
+  },
+  {
+    "id": "tur46",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Paragrafta Anlam",
+    "text": "Aşağıdaki cümlelerden hangisi bir paragrafın giriş cümlesi olmaya en uygundur?",
+    "options": [
+      "Bu nedenle her gün düzenli olarak yürüyüş yapmalıyız.",
+      "Ayrıca spor, insanlar arasındaki dostluğu da güçlendirir.",
+      "Ancak bu durum herkes için geçerli değildir.",
+      "Spor, insan sağlığı için vazgeçilmez etkinliklerden biridir."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Giriş cümlesi kendinden önce bir cümleye ihtiyaç duymaz. \"Bu nedenle\", \"Ayrıca\", \"Ancak\" gibi bağlayıcılarla başlayan cümleler önceki bir cümleye bağlıdır."
+  },
+  {
+    "id": "tur47",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Paragrafta Anlam",
+    "text": "\"Yazar, kitaplarını yazmadan önce uzun süre araştırma yapar; anlatacağı şehirlerin sokaklarını dolaşır, insanlarla konuşur. Ancak bu süreçte topladığı bilgilerin yalnızca küçük bir kısmını romanlarına aktarır.\" Bu parçadan yazarla ilgili aşağıdakilerden hangisi çıkarılabilir?",
+    "options": [
+      "Eserlerini yazmadan önce kapsamlı bir hazırlık yapar.",
+      "Topladığı bilgilerin tamamını romanlarına aktarır.",
+      "Yalnızca kendi şehrini anlatan romanlar yazar.",
+      "Romanlarını hiç araştırma yapmadan kısa sürede yazar."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Parçada yazarın yazmadan önce uzun süre araştırma yaptığı, şehirleri gezip insanlarla konuştuğu belirtilmiştir; bu kapsamlı bir hazırlıktır."
+  },
+  {
+    "id": "tur48",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Paragrafta Anlam",
+    "text": "\"Köyün girişinde, gövdesi yılların yükünü taşıyan yaşlı bir çınar vardı. Dalları kerpiç evlerin damlarına kadar uzanır, geniş yaprakları yaz günlerinde serin bir gölge oluştururdu. Ağacın dibindeki taş çeşmeden buz gibi bir su akardı.\" Bu parçada ağırlıklı olarak kullanılan anlatım biçimi hangisidir?",
+    "options": [
+      "Tartışma",
+      "Açıklama",
+      "Betimleme",
+      "Öyküleme"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Parçada bir olay anlatılmamış; çınar, evler ve çeşme gibi varlıklar okurun gözünde canlanacak biçimde tasvir edilmiştir. Bu, betimlemedir."
+  },
+  {
+    "id": "tur49",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Yazım Kuralları",
+    "text": "Aşağıdaki sözcüklerden hangisi yanlış yazılmıştır?",
+    "options": [
+      "yanlış",
+      "yalnış",
+      "yalnız",
+      "şoför"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Doğru yazım \"yanlış\"tır. \"Yalnış\" biçimi hatalıdır."
+  },
+  {
+    "id": "tur50",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Yazım Kuralları",
+    "text": "Aşağıdaki cümlelerin hangisinde \"mi\" soru ekinin yazımı yanlıştır?",
+    "options": [
+      "Bu kitabı sen mi aldın?",
+      "Yarın sinemaya gelecekmisin?",
+      "Ödevini bitirdin mi?",
+      "Sınav zor muydu?"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Soru eki \"mi\" her zaman ayrı yazılır: \"gelecek misin?\" olmalıdır."
+  },
+  {
+    "id": "tur51",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Yazım Kuralları",
+    "text": "Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır?",
+    "options": [
+      "Bahçede hanımeli kokusu vardı.",
+      "Bu yıl tarlaya ayçiçeği ekeceğiz.",
+      "Onun bu davranışını hoş gördük.",
+      "Kardeşim çok hoş görülü biridir."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "\"Hoşgörü\" ve ondan türeyen \"hoşgörülü\" bitişik yazılır. \"Hoş görmek\" ise ayrı yazılır."
+  },
+  {
+    "id": "tur52",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Yazım Kuralları",
+    "text": "Aşağıdaki cümlelerin hangisinde kısaltmaya getirilen ekin yazımı yanlıştır?",
+    "options": [
+      "TDK'ya yeni bir sözlük önerisi gönderildi.",
+      "Toplantı TBMM'de yapıldı.",
+      "Paketi PTT'den aldı.",
+      "Ağabeyim ODTÜ'ye kayıt yaptırdı."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Kısaltmalara gelen ekler kısaltmanın okunuşuna uyar. TDK \"te-de-ka\" diye okunduğu için \"TDK'ye\" yazılmalıdır."
+  },
+  {
+    "id": "tur53",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Yazım Kuralları",
+    "text": "Aşağıdaki cümlelerin hangisinde bitişik ya da ayrı yazılması gereken bir sözcükle ilgili yazım yanlışı yapılmıştır?",
+    "options": [
+      "Bu konuda birkaç önerim var.",
+      "Her şey yolunda gidiyor.",
+      "Bu konuyu birkez daha anlatır mısın?",
+      "Bu yıl hiçbir sorun yaşamadık."
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "\"Bir kez\" ayrı yazılır. \"Birkaç\" ve \"hiçbir\" bitişik, \"her şey\" ayrı yazılır."
+  },
+  {
+    "id": "tur54",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Noktalama İşaretleri",
+    "text": "Aşağıdaki cümlelerden hangisinin sonuna ünlem işareti (!) konmalıdır?",
+    "options": [
+      "Eyvah, otobüsü kaçırdık",
+      "Kitabı masanın üzerine bıraktım",
+      "Yarın okula gidecek misin",
+      "Bu akşam erken yatacağım"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Ünlem işareti; sevinç, korku, şaşma gibi duyguları anlatan cümlelerin sonuna konur. \"Eyvah\" ünlemi bir telaş ve üzüntü bildirir."
+  },
+  {
+    "id": "tur55",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Noktalama İşaretleri",
+    "text": "Sıra bildiren sayılar rakamla yazılırken (örneğin \"3. sınıf\") rakamdan sonra hangi noktalama işareti kullanılır?",
+    "options": [
+      "Virgül",
+      "Kesme işareti",
+      "Nokta",
+      "İki nokta"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Sıra sayıları rakamla gösterilirken rakamdan sonra nokta konur: 3. sınıf, 15. yüzyıl."
+  },
+  {
+    "id": "tur56",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Noktalama İşaretleri",
+    "text": "Aşağıdaki cümlelerin hangisinde virgül, hitap (seslenme) sözünden sonra kullanılmıştır?",
+    "options": [
+      "Sevgili arkadaşlar, bugün yeni bir konuya başlıyoruz.",
+      "Elma, armut ve kiraz aldım.",
+      "Evet, bu konuda haklısın.",
+      "Sabah kalktı, kahvaltısını yaptı."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "\"Sevgili arkadaşlar\" bir hitap sözüdür ve kendisinden sonra virgül konmuştur. Diğerlerinde virgül eş görevli sözcükleri, cevap sözünü ve sıralı cümleleri ayırmıştır."
+  },
+  {
+    "id": "tur57",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Noktalama İşaretleri",
+    "text": "Aşağıdaki cümlelerin hangisinde kesme işareti (') doğru kullanılmıştır?",
+    "options": [
+      "Ankara'ya yarın gideceğiz.",
+      "Türk'ler bu topraklarda yüzyıllardır yaşıyor.",
+      "Kitap'ı masanın üstüne koydum.",
+      "Bu sabah okul'a geç kaldım."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Özel adlara getirilen çekim ekleri kesmeyle ayrılır: Ankara'ya. Çokluk eki kesmeyle ayrılmaz (Türkler); cins isimlere gelen ekler de kesmeyle ayrılmaz."
+  },
+  {
+    "id": "tur58",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Noktalama İşaretleri",
+    "text": "Aşağıdaki cümlelerin hangisinde noktalı virgül (;) doğru kullanılmıştır?",
+    "options": [
+      "Yarın sabah; erkenden yola çıkacağız.",
+      "Erkek çocuklara Ali, Veli; kız çocuklara Ayşe, Fatma adları verildi.",
+      "Bu kitabı okudun mu; çok beğendim.",
+      "Kardeşim; okuldan eve geldi."
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Noktalı virgül, virgülle ayrılmış tür ve takımları birbirinden ayırmak için kullanılır. İlk cümlede erkek ve kız adları gruplar hâlinde noktalı virgülle ayrılmıştır."
+  },
+  {
+    "id": "tur59",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Edebi Türler",
+    "text": "Yazarın yaşadığı ya da tanık olduğu olayları, günü gününe ve tarih belirterek yazdığı türe ne ad verilir?",
+    "options": [
+      "Anı",
+      "Biyografi",
+      "Makale",
+      "Günlük"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Günlükte (günce) olaylar günü gününe, tarih atılarak yazılır. Anıda ise geçmişte yaşananlar aradan zaman geçtikten sonra anlatılır."
+  },
+  {
+    "id": "tur60",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Edebi Türler",
+    "text": "Hayvanların ve bitkilerin konuşturulduğu, sonunda bir ders (öğüt) verilen kısa anlatı türüne ne ad verilir?",
+    "options": [
+      "Destan",
+      "Fabl",
+      "Anı",
+      "Makale"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Fablda hayvanlar ve bitkiler kişileştirilerek konuşturulur ve okura bir ders verilir."
+  },
+  {
+    "id": "tur61",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Edebi Türler",
+    "text": "Bir konudaki görüşlerin kanıtlara dayanılarak bilimsel ve nesnel bir dille anlatıldığı düşünce yazısı türü hangisidir?",
+    "options": [
+      "Makale",
+      "Deneme",
+      "Sohbet (söyleşi)",
+      "Günlük"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Makalede bir düşünce kanıtlarla desteklenerek savunulur. Denemede ise kanıtlama amacı güdülmez."
+  },
+  {
+    "id": "tur62",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Edebi Türler",
+    "text": "Gezilip görülen yerlerin doğal güzelliklerini, tarihî yapılarını ve insanlarını anlatan yazı türüne ne ad verilir?",
+    "options": [
+      "Eleştiri",
+      "Röportaj",
+      "Fıkra",
+      "Gezi yazısı"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Gezi yazısında yazar, gezip gördüğü yerlere ilişkin gözlem ve izlenimlerini aktarır."
+  },
+  {
+    "id": "tur63",
+    "subject": "Türk Dili ve Edebiyatı",
+    "topic": "Edebi Türler",
+    "text": "Aşağıdaki romanlardan hangisi Halit Ziya Uşaklıgil'e aittir?",
+    "options": [
+      "Sinekli Bakkal",
+      "Çalıkuşu",
+      "Yaban",
+      "Mai ve Siyah"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Mai ve Siyah, Halit Ziya Uşaklıgil'in romanıdır. Sinekli Bakkal Halide Edib Adıvar'ın, Çalıkuşu Reşat Nuri Güntekin'in, Yaban Yakup Kadri Karaosmanoğlu'nundur."
+  },
+  {
+    "id": "fiz34",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Sabit 15 m/s hızla hareket eden bir araç 20 saniyede kaç metre yol alır?",
+    "options": [
+      "35",
+      "75",
+      "150",
+      "300"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Yol = hız · zaman = 15 · 20 = 300 m."
+  },
+  {
+    "id": "fiz35",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Kütlesi 50 kg olan bir cismin Dünya'daki ağırlığı kaç N'dur? (g = 10 m/s²)",
+    "options": [
+      "5",
+      "50",
+      "500",
+      "5000"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Ağırlık G = m · g = 50 · 10 = 500 N."
+  },
+  {
+    "id": "fiz36",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Bir cisme aynı doğrultuda fakat zıt yönlü 30 N ve 18 N büyüklüğünde iki kuvvet uygulanıyor. Cisme etki eden net kuvvetin büyüklüğü kaç N'dur?",
+    "options": [
+      "12",
+      "18",
+      "30",
+      "48"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Zıt yönlü kuvvetlerin bileşkesi farklarına eşittir: 30 − 18 = 12 N."
+  },
+  {
+    "id": "fiz37",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Birbirine dik 6 N ve 8 N büyüklüğündeki iki kuvvetin bileşkesinin büyüklüğü kaç N'dur?",
+    "options": [
+      "2",
+      "7",
+      "10",
+      "14"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Dik kuvvetlerde bileşke R = √(6² + 8²) = √100 = 10 N."
+  },
+  {
+    "id": "fiz38",
+    "subject": "Fizik",
+    "topic": "Kuvvet ve Hareket",
+    "text": "Yatay düzlemde durmakta olan 2 kg kütleli bir cisme 10 N büyüklüğünde yatay bir kuvvet uygulanıyor. Cisimle düzlem arasındaki sürtünme kuvveti 4 N olduğuna göre cismin 3 saniye sonraki hızı kaç m/s olur?",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "15"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Net kuvvet = 10 − 4 = 6 N. İvme a = F / m = 6 / 2 = 3 m/s². Durgun hâlden başladığı için v = a · t = 3 · 3 = 9 m/s."
+  },
+  {
+    "id": "fiz39",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "Bir duvarı tüm gücüyle ittiği hâlde yerinden oynatamayan bir kişinin duvar üzerinde fiziksel anlamda yaptığı iş için ne söylenebilir?",
+    "options": [
+      "Uyguladığı kuvvete eşittir.",
+      "İttiği süreyle doğru orantılıdır.",
+      "Harcadığı enerjiye eşittir.",
+      "Sıfırdır."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Fiziksel anlamda iş W = F · x'tir. Duvar yer değiştirmediği için (x = 0) yapılan iş sıfırdır."
+  },
+  {
+    "id": "fiz40",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "Gücü 50 W olan bir lamba 1 dakika boyunca çalışırsa kaç J enerji harcar?",
+    "options": [
+      "50",
+      "300",
+      "1200",
+      "3000"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Enerji = güç · zaman = 50 W · 60 s = 3000 J."
+  },
+  {
+    "id": "fiz41",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "Bir cismin hızı 2 katına çıkarılırsa kinetik enerjisi kaç katına çıkar?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Kinetik enerji E = ½mv² olduğundan hız 2 katına çıkınca enerji 2² = 4 katına çıkar."
+  },
+  {
+    "id": "fiz42",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "Bir makineye verilen 800 J enerjinin 600 J'ü faydalı işe dönüşüyorsa makinenin verimi yüzde kaçtır?",
+    "options": [
+      "%75",
+      "%25",
+      "%60",
+      "%80"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Verim = (faydalı iş / verilen enerji) · 100 = (600 / 800) · 100 = %75."
+  },
+  {
+    "id": "fiz43",
+    "subject": "Fizik",
+    "topic": "İş, Güç ve Enerji",
+    "text": "Kütlesi 2 kg olan bir cisim yerden 20 m/s hızla düşey yukarı doğru atılıyor. Hava direnci önemsiz olduğuna göre cisim en fazla kaç metre yükselir? (g = 10 m/s²)",
+    "options": [
+      "2",
+      "10",
+      "20",
+      "40"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Enerjinin korunumuna göre ½mv² = mgh → ½ · 2 · 20² = 2 · 10 · h → 400 = 20h → h = 20 m."
+  },
+  {
+    "id": "fiz44",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "Bir devrede iki nokta arasındaki potansiyel farkını (gerilimi) ölçmek için kullanılan araç hangisidir?",
+    "options": [
+      "Ampermetre",
+      "Dinamometre",
+      "Termometre",
+      "Voltmetre"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Gerilim voltmetre ile ölçülür ve voltmetre devreye paralel bağlanır."
+  },
+  {
+    "id": "fiz45",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "Elektrik akımının SI birimi nedir?",
+    "options": [
+      "Amper",
+      "Volt",
+      "Ohm",
+      "Watt"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Akım şiddetinin birimi amperdir (A). Volt gerilimin, ohm direncin, watt gücün birimidir."
+  },
+  {
+    "id": "fiz46",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "Bir iletkenden 4 A akım geçerken iletkenin uçları arasındaki gerilim 24 V ise iletkenin direnci kaç Ω'dur?",
+    "options": [
+      "6",
+      "20",
+      "28",
+      "96"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Ohm yasasına göre R = V / I = 24 / 4 = 6 Ω."
+  },
+  {
+    "id": "fiz47",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "Gücü 2000 W olan bir ısıtıcı 3 saat çalıştırılıyor. Harcanan elektrik enerjisi kaç kWh'tir?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "6000"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "2000 W = 2 kW'tır. Enerji = 2 kW · 3 h = 6 kWh."
+  },
+  {
+    "id": "fiz48",
+    "subject": "Fizik",
+    "topic": "Elektrik",
+    "text": "2 Ω, 3 Ω ve 6 Ω'luk üç direnç birbirine paralel bağlanıyor. Eşdeğer direnç kaç Ω'dur?",
+    "options": [
+      "1",
+      "2",
+      "6",
+      "11"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Paralel bağlamada 1/R = 1/2 + 1/3 + 1/6 = 3/6 + 2/6 + 1/6 = 1 olduğundan R = 1 Ω."
+  },
+  {
+    "id": "fiz49",
+    "subject": "Fizik",
+    "topic": "Basınç",
+    "text": "Ağırlığı değişmeyen bir katı cismin zemine temas eden yüzey alanı küçültülürse cismin zemine uyguladığı basınç nasıl değişir?",
+    "options": [
+      "Azalır",
+      "Değişmez",
+      "Sıfır olur",
+      "Artar"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Katı basıncı P = F / A'dır. Kuvvet sabitken yüzey alanı küçülürse basınç artar."
+  },
+  {
+    "id": "fiz50",
+    "subject": "Fizik",
+    "topic": "Basınç",
+    "text": "Açık hava basıncını ilk kez deneyle ölçen bilim insanı kimdir?",
+    "options": [
+      "Torricelli",
+      "Pascal",
+      "Arşimet",
+      "Newton"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Torricelli, cıvalı tüp deneyiyle açık hava basıncını ilk kez ölçmüştür."
+  },
+  {
+    "id": "fiz51",
+    "subject": "Fizik",
+    "topic": "Basınç",
+    "text": "Ağırlığı 600 N olan bir öğrencinin ayakkabılarının yere toplam temas alanı 0,03 m²'dir. Öğrencinin zemine uyguladığı basınç kaç Pa'dır?",
+    "options": [
+      "18",
+      "2000",
+      "20000",
+      "200000"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "P = F / A = 600 / 0,03 = 20000 Pa."
+  },
+  {
+    "id": "fiz52",
+    "subject": "Fizik",
+    "topic": "Basınç",
+    "text": "Sıvı içinde tamamen batmış bir cisme etki eden kaldırma kuvveti aşağıdakilerden hangisine bağlı değildir?",
+    "options": [
+      "Cismin sıvı içinde bulunduğu derinliğe",
+      "Sıvının özkütlesine",
+      "Cismin batan kısmının hacmine",
+      "Yer çekimi ivmesine"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Kaldırma kuvveti F = V(batan) · d(sıvı) · g bağıntısıyla bulunur. Tamamen batmış cisimde derinlik değişse de kaldırma kuvveti değişmez."
+  },
+  {
+    "id": "fiz53",
+    "subject": "Fizik",
+    "topic": "Basınç",
+    "text": "Bir su cenderesinde küçük pistonun kesit alanı 10 cm², büyük pistonun kesit alanı 200 cm²'dir. Küçük pistona 50 N'luk kuvvet uygulanırsa büyük pistona etki eden kuvvet kaç N olur? (Pistonların ağırlığı ve sürtünmeler önemsizdir.)",
+    "options": [
+      "2,5",
+      "100",
+      "500",
+      "1000"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Pascal ilkesine göre basınç her yere aynen iletilir: F₁ / A₁ = F₂ / A₂ → 50 / 10 = F₂ / 200 → F₂ = 1000 N."
+  },
+  {
+    "id": "fiz54",
+    "subject": "Fizik",
+    "topic": "Işık",
+    "text": "Işığın boşluktaki hızı yaklaşık kaç m/s'dir?",
+    "options": [
+      "340",
+      "3 · 10⁵",
+      "3 · 10⁶",
+      "3 · 10⁸"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Işık boşlukta yaklaşık 300.000 km/s, yani 3 · 10⁸ m/s hızla yayılır. 340 m/s ise sesin havadaki yaklaşık hızıdır."
+  },
+  {
+    "id": "fiz55",
+    "subject": "Fizik",
+    "topic": "Işık",
+    "text": "Kendiliğinden ışık yayan cisimlere ne ad verilir?",
+    "options": [
+      "Işık kaynağı",
+      "Saydam madde",
+      "Yarı saydam madde",
+      "Opak madde"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Güneş, yanan mum gibi kendiliğinden ışık yayan cisimlere ışık kaynağı denir."
+  },
+  {
+    "id": "fiz56",
+    "subject": "Fizik",
+    "topic": "Işık",
+    "text": "Gölge oluşumu ışığın hangi özelliğiyle açıklanır?",
+    "options": [
+      "Işığın kırılması",
+      "Işığın doğrusal yolla yayılması",
+      "Işığın renklere ayrılması",
+      "Işığın yansıması"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Işık doğrusal yolla yayıldığı için saydam olmayan bir cismin arkasına ulaşamaz ve gölge oluşur."
+  },
+  {
+    "id": "fiz57",
+    "subject": "Fizik",
+    "topic": "Işık",
+    "text": "Çukur aynaya odak noktasından geçerek gelen bir ışın, aynada yansıdıktan sonra nasıl ilerler?",
+    "options": [
+      "Asal eksene paralel",
+      "Odak noktasından geçerek",
+      "Merkezden geçerek",
+      "Geldiği yoldan geri dönerek"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Çukur aynada odaktan gelen ışın asal eksene paralel yansır; asal eksene paralel gelen ışın ise odaktan geçecek şekilde yansır."
+  },
+  {
+    "id": "fiz58",
+    "subject": "Fizik",
+    "topic": "Işık",
+    "text": "Aralarındaki açı 60° olan iki düz aynanın arasına konan bir cismin bu aynalarda toplam kaç görüntüsü oluşur?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Kesişen iki düz aynada görüntü sayısı n = 360° / α − 1 bağıntısıyla bulunur: 360 / 60 − 1 = 5."
+  },
+  {
+    "id": "kim35",
+    "subject": "Kimya",
+    "topic": "Madde ve Özellikleri",
+    "text": "Aşağıdakilerden hangisi bir bileşiktir?",
+    "options": [
+      "Oksijen (O₂)",
+      "Altın (Au)",
+      "Hava",
+      "Karbondioksit (CO₂)"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Bileşik, farklı elementlerin belirli oranlarda kimyasal olarak birleşmesiyle oluşur. CO₂ karbon ve oksijenden oluşan bir bileşiktir; O₂ ve Au element, hava ise karışımdır."
+  },
+  {
+    "id": "kim36",
+    "subject": "Kimya",
+    "topic": "Madde ve Özellikleri",
+    "text": "Katı hâldeki bir maddenin sıvı hâle geçmeden doğrudan gaz hâline geçmesine ne ad verilir?",
+    "options": [
+      "Buharlaşma",
+      "Süblimleşme",
+      "Erime",
+      "Yoğuşma"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Katının doğrudan gaza dönüşmesine süblimleşme denir; naftalin ve kuru buz buna örnektir."
+  },
+  {
+    "id": "kim37",
+    "subject": "Kimya",
+    "topic": "Madde ve Özellikleri",
+    "text": "Aşağıdakilerden hangisi fiziksel bir değişimdir?",
+    "options": [
+      "Kâğıdın yanması",
+      "Sütün ekşimesi",
+      "Yumurtanın pişmesi",
+      "Buzun erimesi"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Buzun erimesinde yalnızca maddenin hâli değişir, kimliği değişmez. Diğerlerinde yeni maddeler oluşur."
+  },
+  {
+    "id": "kim38",
+    "subject": "Kimya",
+    "topic": "Madde ve Özellikleri",
+    "text": "Özkütlesi 0,8 g/cm³ olan bir sıvının 250 cm³'ü kaç gramdır?",
+    "options": [
+      "80",
+      "200",
+      "250",
+      "312,5"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Kütle = özkütle · hacim = 0,8 · 250 = 200 g."
+  },
+  {
+    "id": "kim39",
+    "subject": "Kimya",
+    "topic": "Madde ve Özellikleri",
+    "text": "Kum, tuz ve sudan oluşan bir karışımdan tuzu elde etmek için sırasıyla hangi yöntemler uygulanmalıdır?",
+    "options": [
+      "Buharlaştırma, sonra süzme",
+      "Mıknatısla ayırma, sonra süzme",
+      "Ayırma hunisi, sonra damıtma",
+      "Süzme, sonra buharlaştırma"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Önce süzme ile suda çözünmeyen kum ayrılır. Ardından süzüntüdeki su buharlaştırılarak tuz elde edilir."
+  },
+  {
+    "id": "kim40",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Atomda çekirdeğin çevresinde bulunan negatif yüklü tanecik hangisidir?",
+    "options": [
+      "Proton",
+      "Nötron",
+      "Çekirdek",
+      "Elektron"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Elektronlar negatif yüklüdür ve çekirdeğin çevresindeki katmanlarda bulunur. Proton pozitif, nötron yüksüzdür."
+  },
+  {
+    "id": "kim41",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Periyodik sistemde 1A grubunda yer alan elementlere (hidrojen hariç) ne ad verilir?",
+    "options": [
+      "Alkali metaller",
+      "Toprak alkali metaller",
+      "Halojenler",
+      "Soy gazlar"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "1A grubu (H hariç) alkali metaller, 2A toprak alkali metaller, 7A halojenler, 8A soy gazlardır."
+  },
+  {
+    "id": "kim42",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Atom numarası 8 olan oksijen atomunun katmanlarındaki elektron dağılımı aşağıdakilerden hangisidir?",
+    "options": [
+      "2, 8",
+      "2, 6",
+      "4, 4",
+      "2, 4, 2"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "İlk katmana en fazla 2 elektron yerleşir; kalan 6 elektron ikinci katmana yerleşir: 2, 6."
+  },
+  {
+    "id": "kim43",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "X²⁺ iyonunda 18 elektron bulunmaktadır. X elementinin atom numarası kaçtır?",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "22"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "X²⁺ iyonu, nötr X atomunun 2 elektron vermesiyle oluşur. Nötr atomdaki elektron (= proton) sayısı 18 + 2 = 20'dir."
+  },
+  {
+    "id": "kim44",
+    "subject": "Kimya",
+    "topic": "Atom ve Periyodik Sistem",
+    "text": "Atom numarası 19 olan potasyum (K) elementinin periyodik sistemdeki yeri neresidir?",
+    "options": [
+      "3. periyot, 1A grubu",
+      "4. periyot, 2A grubu",
+      "1. periyot, 4A grubu",
+      "4. periyot, 1A grubu"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Elektron dağılımı 2, 8, 8, 1'dir. 4 katmanı olduğu için 4. periyotta, son katmanında 1 elektron olduğu için 1A grubundadır."
+  },
+  {
+    "id": "kim45",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "Aşağıdaki kimyasal türlerden hangisi moleküldür?",
+    "options": [
+      "O₂",
+      "Na",
+      "Cl⁻",
+      "Ne"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "O₂, iki oksijen atomunun kovalent bağla bağlanmasıyla oluşan bir moleküldür. Na ve Ne atom, Cl⁻ ise iyondur."
+  },
+  {
+    "id": "kim46",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "İki ametal atomu arasında elektronların ortaklaşa kullanılmasıyla oluşan bağ hangisidir?",
+    "options": [
+      "Kovalent bağ",
+      "İyonik bağ",
+      "Metalik bağ",
+      "Hidrojen bağı"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Ametal atomları elektronlarını ortaklaşa kullanarak kovalent bağ oluşturur."
+  },
+  {
+    "id": "kim47",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "Aşağıdaki moleküllerden hangisinde apolar kovalent bağ bulunur?",
+    "options": [
+      "HCl",
+      "H₂O",
+      "NH₃",
+      "N₂"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Apolar kovalent bağ, aynı tür ametal atomları arasında oluşur. N₂'de iki azot atomu bağlanmıştır; diğerlerinde farklı atomlar arasında polar kovalent bağ vardır."
+  },
+  {
+    "id": "kim48",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "Ca²⁺ ve Cl⁻ iyonlarından oluşan bileşiğin formülü aşağıdakilerden hangisidir?",
+    "options": [
+      "CaCl₂",
+      "CaCl",
+      "Ca₂Cl",
+      "Ca₂Cl₃"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Bileşiğin toplam yükü sıfır olmalıdır. Bir Ca²⁺ iyonunun +2 yükünü dengelemek için iki Cl⁻ iyonu gerekir: CaCl₂."
+  },
+  {
+    "id": "kim49",
+    "subject": "Kimya",
+    "topic": "Kimyasal Türler",
+    "text": "Metalik bağ ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "İki ametal atomu arasında elektron ortaklaşmasıyla oluşur.",
+      "Metal katyonları ile serbest hâldeki (delokalize) elektronlar arasındaki çekimdir.",
+      "Metal ile ametal arasında elektron alışverişiyle oluşur.",
+      "Moleküller arasında oluşan zayıf bir etkileşimdir."
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Metalik bağda metal katyonları, aralarında serbestçe dolaşan değerlik elektronları tarafından bir arada tutulur. Bu durum metallerin elektriği iyi iletmesini sağlar."
+  },
+  {
+    "id": "kim50",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "Bir kimyasal tepkimede tepkimeye giren maddelere ne ad verilir?",
+    "options": [
+      "Girenler (reaktifler)",
+      "Ürünler",
+      "Katalizörler",
+      "Çözücüler"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Tepkimeye giren maddelere girenler (reaktifler), tepkime sonucu oluşan maddelere ürünler denir."
+  },
+  {
+    "id": "kim51",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "Aşağıdaki olaylardan hangisinde kimyasal tepkime gerçekleşir?",
+    "options": [
+      "Mumun yanması",
+      "Suyun donması",
+      "Şekerin suda çözünmesi",
+      "Camın kırılması"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Mumun yanmasında karbondioksit ve su gibi yeni maddeler oluşur. Diğerleri fiziksel değişimdir."
+  },
+  {
+    "id": "kim52",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "N₂ + H₂ → NH₃ tepkimesi en küçük tam sayılarla denkleştirildiğinde H₂'nin katsayısı kaç olur?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Denkleştirilmiş tepkime N₂ + 3H₂ → 2NH₃ şeklindedir. Her iki tarafta 2 N ve 6 H atomu bulunur."
+  },
+  {
+    "id": "kim53",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "Normal koşullarda (0 °C, 1 atm) 2 mol ideal gaz kaç litre hacim kaplar?",
+    "options": [
+      "2",
+      "11,2",
+      "22,4",
+      "44,8"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Normal koşullarda 1 mol gaz 22,4 L hacim kaplar: 2 · 22,4 = 44,8 L."
+  },
+  {
+    "id": "kim54",
+    "subject": "Kimya",
+    "topic": "Kimyasal Tepkimeler",
+    "text": "2H₂ + O₂ → 2H₂O tepkimesine göre 8 g H₂ gazının tamamen tepkimeye girmesiyle kaç gram su oluşur? (H = 1, O = 16)",
+    "options": [
+      "18",
+      "36",
+      "72",
+      "144"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "H₂'nin mol kütlesi 2 g/mol'dür: 8 / 2 = 4 mol H₂. Tepkimeye göre 4 mol H₂'den 4 mol H₂O oluşur: 4 · 18 = 72 g."
+  },
+  {
+    "id": "kim55",
+    "subject": "Kimya",
+    "topic": "Asitler ve Bazlar",
+    "text": "Asitlerin mavi turnusol kâğıdına etkisi nasıldır?",
+    "options": [
+      "Renk değiştirmez.",
+      "Kırmızıya çevirir.",
+      "Yeşile çevirir.",
+      "Sarıya çevirir."
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Asitler mavi turnusol kâğıdını kırmızıya, bazlar kırmızı turnusol kâğıdını maviye çevirir."
+  },
+  {
+    "id": "kim56",
+    "subject": "Kimya",
+    "topic": "Asitler ve Bazlar",
+    "text": "25 °C'de pH değeri 7 olan saf su için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Asidiktir.",
+      "Baziktir.",
+      "Nötrdür.",
+      "Kuvvetli bazdır."
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "25 °C'de pH = 7 olan çözeltiler nötrdür; H⁺ ve OH⁻ derişimleri birbirine eşittir."
+  },
+  {
+    "id": "kim57",
+    "subject": "Kimya",
+    "topic": "Asitler ve Bazlar",
+    "text": "Aşağıdakilerden hangisi günlük hayatta kullanılan asidik bir maddedir?",
+    "options": [
+      "Sirke",
+      "Sabunlu su",
+      "Çamaşır suyu",
+      "Kabartma tozu çözeltisi"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Sirke, asetik asit içerdiği için asidiktir. Sabunlu su, çamaşır suyu ve kabartma tozu çözeltisi baziktir."
+  },
+  {
+    "id": "kim58",
+    "subject": "Kimya",
+    "topic": "Asitler ve Bazlar",
+    "text": "Mide asidinin fazlalığından kaynaklanan yanmayı gidermek için kullanılan antiasit ilaçlar hangi özelliktedir?",
+    "options": [
+      "Bazik",
+      "Asidik",
+      "Nötr",
+      "Kuvvetli asidik"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Antiasitler bazik özellikte olup fazla mide asidini nötrleştirir."
+  },
+  {
+    "id": "kim59",
+    "subject": "Kimya",
+    "topic": "Asitler ve Bazlar",
+    "text": "Aşağıdaki metallerden hangisi seyreltik HCl çözeltisiyle tepkimeye girerek H₂ gazı açığa çıkarmaz?",
+    "options": [
+      "Zn",
+      "Cu",
+      "Mg",
+      "Fe"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Bakır (Cu) yarı soy bir metaldir; seyreltik HCl ile tepkimeye girip H₂ gazı oluşturmaz. Zn, Mg ve Fe ise HCl ile tepkimeye girerek H₂ açığa çıkarır."
+  },
+  {
+    "id": "biy33",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Hücrenin yönetim merkezi olan ve kalıtım materyalini taşıyan yapı hangisidir?",
+    "options": [
+      "Ribozom",
+      "Lizozom",
+      "Koful",
+      "Çekirdek"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Ökaryot hücrelerde DNA'nın büyük bölümü çekirdekte bulunur; çekirdek hücrenin yaşamsal faaliyetlerini yönetir."
+  },
+  {
+    "id": "biy34",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Sindirim enzimleri içeren ve hücre içi sindirimden sorumlu olan organel hangisidir?",
+    "options": [
+      "Golgi cisimciği",
+      "Lizozom",
+      "Sentrozom",
+      "Kloroplast"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Lizozomlar, içerdikleri sindirim enzimleriyle hücre içi sindirimi gerçekleştirir."
+  },
+  {
+    "id": "biy35",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Vücut hücreleri 2n = 8 kromozomlu olan bir canlıda mayoz bölünme sonucu oluşan hücrelerin her birinde kaç kromozom bulunur?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Mayoz bölünmede kromozom sayısı yarıya iner: 2n = 8 → n = 4."
+  },
+  {
+    "id": "biy36",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Aşağıdakilerden hangisi insanda mitoz bölünmenin görevlerinden biri değildir?",
+    "options": [
+      "Sperm ve yumurta hücrelerinin oluşması",
+      "Büyüme ve gelişmenin sağlanması",
+      "Yaraların onarılması",
+      "Yıpranan hücrelerin yenilenmesi"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "İnsanda sperm ve yumurta (üreme hücreleri) mayoz bölünmeyle oluşur. Büyüme, onarım ve yenilenme mitozla sağlanır."
+  },
+  {
+    "id": "biy37",
+    "subject": "Biyoloji",
+    "topic": "Hücre ve Hücre Bölünmeleri",
+    "text": "Mitoz bölünmede sitoplazma bölünmesi (sitokinez) ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Bitki hücrelerinde boğumlanmayla, hayvan hücrelerinde ara lamel oluşumuyla gerçekleşir.",
+      "Hem bitki hem hayvan hücrelerinde boğumlanmayla gerçekleşir.",
+      "Hem bitki hem hayvan hücrelerinde ara lamel oluşumuyla gerçekleşir.",
+      "Hayvan hücrelerinde boğumlanmayla, bitki hücrelerinde ara lamel (hücre plağı) oluşumuyla gerçekleşir."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Hayvan hücrelerinde zar içe doğru boğumlanır. Bitki hücrelerinde ise hücre duvarı nedeniyle boğumlanma olmaz; ortada ara lamel oluşur."
+  },
+  {
+    "id": "biy38",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "Aşağıdaki canlılardan hangisi memeliler sınıfında yer alır?",
+    "options": [
+      "Penguen",
+      "Kertenkele",
+      "Köpek balığı",
+      "Yarasa"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Yarasa, yavrusunu sütle besleyen ve vücudu kıllarla örtülü bir memelidir. Penguen kuş, kertenkele sürüngen, köpek balığı balıktır."
+  },
+  {
+    "id": "biy39",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "Mantarlar âleminde yer alan ve hamurun mayalanmasında kullanılan canlı hangisidir?",
+    "options": [
+      "Öglena",
+      "Maya mantarı",
+      "Amip",
+      "Paramesyum"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Maya mantarı tek hücreli bir mantardır; fermantasyonla açığa çıkardığı CO₂ hamuru kabartır. Öglena, amip ve paramesyum protistlerdir."
+  },
+  {
+    "id": "biy40",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "Kurbağa hangi omurgalı sınıfında yer alır?",
+    "options": [
+      "Sürüngenler",
+      "İki yaşamlılar",
+      "Balıklar",
+      "Memeliler"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Kurbağa, larva evresini suda, ergin evresini çoğunlukla karada geçirdiği için iki yaşamlılar sınıfındadır."
+  },
+  {
+    "id": "biy41",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "Çok hücreli, ökaryot, hücre duvarında selüloz bulunan ve fotosentezle kendi besinini üreten canlılar hangi âlemde yer alır?",
+    "options": [
+      "Mantarlar",
+      "Hayvanlar",
+      "Bitkiler",
+      "Arkeler"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Bu özellikler bitkiler âlemine aittir. Mantarların hücre duvarında kitin bulunur ve fotosentez yapmazlar."
+  },
+  {
+    "id": "biy42",
+    "subject": "Biyoloji",
+    "topic": "Canlıların Sınıflandırılması",
+    "text": "Sınıflandırmada alt kategorilerden üst kategorilere (türden âleme) doğru çıkıldıkça aşağıdakilerden hangisi gerçekleşir?",
+    "options": [
+      "Canlılar arasındaki benzerlik azalır.",
+      "Kategorideki canlı sayısı azalır.",
+      "Tür çeşitliliği azalır.",
+      "Canlıların ortak özellik sayısı artar."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Üst kategorilere çıkıldıkça kategoriye giren canlı ve tür sayısı artar, canlılar arasındaki benzerlik ve ortak özellikler azalır."
+  },
+  {
+    "id": "biy43",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "Bitkilerin fotosentez yapabilmesi için gerekli olan yeşil renkli pigment hangisidir?",
+    "options": [
+      "Hemoglobin",
+      "Klorofil",
+      "Melanin",
+      "Keratin"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Klorofil, kloroplastta bulunan ve ışık enerjisini soğuran yeşil pigmenttir."
+  },
+  {
+    "id": "biy44",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "Hücrelerde enerji gerektiren olaylarda doğrudan kullanılan enerji molekülü hangisidir?",
+    "options": [
+      "DNA",
+      "Su",
+      "Mineral",
+      "ATP"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "ATP (adenozin trifosfat), hücrenin doğrudan kullandığı enerji molekülüdür."
+  },
+  {
+    "id": "biy45",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "İnsanda karbonhidratların kimyasal sindirimi ilk olarak nerede başlar?",
+    "options": [
+      "Ağız",
+      "Mide",
+      "İnce bağırsak",
+      "Kalın bağırsak"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Tükürükteki amilaz enzimi nişastayı sindirmeye başladığı için karbonhidratların kimyasal sindirimi ağızda başlar."
+  },
+  {
+    "id": "biy46",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "Fotosentezde kullanılan inorganik ham maddeler aşağıdakilerden hangisidir?",
+    "options": [
+      "Oksijen ve glikoz",
+      "Oksijen ve su",
+      "Glikoz ve karbondioksit",
+      "Karbondioksit ve su"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Fotosentezde ışık enerjisi kullanılarak karbondioksit ve sudan glikoz ve oksijen üretilir."
+  },
+  {
+    "id": "biy47",
+    "subject": "Biyoloji",
+    "topic": "Solunum ve Beslenme",
+    "text": "Maya hücrelerinde gerçekleşen etil alkol fermantasyonu sonucunda glikozdan oluşan ürünler aşağıdakilerden hangisidir?",
+    "options": [
+      "Etil alkol, CO₂ ve ATP",
+      "Laktik asit ve ATP",
+      "CO₂, H₂O ve ATP",
+      "Oksijen ve glikoz"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Etil alkol fermantasyonunda glikoz oksijen kullanılmadan etil alkol ve CO₂'ye yıkılır, net 2 ATP üretilir. Laktik asit fermantasyonunda CO₂ oluşmaz."
+  },
+  {
+    "id": "biy48",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Aşağıdakilerden hangisi ekosistemin canlı (biyotik) bileşenlerindendir?",
+    "options": [
+      "Toprak",
+      "Bakteriler",
+      "Su",
+      "Işık"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Bakteriler canlıdır. Toprak, su ve ışık ise ekosistemin cansız (abiyotik) bileşenleridir."
+  },
+  {
+    "id": "biy49",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Besinini kendisi üretemeyip dışarıdan hazır olarak alan canlılara ne ad verilir?",
+    "options": [
+      "Ototrof",
+      "Fotosentetik",
+      "Heterotrof",
+      "Kemosentetik"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Heterotrof canlılar besinlerini dışarıdan hazır alır. Fotosentetik ve kemosentetik canlılar ototroftur."
+  },
+  {
+    "id": "biy50",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "İki tür arasındaki ilişkide bir türün yarar sağladığı, diğer türün ise bu ilişkiden ne yarar ne zarar gördüğü ilişki türü hangisidir?",
+    "options": [
+      "Mutualizm",
+      "Parazitizm",
+      "Avcılık",
+      "Kommensalizm"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Kommensalizmde bir taraf yararlanır, diğeri etkilenmez. Mutualizmde iki taraf da yararlanır, parazitizmde ise biri zarar görür."
+  },
+  {
+    "id": "biy51",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Karbon döngüsünde atmosferdeki karbondioksit miktarını azaltan olay hangisidir?",
+    "options": [
+      "Fotosentez",
+      "Fosil yakıtların yakılması",
+      "Hücresel solunum",
+      "Orman yangınları"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Fotosentezde bitkiler atmosferdeki CO₂'yi kullanarak organik madde üretir. Diğer olaylar atmosfere CO₂ verir."
+  },
+  {
+    "id": "biy52",
+    "subject": "Biyoloji",
+    "topic": "Ekosistem",
+    "text": "Bir besin piramidinde üreticilerde 10.000 kJ enerji bulunmaktadır. Her basamakta enerjinin yaklaşık %10'unun bir üst basamağa aktarıldığı kabul edilirse ikincil tüketicilere aktarılan enerji kaç kJ olur?",
+    "options": [
+      "1",
+      "10",
+      "100",
+      "1000"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Zor",
+    "explanation": "Üreticiler 10.000 kJ → birincil tüketiciler 1.000 kJ → ikincil tüketiciler 100 kJ."
+  },
+  {
+    "id": "tar33",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Sivas Kongresi hangi yıl toplanmıştır?",
+    "options": [
+      "1918",
+      "1919",
+      "1920",
+      "1921"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Sivas Kongresi 4-11 Eylül 1919 tarihleri arasında toplanmıştır."
+  },
+  {
+    "id": "tar34",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Kurtuluş Savaşı'nda Doğu Cephesi'nde Ermenilere karşı mücadeleyi yöneten komutan kimdir?",
+    "options": [
+      "Kâzım Karabekir",
+      "İsmet İnönü",
+      "Fevzi Çakmak",
+      "Ali Fuat Cebesoy"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Doğu Cephesi komutanı Kâzım Karabekir'dir; bu cephede kazanılan başarı sonucunda Gümrü Antlaşması imzalanmıştır."
+  },
+  {
+    "id": "tar35",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Kurtuluş Savaşı sırasında Fransa ile imzalanan ve Güney Cephesi'ni kapatan antlaşma hangisidir?",
+    "options": [
+      "Ankara Antlaşması",
+      "Moskova Antlaşması",
+      "Kars Antlaşması",
+      "Gümrü Antlaşması"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "1921'de Fransa ile imzalanan Ankara Antlaşması ile Güney Cephesi kapanmıştır."
+  },
+  {
+    "id": "tar36",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Misak-ı Millî kararları hangi meclis tarafından kabul edilmiştir?",
+    "options": [
+      "Birinci TBMM",
+      "Sivas Kongresi",
+      "Son Osmanlı Mebusan Meclisi",
+      "Erzurum Kongresi"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Misak-ı Millî, 28 Ocak 1920'de İstanbul'da toplanan son Osmanlı Mebusan Meclisi tarafından kabul edilmiştir."
+  },
+  {
+    "id": "tar37",
+    "subject": "Tarih",
+    "topic": "Kurtuluş Savaşı",
+    "text": "Sakarya Meydan Muharebesi öncesinde ordunun ihtiyaçlarını karşılamak amacıyla Mustafa Kemal'in Başkomutan sıfatıyla yayımladığı emirler hangisidir?",
+    "options": [
+      "Tekalif-i Milliye Emirleri",
+      "Amasya Genelgesi",
+      "Havza Genelgesi",
+      "Teşkilat-ı Esasiye Kanunu"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Tekalif-i Milliye Emirleri (Ağustos 1921) ile halktan ordunun ihtiyaçları için yiyecek, giyecek, araç ve silah gibi destekler istenmiştir."
+  },
+  {
+    "id": "tar38",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Türkiye Cumhuriyeti'nin ilk cumhurbaşkanı kimdir?",
+    "options": [
+      "İsmet İnönü",
+      "Celal Bayar",
+      "Mustafa Kemal Atatürk",
+      "Fevzi Çakmak"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "29 Ekim 1923'te Cumhuriyet ilan edilince Mustafa Kemal Atatürk ilk cumhurbaşkanı seçilmiştir."
+  },
+  {
+    "id": "tar39",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Ankara hangi yıl başkent ilan edilmiştir?",
+    "options": [
+      "1920",
+      "1922",
+      "1923",
+      "1924"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Ankara, 13 Ekim 1923'te yeni Türk devletinin başkenti ilan edilmiştir."
+  },
+  {
+    "id": "tar40",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Soyadı Kanunu hangi yıl kabul edilmiştir?",
+    "options": [
+      "1926",
+      "1930",
+      "1934",
+      "1938"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Soyadı Kanunu 21 Haziran 1934'te kabul edilmiştir."
+  },
+  {
+    "id": "tar41",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "TBMM'nin 1921'de kabul ettiği ilk anayasa hangisidir?",
+    "options": [
+      "Kanun-i Esasi",
+      "1924 Anayasası",
+      "Islahat Fermanı",
+      "Teşkilat-ı Esasiye Kanunu"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Teşkilat-ı Esasiye Kanunu 20 Ocak 1921'de kabul edilmiştir. Kanun-i Esasi ise 1876'da ilan edilen Osmanlı anayasasıdır."
+  },
+  {
+    "id": "tar42",
+    "subject": "Tarih",
+    "topic": "TBMM ve Cumhuriyet",
+    "text": "Türk kadınlarına belediye seçimlerinde seçme ve seçilme hakkı hangi yıl tanınmıştır?",
+    "options": [
+      "1926",
+      "1930",
+      "1933",
+      "1934"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Kadınlara 1930'da belediye seçimlerinde, 1933'te muhtarlık seçimlerinde, 1934'te milletvekili seçimlerinde seçme ve seçilme hakkı tanınmıştır."
+  },
+  {
+    "id": "tar43",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "Atatürk'ün temel ilkelerinin sayısı kaçtır?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Atatürk'ün temel ilkeleri cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik ve inkılapçılık olmak üzere altı tanedir."
+  },
+  {
+    "id": "tar44",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "Toplumun çağdaş uygarlık düzeyine ulaşması için yapılan yeniliklerin korunmasını ve sürekli yenileşmeyi öngören ilke hangisidir?",
+    "options": [
+      "Devletçilik",
+      "Laiklik",
+      "Milliyetçilik",
+      "İnkılapçılık"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "İnkılapçılık, yapılan inkılapların korunmasını ve toplumun sürekli olarak çağdaşlaşmasını amaçlar."
+  },
+  {
+    "id": "tar45",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "Kanun önünde herkesin eşit olmasını ve hiçbir kişiye, aileye ya da sınıfa ayrıcalık tanınmamasını öngören ilke hangisidir?",
+    "options": [
+      "Devletçilik",
+      "Halkçılık",
+      "İnkılapçılık",
+      "Milliyetçilik"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Halkçılık ilkesi; sınıf ayrıcalıklarını reddeder, kanun önünde eşitliği ve halkın yararını esas alır."
+  },
+  {
+    "id": "tar46",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "Atatürk'ün \"Ne mutlu Türküm diyene!\" sözü en çok hangi ilkesiyle ilgilidir?",
+    "options": [
+      "Milliyetçilik",
+      "Laiklik",
+      "Devletçilik",
+      "İnkılapçılık"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Bu söz, millî birlik ve beraberliği esas alan milliyetçilik ilkesini yansıtır."
+  },
+  {
+    "id": "tar47",
+    "subject": "Tarih",
+    "topic": "Atatürk İlkeleri",
+    "text": "Aşağıdakilerden hangisi laiklik ilkesi doğrultusunda gerçekleştirilen bir inkılap değildir?",
+    "options": [
+      "Soyadı Kanunu'nun kabul edilmesi",
+      "Halifeliğin kaldırılması",
+      "Tekke ve zaviyelerin kapatılması",
+      "\"Devletin dini İslam'dır.\" ifadesinin anayasadan çıkarılması"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Zor",
+    "explanation": "Soyadı Kanunu, unvan ve lakaplardan doğan ayrıcalıkları kaldırmaya yönelik olup halkçılık ilkesiyle ilgilidir. Diğerleri din ve devlet işlerinin ayrılmasına yöneliktir."
+  },
+  {
+    "id": "tar48",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "Birinci Dünya Savaşı hangi yıl başlamıştır?",
+    "options": [
+      "1912",
+      "1914",
+      "1918",
+      "1939"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Birinci Dünya Savaşı 1914'te başlamış, 1918'de sona ermiştir."
+  },
+  {
+    "id": "tar49",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "İkinci Dünya Savaşı hangi yıl sona ermiştir?",
+    "options": [
+      "1939",
+      "1944",
+      "1945",
+      "1950"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "İkinci Dünya Savaşı 1939'da başlamış, 1945'te sona ermiştir."
+  },
+  {
+    "id": "tar50",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "İkinci Dünya Savaşı'nı başlatan olay olarak kabul edilen gelişme hangisidir?",
+    "options": [
+      "Japonya'nın Pearl Harbor'a saldırması",
+      "Avusturya-Macaristan veliahdının öldürülmesi",
+      "Almanya'nın Polonya'ya saldırması",
+      "Rusya'da Bolşevik İhtilali'nin çıkması"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Almanya'nın 1 Eylül 1939'da Polonya'ya saldırması üzerine İngiltere ve Fransa Almanya'ya savaş ilan etmiş ve savaş başlamıştır."
+  },
+  {
+    "id": "tar51",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "Birinci Dünya Savaşı'ndan sonra Almanya ile imzalanan barış antlaşması hangisidir?",
+    "options": [
+      "Sevr Antlaşması",
+      "Nöyyi Antlaşması",
+      "Versay Antlaşması",
+      "Trianon Antlaşması"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Almanya ile Versay, Osmanlı Devleti ile Sevr, Bulgaristan ile Nöyyi, Macaristan ile Trianon antlaşması imzalanmıştır."
+  },
+  {
+    "id": "tar52",
+    "subject": "Tarih",
+    "topic": "Dünya Savaşları",
+    "text": "ABD'nin İkinci Dünya Savaşı'na girmesine yol açan olay hangisidir?",
+    "options": [
+      "Normandiya Çıkarması",
+      "Japonya'nın Pearl Harbor'a saldırması",
+      "Stalingrad Muharebesi",
+      "Hiroşima'ya atom bombası atılması"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Japonya'nın 7 Aralık 1941'de Pearl Harbor'daki ABD üssüne saldırması üzerine ABD savaşa girmiştir."
+  },
+  {
+    "id": "cog33",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Hava basıncını ölçmek için kullanılan araç hangisidir?",
+    "options": [
+      "Barometre",
+      "Termometre",
+      "Higrometre",
+      "Anemometre"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Basınç barometreyle ölçülür. Termometre sıcaklığı, higrometre nemi, anemometre rüzgâr hızını ölçer."
+  },
+  {
+    "id": "cog34",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Atmosferin yeryüzüne en yakın olan ve hava olaylarının görüldüğü katmanı hangisidir?",
+    "options": [
+      "Stratosfer",
+      "Troposfer",
+      "Mezosfer",
+      "Termosfer"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Yağış, bulut ve rüzgâr gibi hava olaylarının büyük bölümü troposferde gerçekleşir."
+  },
+  {
+    "id": "cog35",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Rüzgârlar genel olarak hangi yönde eser?",
+    "options": [
+      "Yüksek basınç alanından alçak basınç alanına",
+      "Alçak basınç alanından yüksek basınç alanına",
+      "Her zaman kuzeyden güneye",
+      "Her zaman denizden karaya"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Rüzgâr, iki yer arasındaki basınç farkından doğar ve yüksek basınç alanından alçak basınç alanına doğru eser."
+  },
+  {
+    "id": "cog36",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Türkiye'de yazları sıcak ve kurak, kışları ılık ve yağışlı geçen iklim tipi hangisidir?",
+    "options": [
+      "Karadeniz iklimi",
+      "Karasal iklim",
+      "Marmara (geçiş) iklimi",
+      "Akdeniz iklimi"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Akdeniz ikliminde yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır."
+  },
+  {
+    "id": "cog37",
+    "subject": "Coğrafya",
+    "topic": "İklim ve Hava Durumu",
+    "text": "Ekvator'dan kutuplara doğru gidildikçe ortalama sıcaklığın azalmasının temel nedeni nedir?",
+    "options": [
+      "Yükseltinin artması",
+      "Güneş ışınlarının geliş açısının küçülmesi",
+      "Denize olan uzaklığın artması",
+      "Bitki örtüsünün azalması"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Zor",
+    "explanation": "Kutuplara doğru Güneş ışınları daha eğik açıyla gelir; birim alana düşen enerji azaldığı için sıcaklık düşer."
+  },
+  {
+    "id": "cog38",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Türkiye'nin yüzölçümü en büyük ovası hangisidir?",
+    "options": [
+      "Konya Ovası",
+      "Çukurova",
+      "Bafra Ovası",
+      "Harran Ovası"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Konya Ovası, Türkiye'nin yüzölçümü en büyük ovasıdır."
+  },
+  {
+    "id": "cog39",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Yer kabuğundaki kırılmalar sonucu ortaya çıkan ve dalgalar hâlinde yayılan sarsıntılara ne ad verilir?",
+    "options": [
+      "Heyelan",
+      "Erozyon",
+      "Çığ",
+      "Deprem"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Kolay",
+    "explanation": "Yer kabuğundaki kırılmalarla açığa çıkan enerjinin oluşturduğu sarsıntılara deprem denir."
+  },
+  {
+    "id": "cog40",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Rüzgâr aşındırmasıyla oluşan ve özellikle çöllerde görülen yer şekli hangisidir?",
+    "options": [
+      "Delta",
+      "Dev kazanı",
+      "Mantar kaya",
+      "Traverten"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Rüzgârın taşıdığı kum tanelerinin kayaların alt kısmını daha çok aşındırmasıyla mantar kayalar oluşur. Delta akarsu biriktirmesiyle, dev kazanı akarsu aşındırmasıyla, traverten kimyasal birikmeyle oluşur."
+  },
+  {
+    "id": "cog41",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Akarsuların menderes çizerek (kıvrılarak) aktığı yerlerde aşağıdakilerden hangisi görülür?",
+    "options": [
+      "Yatak eğimi azdır.",
+      "Yatak eğimi çok fazladır.",
+      "Akarsu hızı çok yüksektir.",
+      "Derin ve dar vadiler oluşur."
+    ],
+    "answerIndex": 0,
+    "difficulty": "Orta",
+    "explanation": "Menderesler, eğimin azaldığı ve akarsuyun yavaşladığı düzlüklerde oluşur."
+  },
+  {
+    "id": "cog42",
+    "subject": "Coğrafya",
+    "topic": "Yer Şekilleri",
+    "text": "Türkiye'nin yer şekilleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Ortalama yükseltisi Avrupa ortalamasından düşüktür.",
+      "Ülke genelinde düz ve alçak alanlar geniş yer kaplar.",
+      "En yüksek yerleri batı kesimlerdedir.",
+      "Ortalama yükseltisi fazladır ve yükselti genel olarak batıdan doğuya doğru artar."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Türkiye'nin ortalama yükseltisi yaklaşık 1100 m'dir ve Avrupa ortalamasından fazladır. Yükselti genel olarak batıdan doğuya doğru artar."
+  },
+  {
+    "id": "cog43",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Cumhuriyet döneminin ilk genel nüfus sayımı hangi yıl yapılmıştır?",
+    "options": [
+      "1923",
+      "1927",
+      "1935",
+      "1950"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Cumhuriyet döneminde ilk genel nüfus sayımı 1927'de yapılmıştır."
+  },
+  {
+    "id": "cog44",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Bir ülkenin sınırları içinde bir yerden başka bir yere yapılan göçe ne ad verilir?",
+    "options": [
+      "Dış göç",
+      "İç göç",
+      "Beyin göçü",
+      "Mübadele"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Kolay",
+    "explanation": "Ülke sınırları içinde yapılan göçlere iç göç, ülkeler arasında yapılan göçlere dış göç denir."
+  },
+  {
+    "id": "cog45",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Nüfusu 2.000.000, yüzölçümü 25.000 km² olan bir ilin aritmetik nüfus yoğunluğu kaç kişi/km²'dir?",
+    "options": [
+      "8",
+      "80",
+      "125",
+      "800"
+    ],
+    "answerIndex": 1,
+    "difficulty": "Orta",
+    "explanation": "Aritmetik nüfus yoğunluğu = nüfus / yüzölçümü = 2.000.000 / 25.000 = 80 kişi/km²."
+  },
+  {
+    "id": "cog46",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Gelişmiş ülkelerin nüfus özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Doğum oranı çok yüksektir.",
+      "Genç nüfus oranı çok yüksektir.",
+      "Bebek ölüm oranı yüksektir.",
+      "Ortalama yaşam süresi uzundur."
+    ],
+    "answerIndex": 3,
+    "difficulty": "Orta",
+    "explanation": "Gelişmiş ülkelerde sağlık ve yaşam koşulları iyi olduğu için ortalama yaşam süresi uzun, doğum ve bebek ölüm oranları düşüktür."
+  },
+  {
+    "id": "cog47",
+    "subject": "Coğrafya",
+    "topic": "Nüfus",
+    "text": "Tarımla geçinen nüfusun tarım alanlarına bölünmesiyle bulunan değere ne ad verilir?",
+    "options": [
+      "Aritmetik nüfus yoğunluğu",
+      "Fizyolojik nüfus yoğunluğu",
+      "Nüfus artış hızı",
+      "Tarımsal nüfus yoğunluğu"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Tarımsal nüfus yoğunluğu = tarımla geçinen nüfus / tarım alanı. Fizyolojik nüfus yoğunluğunda ise toplam nüfus tarım alanına bölünür."
+  },
+  {
+    "id": "cog48",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "Türkiye'nin yüzölçümü en küçük coğrafi bölgesi hangisidir?",
+    "options": [
+      "Güneydoğu Anadolu Bölgesi",
+      "Marmara Bölgesi",
+      "Ege Bölgesi",
+      "Akdeniz Bölgesi"
+    ],
+    "answerIndex": 0,
+    "difficulty": "Kolay",
+    "explanation": "Türkiye'nin yüzölçümü en küçük bölgesi Güneydoğu Anadolu Bölgesi'dir; en büyüğü Doğu Anadolu Bölgesi'dir."
+  },
+  {
+    "id": "cog49",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "Pamuk üretiminin önemli merkezlerinden olan Çukurova hangi coğrafi bölgede yer alır?",
+    "options": [
+      "Ege Bölgesi",
+      "Marmara Bölgesi",
+      "Akdeniz Bölgesi",
+      "İç Anadolu Bölgesi"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Kolay",
+    "explanation": "Çukurova (Adana ve çevresi) Akdeniz Bölgesi'nde yer alır."
+  },
+  {
+    "id": "cog50",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "Türkiye'de nüfus yoğunluğunun en fazla olduğu coğrafi bölge hangisidir?",
+    "options": [
+      "Karadeniz Bölgesi",
+      "Ege Bölgesi",
+      "Marmara Bölgesi",
+      "Akdeniz Bölgesi"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Sanayi, ticaret ve ulaşım olanaklarının gelişmiş olması nedeniyle nüfus yoğunluğu en fazla olan bölge Marmara'dır."
+  },
+  {
+    "id": "cog51",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "Türkiye'nin en yüksek dağı olan Ağrı Dağı hangi coğrafi bölgede yer alır?",
+    "options": [
+      "Karadeniz Bölgesi",
+      "Güneydoğu Anadolu Bölgesi",
+      "Doğu Anadolu Bölgesi",
+      "İç Anadolu Bölgesi"
+    ],
+    "answerIndex": 2,
+    "difficulty": "Orta",
+    "explanation": "Ağrı Dağı (5137 m) Doğu Anadolu Bölgesi'nde yer alır."
+  },
+  {
+    "id": "cog52",
+    "subject": "Coğrafya",
+    "topic": "Türkiye'nin Bölgeleri",
+    "text": "Türkiye'de zeytin ve incir üretiminde ilk sırada yer alan coğrafi bölge hangisidir?",
+    "options": [
+      "Akdeniz Bölgesi",
+      "Marmara Bölgesi",
+      "Güneydoğu Anadolu Bölgesi",
+      "Ege Bölgesi"
+    ],
+    "answerIndex": 3,
+    "difficulty": "Zor",
+    "explanation": "Akdeniz ikliminin etkili olduğu Ege Bölgesi, zeytin ve incir üretiminde Türkiye'de ilk sıradadır."
+  }
+]
