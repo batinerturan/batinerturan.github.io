@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ERTURAN io. tanıtım sitesi</title>
+<meta name="description" content="ERTURAN io.: 5–12. sınıf öğrencileri için LGS ve YKS çalışma koçu. Bugün hangi konuya çalışacağını hesaplar, planını kurar, odaklanmanı ölçer ve veline rapor hazırlar.">
+<meta property="og:title" content="ERTURAN io. · LGS ve YKS için akıllı çalışma koçu">
+<meta property="og:description" content="Bugün neye çalışacağını bilen çalışma koçu. Çevrimdışı çalışır, veriler telefonda kalır.">
+<meta property="og:image" content="img/home.png">
+<meta name="theme-color" content="#0b2a6b">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1220);--soft:light-dark(#eef3fa,#111a2c);--card:light-dark(#ffffff,#152036);
+--ink:light-dark(#0f172a,#e8eef8);--sub:light-dark(#55657d,#9fb0c8);--line:light-dark(#dbe4f0,#25334c);
+--pri:#2563eb;--sec:#0891b2;--deep:#0b2a6b;--acc:#f97316;--ok:#16a34a;--red:#dc2626;--amb:#d97706}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Roboto,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{margin:0;line-height:1.06}
+h2{font-size:clamp(30px,4vw,46px);font-weight:900;letter-spacing:-.015em}
+h3{font-size:20px;font-weight:700;line-height:1.2}
+p{margin:.5em 0}
+a{color:var(--pri)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+.band{padding-block:clamp(56px,8vw,104px)}
+.soft{background:var(--soft)}
+.center{text-align:center}.center .lead{margin-inline:auto}
+.lead{color:var(--sub);font-size:18px;max-width:62ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.btn.w{background:#fff;color:var(--pri);box-shadow:0 10px 24px rgba(3,10,40,.25)}
+.btn.o{border:2px solid rgba(255,255,255,.6);color:#fff;background:transparent}
+.btn.p{background:linear-gradient(135deg,var(--pri),var(--sec));color:#fff;box-shadow:0 10px 24px rgba(37,99,235,.3)}
+.btn.s{min-height:40px;padding:0 16px;font-size:15px}
+.btn:focus-visible,nav a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.scroll{overflow-x:auto}
+
+/* top nav */
+header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(10px);color:#fff;transition:box-shadow .3s}
+header.top.sh{box-shadow:0 8px 24px rgba(3,10,40,.3)}
+header.top .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;color:#fff;text-decoration:none;flex:none}
+.logo img{width:34px;height:34px;border-radius:10px}
+.logo em{font-style:normal;color:#7dd3fc}
+header.top nav{display:flex;gap:2px;margin-left:auto}
+header.top nav a{color:#e0ecff;text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:999px;flex:none}
+header.top nav a:hover,header.top nav a.on{background:rgba(255,255,255,.14);color:#fff}
+.tbtn{flex:none;width:40px;height:40px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;cursor:pointer;display:grid;place-items:center}
+.tbtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#menu{display:none}
+@media(max-width:1020px){
+  #menu{display:grid}
+  header.top nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;margin:0;padding:8px max(16px,4vw) 16px;background:var(--deep);box-shadow:0 18px 30px rgba(3,10,40,.35);display:none}
+  header.top.open nav{display:flex}
+  header.top nav a{padding:12px 14px;font-size:17px}
+  .hcta{margin-left:auto}
+}
+@media(max-width:420px){.hcta{display:none}#theme{margin-left:auto}}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(1200px 600px at 85% 10%,#22d3ee55,transparent 60%),linear-gradient(140deg,#0b2a6b 0%,#1d4ed8 48%,#0891b2 100%);color:#fff;overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(40px,6vw,84px) 0}
+.hero h1{font-size:clamp(38px,5.4vw,66px);font-weight:900;letter-spacing:-.025em}
+.hero .lead{color:#dbeafe;font-size:19px;margin-top:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
+.tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.play{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;border-radius:14px;background:#000;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.3);line-height:1.1}
+.play svg{width:22px;height:22px}
+.play small{display:block;font-size:11px;opacity:.75}.play b{font-size:16px}
+.soon{font-size:11px;font-weight:700;background:var(--acc);color:#fff;border-radius:999px;padding:2px 8px;margin-left:4px}
+.stage{position:relative;height:clamp(460px,52vw,620px)}
+.phone{position:absolute;border:10px solid #0a0f1d;border-radius:40px;overflow:hidden;background:#eaf0f8;box-shadow:0 30px 60px rgba(3,10,40,.45)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top}
+.p1{width:min(300px,44%);height:92%;left:6%;bottom:-6%;transform:rotate(-5deg)}
+.p2{width:min(300px,44%);height:96%;right:6%;bottom:-10%;transform:rotate(4deg)}
+.float{position:absolute;background:#fff;color:#0f172a;border-radius:16px;padding:10px 14px;box-shadow:0 14px 30px rgba(3,10,40,.3);font-size:14px;display:flex;gap:10px;align-items:center;z-index:2;animation:bob 6s ease-in-out infinite}
+.float b{display:block;font-size:15px}
+.float small{color:#55657d}
+.badge{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:14px;flex:none}
+.f1{top:12%;left:-2%}.f2{top:44%;right:-1%;animation-delay:-2s}.f3{bottom:16%;left:30%;animation-delay:-4s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.45;pointer-events:none}
+.b1{width:420px;height:420px;background:#22d3ee;top:-120px;right:-80px;animation:drift 14s ease-in-out infinite alternate}
+.b2{width:320px;height:320px;background:#6366f1;bottom:-120px;left:-60px;animation:drift 18s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(-60px,40px) scale(1.15)}}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.stage{height:440px}.f1{left:0}.f2{right:0}}
+@media(max-width:480px){.float{font-size:13px;padding:8px 10px}.f3{left:18%}}
+
+.eye{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--pri);margin-bottom:12px}
+.eye::before{content:"";width:22px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--pri),var(--sec))}
+.hero .eye,.cta-band .eye{color:#7dd3fc}
+.grad{background:linear-gradient(90deg,#7dd3fc,#a5f3fc 40%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#f97316,#22d3ee);z-index:40}
+
+/* ribbon */
+.ribbon{position:relative;z-index:2;background:var(--card);border-bottom:1px solid var(--line)}
+.ribbon .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.ribbon div.it{padding:22px 18px;border-left:1px solid var(--line)}
+.ribbon div.it:first-child{border-left:0}
+.ribbon b{display:block;font-size:clamp(26px,3vw,36px);font-weight:900;line-height:1;background:linear-gradient(90deg,var(--pri),var(--sec));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ribbon span{color:var(--sub);font-size:14px}
+@media(max-width:700px){.ribbon .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.ribbon div.it:nth-child(3){border-left:0}.ribbon div.it{border-top:1px solid var(--line)}}
+
+/* value props */
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.val{position:relative;overflow:hidden}
+.val .num{position:absolute;right:16px;top:6px;font-size:72px;font-weight:900;line-height:1;color:color-mix(in srgb,var(--pri) 10%,transparent)}
+.val h3{margin-top:14px}
+.val p{color:var(--sub);font-size:16px}
+@media(max-width:860px){.vals{grid-template-columns:minmax(0,1fr)}}
+.ico{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;flex:none}
+.ico svg{width:23px;height:23px;fill:none;stroke:#fff;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+
+/* audience tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.tabs button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.tabs button[aria-selected=true]{background:linear-gradient(135deg,var(--pri),var(--sec));color:#fff;border-color:transparent}
+.panel{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:24px}
+.panel[hidden]{display:none}
+.panel h3{font-size:clamp(24px,2.6vw,32px);font-weight:900}
+.panel .ticks{margin-top:18px}
+.mini{border:10px solid #0a0f1d;border-radius:36px;overflow:hidden;height:520px;max-width:300px;margin-inline:auto;box-shadow:0 24px 50px rgba(15,23,42,.22);background:#eaf0f8}
+.mini img{width:100%;height:100%;object-fit:cover;object-position:top}
+@media(max-width:860px){.panel{grid-template-columns:minmax(0,1fr)}.mini{height:440px}}
+.ticks{display:grid;gap:10px;padding:0;list-style:none;margin:0}
+.ticks li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}
+.ticks li::before{content:"✓";width:24px;height:24px;border-radius:8px;background:var(--pri);color:#fff;display:grid;place-items:center;font-weight:900;font-size:13px;margin-top:3px}
+
+/* day */
+.day{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+.step{position:relative;padding-top:18px}
+.step .t{font-size:14px;font-weight:700;color:var(--pri)}
+.step h3{margin:6px 0;font-size:18px}
+.step p{color:var(--sub);font-size:15px;margin:0}
+.step::before{content:"";position:absolute;top:0;left:0;right:-14px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--pri),var(--sec))}
+.step:last-child::before{right:0}
+@media(max-width:900px){.day{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.step::before{right:0}}
+@media(max-width:520px){.day{grid-template-columns:minmax(0,1fr)}}
+
+/* cip */
+.cgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:30px}
+.fac{display:grid;gap:12px}
+.fr{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center}
+.fr span{color:var(--sub);font-size:15px}
+.cats{display:flex;height:46px;border-radius:14px;overflow:hidden;margin-top:22px;font-size:13px;font-weight:700;color:#fff}
+.cats div{display:grid;place-items:center;text-align:center;line-height:1.15;padding:0 4px}
+.rho{display:grid;gap:9px;margin-top:14px}
+.rb{display:grid;grid-template-columns:150px minmax(0,1fr) 46px;gap:10px;align-items:center;font-size:15px}
+.rb .tr{height:12px;background:var(--soft);border-radius:99px;overflow:hidden}
+.rb .tr i{display:block;height:100%;width:0;border-radius:99px;background:#94a3b8;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.rb.me .tr i{background:linear-gradient(90deg,var(--pri),var(--sec))}
+.rb.me{font-weight:700}
+.rb .v{text-align:right;font-weight:700}
+.tall{border:10px solid #0a0f1d;border-radius:40px;overflow:hidden;height:600px;background:#eaf0f8;box-shadow:0 24px 50px rgba(15,23,42,.2);max-width:340px;margin-inline:auto}
+.tall img{width:100%;height:100%;object-fit:cover;object-position:top}
+@media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}.fr{grid-template-columns:120px minmax(0,1fr)}.rb{grid-template-columns:120px minmax(0,1fr) 42px}}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,40px);margin-top:28px;align-items:start}
+.ctl{display:grid;gap:18px}
+.ctl label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.ctl label span.lv{display:flex;justify-content:space-between}
+.ctl label span.lv em{font-style:normal;color:var(--pri);font-weight:900}
+.ctl small{color:var(--sub);font-weight:400;font-size:13px}
+input[type=range]{width:100%;accent-color:var(--pri);height:28px}
+.segc{display:flex;flex-wrap:wrap;gap:6px}
+.segc button{font:inherit;font-size:14px;font-weight:700;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.segc button[aria-pressed=true]{background:var(--pri);color:#fff;border-color:var(--pri)}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
+.presets button{font:inherit;font-size:13px;font-weight:500;min-height:34px;padding:0 12px;border-radius:999px;border:1px dashed var(--line);background:transparent;color:var(--sub);cursor:pointer}
+.presets button:hover{border-color:var(--pri);color:var(--pri)}
+.gauge{text-align:center;position:sticky;top:84px}
+.gauge svg{width:min(280px,100%);height:auto}
+.gauge .cat{display:inline-block;margin-top:4px;padding:6px 14px;border-radius:999px;color:#fff;font-weight:700}
+.steps{margin-top:16px;display:grid;gap:6px;font-size:14px;text-align:left}
+.steps div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:7px 12px;background:var(--soft);border-radius:10px}
+.steps b{font-variant-numeric:tabular-nums}
+#garc{transition:stroke-dasharray .4s ease,stroke .4s}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.gauge{position:static}}
+
+/* coach quotes */
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.q{background:linear-gradient(140deg,#1d4ed8,#0891b2);color:#fff;border-radius:24px;padding:22px;position:relative}
+.q::after{content:"";position:absolute;left:28px;bottom:-10px;width:20px;height:20px;background:#1574c9;transform:rotate(45deg);border-radius:4px}
+.q small{opacity:.8;font-size:14px;display:block;margin-bottom:8px}
+.q b{display:block;font-size:20px;line-height:1.2}
+.q p{opacity:.92;font-size:15px}
+@media(max-width:860px){.quotes{grid-template-columns:minmax(0,1fr)}}
+
+/* features */
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.fc h3{display:flex;align-items:center;gap:10px}
+.fc ul{margin:12px 0 0;padding-left:18px;color:var(--sub);font-size:15px}
+.fc li{margin:4px 0}
+.fc li b{color:var(--ink);font-weight:500}
+@media(max-width:960px){.feat{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.feat{grid-template-columns:minmax(0,1fr)}}
+
+/* gallery */
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 18px;margin-top:26px;scrollbar-width:thin}
+.gal figure{flex:none;width:min(250px,70vw);margin:0;scroll-snap-align:start}
+.gal button{display:block;padding:0;border:0;background:none;cursor:zoom-in;border-radius:22px;width:100%}
+.gal img{border-radius:22px;box-shadow:0 16px 34px rgba(15,23,42,.18);aspect-ratio:9/16;object-fit:cover;transition:transform .3s}
+.gal button:hover img{transform:scale(1.03)}
+.gal figcaption{font-size:15px;color:var(--sub);margin-top:10px}
+.gnav{display:flex;gap:8px}
+.gnav button{font:inherit;font-weight:900;font-size:20px;width:48px;height:48px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+dialog#lb{border:0;padding:0;background:transparent;max-width:min(92vw,460px);max-height:92vh}
+dialog#lb::backdrop{background:rgba(3,10,30,.85);backdrop-filter:blur(4px)}
+dialog#lb img{max-height:82vh;width:auto;margin:auto;border-radius:24px}
+dialog#lb p{color:#fff;text-align:center;margin:12px 0 0}
+.lbx{position:fixed;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#0f172a;font-size:24px;font-weight:900;cursor:pointer}
+.lbn{position:fixed;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#0f172a;font-size:26px;font-weight:900;cursor:pointer}
+.lbn.l{left:16px}.lbn.r{right:16px}
+
+/* compare */
+.cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:26px;font-size:15px;min-width:640px}
+.cmp th,.cmp td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left}
+.cmp thead th{font-size:14px;color:var(--sub);font-weight:500}
+.cmp thead th.me{background:linear-gradient(140deg,var(--pri),var(--sec));color:#fff;font-weight:700;border-radius:16px 16px 0 0}
+.cmp td.me{background:color-mix(in srgb,var(--pri) 7%,transparent);font-weight:700}
+.cmp tbody tr:last-child td.me{border-radius:0 0 16px 16px}
+.y{color:var(--ok);font-weight:900}.n{color:var(--sub)}
+
+/* parents */
+.par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:28px}
+.par .card{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
+.par p{color:var(--sub);font-size:15px;margin:4px 0 0}
+.privacy{margin-top:16px;border-radius:24px;padding:22px;background:linear-gradient(140deg,#0b2a6b,#1d4ed8);color:#fff;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:18px;align-items:center}
+.privacy b{display:block;font-size:17px}
+.privacy span{opacity:.88;font-size:15px}
+@media(max-width:900px){.privacy{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.par{grid-template-columns:minmax(0,1fr)}}
+
+/* project */
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.kpi{border-radius:22px;padding:20px;background:var(--card);border:1px solid var(--line)}
+.kpi b{display:block;font-size:clamp(32px,4vw,44px);font-weight:900;line-height:1;color:var(--pri)}
+.kpi span{color:var(--sub);font-size:15px}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}}
+
+/* timeline */
+.tl{position:relative;margin-top:30px;display:grid;gap:4px}
+.tl::before{content:"";position:absolute;left:94px;top:8px;bottom:8px;width:3px;border-radius:3px;background:linear-gradient(var(--pri),var(--sec))}
+.tli{display:grid;grid-template-columns:80px 30px minmax(0,1fr);gap:0 12px;align-items:start;padding:8px 0}
+.tli time{font-weight:700;color:var(--sub);font-size:14px;text-align:right;padding-top:2px}
+.tli i{width:17px;height:17px;border-radius:50%;background:var(--card);border:4px solid var(--pri);margin:3px 0 0 1px;position:relative;z-index:1}
+.tli.big i{background:var(--acc);border-color:var(--acc)}
+.tli b{display:block}
+.tli span{color:var(--sub);font-size:15px}
+.tl.short .tli.old{display:none}
+.more{margin-top:14px}
+.more button{font:inherit;font-weight:700;color:var(--pri);background:none;border:0;cursor:pointer;padding:8px 0}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{font-weight:700;font-size:18px;cursor:pointer;min-height:32px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:20px;color:var(--pri);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--sub)}
+
+/* cta band */
+.cta-band{background:radial-gradient(800px 400px at 15% 0%,#22d3ee44,transparent 60%),linear-gradient(140deg,#0b2a6b,#1d4ed8 55%,#0891b2);color:#fff;border-radius:32px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.cta-band h2{color:#fff}
+.cta-band p{color:#dbeafe}
+.how{display:grid;gap:12px;counter-reset:h;margin:0;padding:0;list-style:none}
+.how li{counter-increment:h;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:12px 14px}
+.how li::before{content:counter(h);width:36px;height:36px;border-radius:12px;background:#fff;color:var(--pri);display:grid;place-items:center;font-weight:900}
+.how small{display:block;opacity:.8;font-size:14px}
+@media(max-width:860px){.cta-band{grid-template-columns:minmax(0,1fr)}}
+
+/* footer */
+footer{background:var(--deep);color:#c7d6f2;padding-block:48px 28px;font-size:15px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
+footer h4{color:#fff;margin:0 0 10px;font-size:15px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{color:#c7d6f2;text-decoration:none}
+footer a:hover{color:#fff;text-decoration:underline}
+.fbot{border-top:1px solid rgba(255,255,255,.15);margin-top:32px;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px}
+@media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fgrid>div:first-child{grid-column:1/-1}}
+
+#top{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:16px;border:0;background:linear-gradient(135deg,var(--pri),var(--sec));color:#fff;font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 10px 24px rgba(37,99,235,.35);opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;z-index:25}
+#top.on{opacity:1;pointer-events:auto;transform:none}
+
+.card{transition:transform .25s,box-shadow .25s,border-color .25s}
+.feat .card:hover,.par .card:hover,.vals .card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(37,99,235,.14);border-color:color-mix(in srgb,var(--pri) 40%,var(--line))}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.blob,.float{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="top" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#"><img src="img/icon.png" alt="">ERTURAN <em>io.</em></a>
+    <nav aria-label="Ana menü" id="nav">
+      <a href="#neden">Neden</a><a href="#kimler">Kimler için</a><a href="#oncelik">Akıllı Öncelik</a><a href="#ozellikler">Özellikler</a><a href="#veli">Veliler</a><a href="#yenilikler">Yenilikler</a><a href="#sss">SSS</a>
+    </nav>
+    <a class="btn w s hcta" href="https://batinerturan.github.io" target="_blank" rel="noopener">Web'de dene</a>
+    <button class="tbtn" id="theme" aria-label="Açık ya da koyu tema"><svg viewBox="0 0 24 24"><path d="M21 13A9 9 0 1111 3a7 7 0 0010 10z"/></svg></button>
+    <button class="tbtn" id="menu" aria-label="Menüyü aç" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<div id="prog" aria-hidden="true"></div>
+
+<main>
+<section class="hero">
+  <span class="blob b1"></span><span class="blob b2"></span>
+  <div class="wrap hgrid">
+    <div>
+      <span class="eye">LGS ve YKS için akıllı çalışma koçu</span>
+      <h1>Bugün neye çalışacağını <span class="grad">bilen</span> bir çalışma koçu</h1>
+      <p class="lead">ERTURAN io. 5–12. sınıf öğrencileri için. Hangi konunun ne kadar acil olduğunu hesaplar, günü plana çevirir, odaklanmanı ölçer ve veline haftalık rapor hazırlar. İnternet olmadan da çalışır.</p>
+      <div class="tags"><span>5–12. sınıf</span><span>LGS ve YKS müfredatı</span><span>Çevrimdışı</span><span>Veriler telefonda</span><span>Ücretsiz</span></div>
+      <div class="ctas">
+        <a class="btn w" href="https://batinerturan.github.io" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>Web'de hemen dene</a>
+        <a class="play" href="#basla" aria-label="Google Play, yakında"><svg viewBox="0 0 24 24"><path fill="#34d399" d="M4 3l10 9-10 9z"/><path fill="#60a5fa" d="M4 3l13 7-3 2z"/><path fill="#f87171" d="M4 21l13-7-3-2z"/><path fill="#fbbf24" d="M17 10l3 2-3 2-3-2z"/></svg><span><small>Android uygulaması</small><b>Google Play</b><span class="soon">Yakında</span></span></a>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="phone p1"><img src="img/cip.png" alt=""></div>
+      <div class="phone p2"><img src="img/home.png" alt=""></div>
+      <div class="float f1"><span class="badge" style="background:#ea580c">55</span><span><b>Üçgende Alan ve Benzerlik</b><small>ÇİP · Öncelikli · 25 dk</small></span></div>
+      <div class="float f2"><span class="badge" style="background:#2563eb">+20</span><span><b>Matematik: 20 soru</b><small>2 dokunuşla kaydedildi</small></span></div>
+      <div class="float f3"><span class="badge" style="background:#16a34a">40</span><span><b>40 günlük seri</b><small>Seviye 32 · 12 rozet</small></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon"><div class="wrap">
+  <div class="it"><b data-n="45">45</b><span>çalışma aracı tek uygulamada</span></div>
+  <div class="it"><b data-n="403">403</b><span>konu etiketli soru</span></div>
+  <div class="it"><b data-n="0.69" data-d="2">0,69</b><span>ÇİP sıralama doğruluğu (ρ)</span></div>
+  <div class="it"><b data-n="0">0</b><span>zorunlu hesap ya da sunucu</span></div>
+</div></div>
+
+<section class="band" id="neden">
+  <div class="wrap">
+    <div class="center"><span class="eye">Neden ERTURAN io.</span><h2>Ajanda, soru sayacı ve koç bir arada</h2>
+    <p class="lead">Kaydettiğin her soru, ertesi günün planını değiştirir. Uygulamayı açtığında üç sorunun cevabı hazırdır.</p></div>
+    <div class="vals">
+      <div class="card val"><span class="num">1</span><span class="ico" style="background:#2563eb"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z"/></svg></span><h3>Bugün hangi konuya çalışmalıyım?</h3><p>Akıllı Öncelik her konuya 0–100 arası bir puan verir. Başarıya, unutmaya, sınavdaki ağırlığa ve önkoşullara bakar; bugünün 3 konusunu gerekçesiyle gösterir.</p></div>
+      <div class="card val"><span class="num">2</span><span class="ico" style="background:#f97316"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7"/><path d="M12 9v4l2.5 2M9 3h6"/></svg></span><h3>Ne kadar çalıştım?</h3><p>Pomodoro ve kronometre bir derse bağlı. Soru sayısı ve görev onayı iki dokunuş; ana ekran widget'ından bile kaydedilir.</p></div>
+      <div class="card val"><span class="num">3</span><span class="ico" style="background:#16a34a"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Nerede zorlanıyorum?</h3><p>Yanlış defteri, deneme analizi ve ders dengesi uyarıları zayıf noktaları erkenden yakalar; koç yarının planını buna göre hafifletir ya da yoğunlaştırır.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="kimler">
+  <div class="wrap">
+    <span class="eye">Kimler için</span><h2>Her sınıfa kendi sınavı</h2>
+    <p class="lead">Sınıfını seçtiğin anda konular, hesaplayıcılar ve örnek plan sınavına göre değişir.</p>
+    <div class="tabs" role="tablist" aria-label="Kullanıcı grubu">
+      <button role="tab" id="t-lgs" aria-controls="p-lgs" aria-selected="true">Ortaokul · LGS</button>
+      <button role="tab" id="t-yks" aria-controls="p-yks" aria-selected="false" tabindex="-1">Lise · YKS</button>
+      <button role="tab" id="t-veli" aria-controls="p-veli" aria-selected="false" tabindex="-1">Veliler</button>
+      <button role="tab" id="t-ogr" aria-controls="p-ogr" aria-selected="false" tabindex="-1">Öğretmenler</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p-lgs" aria-labelledby="t-lgs">
+      <div><h3>5–8. sınıf: LGS'ye sakin bir hazırlık</h3>
+        <ul class="ticks" style="margin-top:18px">
+          <li><span>Türkçe, Matematik, Fen, İnkılap, Din ve İngilizce konuları; LGS'ye göre örnek haftalık plan.</span></li>
+          <li><span>LGS net ve puan hesaplayıcı, hedef lise kartı, sınav günü kontrol listesi.</span></li>
+          <li><span>Kelime Defteri, beyin oyunları ve rozetlerle ölçülü oyunlaştırma.</span></li>
+          <li><span>Ortaokulda sunucuya veri gitmez; ücretsiz yapay zekâ modu kapalıdır, kamera veli onayıyla açılır.</span></li>
+        </ul></div>
+      <div class="mini"><img src="img/06_kelime.png" alt="Kelime Defteri ekranı" loading="lazy"></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-yks" aria-labelledby="t-yks" hidden>
+      <div><h3>9–12. sınıf: TYT ve AYT için akıllı plan</h3>
+        <ul class="ticks" style="margin-top:18px">
+          <li><span>TYT ve AYT (SAY, EA, SÖZ) konuları; ders ders hedef netler ve puan projeksiyonu.</span></li>
+          <li><span>Dijital optik ile deneme girişi, deneme analizi ve yanlış nedenleri.</span></li>
+          <li><span>12. sınıfta hedef üniversite kartı ve sınava geri sayım.</span></li>
+          <li><span>Yapay zekâ öğretmen: soru çözümü, konu anlatımı, PDF'ten 1 dakikalık video özet.</span></li>
+        </ul></div>
+      <div class="mini"><img src="img/04_ilerleme.png" alt="İlerleme ekranı" loading="lazy"></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-veli" aria-labelledby="t-veli" hidden>
+      <div><h3>Gözetin, ama baskı kurmadan</h3>
+        <ul class="ticks" style="margin-top:18px">
+          <li><span>Haftalık ya da aylık PDF rapor: çalışma süresi, ders dağılımı, soru tablosu, deneme netleri, uyku.</span></li>
+          <li><span>Ekran Süresi (Android): oyun ve sosyal medya için günlük süre, okul saati, odak modu.</span></li>
+          <li><span>Ek süre için veli PIN'i ya da internet gerektirmeyen uzaktan onay kodu.</span></li>
+          <li><span>Rapor yalnızca öğrenci "Paylaş" dediğinde, seçtiği uygulamayla gönderilir.</span></li>
+        </ul></div>
+      <div class="mini"><img src="img/07_gunluk_durum.png" alt="Günlük Durum ekranı" loading="lazy"></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-ogr" aria-labelledby="t-ogr" hidden>
+      <div><h3>Sınıfın tablosu tek ekranda</h3>
+        <ul class="ticks" style="margin-top:18px">
+          <li><span>Öğretmen bir sınıf kodu verir; öğrenciler anonim kimlikle verisini dosya olarak paylaşır.</span></li>
+          <li><span>Öğretmen dosyaları tek ekranda birleştirir, konu bazında sınıfın ihtiyacını görür.</span></li>
+          <li><span>Konu ağırlıkları için uzman görüşü formu ve uyum istatistikleri.</span></li>
+          <li><span>Hesap ya da sunucu gerekmez; hiçbir öğrencinin adı dosyada yer almaz.</span></li>
+        </ul></div>
+      <div class="mini"><img src="img/01_ana_sayfa.png" alt="Ana sayfa ekranı" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <span class="eye">Kullanım</span><h2>Bir öğrencinin günü</h2>
+    <p class="lead">Uygulama bir yapılacaklar listesi değil; günün her anında bir sonraki adımı gösterir.</p>
+    <div class="day">
+      <div class="step"><span class="t">Okuldan sonra</span><h3>Planı gör</h3><p>Ana sayfada bugünün 3 konusu, süreleri ve neden seçildikleri.</p></div>
+      <div class="step"><span class="t">Çalışırken</span><h3>Odaklan</h3><p>Pomodoro ya da kronometre bir derse bağlı; süre o dersin istatistiğine yazılır.</p></div>
+      <div class="step"><span class="t">Test sonrası</span><h3>Kaydet</h3><p>+20 soru, yanlış sayısı: iki dokunuş. Çözemediğin sorunun fotoğrafı defterine.</p></div>
+      <div class="step"><span class="t">Akşam</span><h3>Günü kapat</h3><p>"Bugün odaklanman nasıldı?" tek dokunuş. Yorgunsan koç yarını hafifletir.</p></div>
+      <div class="step"><span class="t">Pazar</span><h3>Haftayı paylaş</h3><p>Haftalık özet, görev sandığı ve veliye giden rapor.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="oncelik">
+  <div class="wrap">
+    <span class="eye">Uygulamanın kalbi</span><h2>Akıllı Öncelik: hangi konu önce?</h2>
+    <p class="lead">Çalışma İhtiyacı Puanı (ÇİP), "yüzde kaç doğru" yerine bir konunun bugün ne kadar acil olduğunu beş etkenle hesaplar. Her kartta "Nasıl hesaplandı?" düğmesi adımları gösterir.</p>
+    <div class="cgrid">
+      <div>
+        <div class="fac card">
+          <div class="fr"><b>Başarı</b><span>Az soruda aşırı güvenmeyen, eski sonuçları yavaşça unutan başarı tahmini.</span></div>
+          <div class="fr"><b>Unutma</b><span>Son çalışmadan bu yana geçen süreye göre hatırlama tahmini (unutma eğrisi).</span></div>
+          <div class="fr"><b>Düşüş</b><span>Son denemelerde düşen konular öne çıkar.</span></div>
+          <div class="fr"><b>Sınav ağırlığı</b><span>Sınavda çok soru gelen konunun puanı daha yüksek (1–4).</span></div>
+          <div class="fr"><b>Önkoşul</b><span>Zayıf bir önkoşul varsa önce o çalışılır.</span></div>
+        </div>
+        <div class="cats" aria-label="ÇİP kategorileri">
+          <div style="background:#16a34a;flex:30">İyi durumda<br>0–29</div>
+          <div style="background:#d97706;flex:20">Tekrar gerekli<br>30–49</div>
+          <div style="background:#ea580c;flex:20">Öncelikli<br>50–69</div>
+          <div style="background:#dc2626;flex:30">Acil<br>70+</div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h3>Sıralama doğruluğu</h3>
+          <p style="color:var(--sub);font-size:15px;margin-top:4px">1.000 sanal öğrencili testte, konuların gerçek ihtiyaca göre sıralanma başarısı (Spearman ρ, 1 en iyi).</p>
+          <div class="rho" id="rho"></div>
+        </div>
+      </div>
+      <div class="tall"><img src="img/cip.png" alt="Akıllı Öncelik ekranı: bugünkü plan ve ÇİP puanları"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="hesapla">
+  <div class="wrap">
+    <span class="eye">Kendin dene</span>
+    <h2>Bir konunun ÇİP puanını hesapla</h2>
+    <p class="lead">Uygulamadaki motorla aynı formüller. Kaydırıcıları oynat: aynı başarıyla bile, aradan geçen süre arttıkça konunun önceliği yükselir.</p>
+    <div class="calc">
+      <div class="card ctl">
+        <div><div style="font-weight:700;font-size:15px;margin-bottom:6px">Hazır örnekler</div>
+          <div class="presets" id="pre">
+            <button data-p="20,17,2,4,3,0">İyi bildiğim konu</button>
+            <button data-p="20,17,45,1,3,0">İyiydi ama unuttum</button>
+            <button data-p="24,8,6,2,4,1">Sık gelen, zorlandığım</button>
+            <button data-p="0,0,0,1,2,0">Hiç çalışmadım</button>
+          </div></div>
+        <label><span class="lv">Çözülen soru <em id="oq"></em></span><input type="range" id="iq" min="0" max="60" value="20"></label>
+        <label><span class="lv">Doğru sayısı <em id="oc"></em></span><input type="range" id="ic" min="0" max="20" value="12"></label>
+        <label><span class="lv">Son çalışmadan bu yana <em id="ot"></em></span><input type="range" id="it" min="0" max="60" value="5"></label>
+        <label><span class="lv">Kaç farklı günde çalışıldı <em id="or"></em></span><input type="range" id="ir" min="1" max="8" value="2"><small>Farklı günlerde tekrar, unutmayı yavaşlatır.</small></label>
+        <div><div style="font-weight:700;font-size:15px;margin-bottom:6px">Sınavdaki ağırlığı</div><div class="segc" id="sw"><button data-v="1">1 · az</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4 · çok</button></div></div>
+        <div><div style="font-weight:700;font-size:15px;margin-bottom:6px">Son cevaplarda düşüş</div><div class="segc" id="st"><button data-v="0">Yok</button><button data-v="0.5">Biraz</button><button data-v="1">Belirgin</button></div></div>
+      </div>
+      <div class="card gauge" aria-live="polite">
+        <svg viewBox="0 0 240 150" role="img" aria-labelledby="gv"><path d="M20 130 A100 100 0 0 1 220 130" fill="none" stroke="var(--soft)" stroke-width="20" stroke-linecap="round"/><path id="garc" d="M20 130 A100 100 0 0 1 220 130" fill="none" stroke="#2563eb" stroke-width="20" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100"/><text id="gv" x="120" y="118" text-anchor="middle" style="font:900 48px Roboto,sans-serif;fill:var(--ink)">0</text></svg>
+        <div><span class="cat" id="gcat">–</span></div>
+        <div class="steps" id="gsteps"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="koc">
+  <div class="wrap">
+    <span class="eye">Akıllı Koç</span><h2>Koç, senin verinle konuşur</h2>
+    <p class="lead">Akıllı Koç tamamen cihazda çalışan kurallarla öneri üretir; internet ya da yapay zekâ gerekmez. Aşağıdaki cümleler uygulamanın sanal öğrencilerle yapılan denemede gerçekten ürettikleri.</p>
+    <div class="quotes">
+      <div class="q"><small>Uzun süredir çalışılmayan derse</small><b>Felsefe dersini unutma</b><p>Felsefe dersinde 39 gündür soru çözmedin.</p></div>
+      <div class="q"><small>Stres yüksek, az uyku</small><b>Stresin yüksek görünüyor</b><p>Önce 1 dakikalık nefes molası, sonra 15 dakikalık kısa bir oturum dene.</p></div>
+      <div class="q"><small>Bir hafta aradan dönen öğrenciye</small><b>Tekrar hoş geldin</b><p>7 gün ara verdin, sorun değil. Ara verince en çok unutulan: Canlıların Ortak Özellikleri (ÇİP 72).</p></div>
+    </div>
+    <div class="par" style="margin-top:30px">
+      <div class="card"><span class="ico" style="background:#16a34a"><svg viewBox="0 0 24 24"><path d="M12 21c-4-3-8-6-8-11a5 5 0 019-3 5 5 0 019 3c0 5-4 8-8 11z"/></svg></span><div><h3>Kişisel Koç ve Gelişim Koçu</h3><p>Günlük check-in, haftalık değerlendirme, alışkanlıklar, yaşam çarkı, minnet günlüğü ve GROW yöntemiyle hedef konuşması.</p></div></div>
+      <div class="card"><span class="ico" style="background:#7c3aed"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></span><div><h3>Yapay zekâ öğretmen</h3><p>Soru çözümü, konu anlatımı, 5 soruluk mini test ve PDF'ten 1 dakikalık video özet. Ortaokulda ücretsiz yapay zekâ modu kapalıdır.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ozellikler">
+  <div class="wrap">
+    <span class="eye">Özellikler</span><h2>Altı başlıkta bütün özellikler</h2>
+    <div class="feat" id="feat"></div>
+    <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;margin-top:56px;flex-wrap:wrap">
+      <div><h3 style="font-size:26px">Uygulamadan ekranlar</h3><p style="color:var(--sub);font-size:15px;margin:4px 0 0">Büyütmek için bir ekrana dokun.</p></div>
+      <div class="gnav"><button id="gp" aria-label="Önceki ekranlar">‹</button><button id="gn" aria-label="Sonraki ekranlar">›</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Ekran görüntüleri"></div>
+  </div>
+</section>
+
+<section class="band soft" id="fark">
+  <div class="wrap">
+    <span class="eye">Karşılaştırma</span>
+    <h2>Üç ayrı araç yerine tek uygulama</h2>
+    <p class="lead">Öğrenciler genelde bir ajanda, bir soru sayacı ve bir zamanlayıcı kullanır. ERTURAN io. bunları birbirine bağlar.</p>
+    <div class="scroll"><table class="cmp">
+      <thead><tr><th></th><th>Kâğıt ajanda</th><th>Zamanlayıcı uygulaması</th><th>Soru takip tablosu</th><th class="me">ERTURAN io.</th></tr></thead>
+      <tbody id="cmpb"></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="band" id="veli">
+  <div class="wrap">
+    <span class="eye">Aile ve okul</span><h2>Veliler ve öğretmenler için</h2>
+    <p class="lead">Veli gözetler ama öğrencinin verisi bir sunucuya gitmez; paylaşım her zaman öğrencinin "Paylaş" demesiyle olur.</p>
+    <div class="par">
+      <div class="card"><span class="ico" style="background:#2563eb"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></svg></span><div><h3>Haftalık ve aylık rapor</h3><p>Çalışma süresi, günlük grafik, ders dağılımı, soru tablosu, deneme neti değişimi, öncelikli konular ve uyku. WhatsApp, e-posta ya da PDF.</p></div></div>
+      <div class="card"><span class="ico" style="background:#db2777"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><div><h3>Ekran Süresi (Android)</h3><p>Oyun ve sosyal medya için günlük süre, okul saati ve odak modu. Ek süre veli PIN'iyle ya da uzaktan onay koduyla verilir.</p></div></div>
+      <div class="card"><span class="ico" style="background:#0891b2"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-5 7 5v11M9 20v-6h6v6"/></svg></span><div><h3>Sınıf kodu</h3><p>Öğretmen sınıf kodu verir; öğrenciler anonim kimlikle verisini paylaşır, öğretmen tek ekranda birleştirir.</p></div></div>
+      <div class="card"><span class="ico" style="background:#d97706"><svg viewBox="0 0 24 24"><path d="M12 8v5l3 2"/><circle cx="12" cy="12" r="9"/></svg></span><div><h3>Rahatsız etmeyen bildirimler</h3><p>Seri bozulmak üzereyken akşam 20:30'da tek hatırlatma; çalıştıysan ya da serin yoksa hiç gelmez.</p></div></div>
+    </div>
+    <div class="privacy">
+      <div><b>Veriler cihazda</b><span>Hesap açmak zorunlu değil; kayıtlar telefonda tutulur, istenirse yedeklenir.</span></div>
+      <div><b>13 yaş altı veli onayı</b><span>Kamera ve çevrim içi özellikler veli onayıyla açılır; ortaokulda sunucuya veri gitmez.</span></div>
+      <div><b>Fotoğraflar telefonda</b><span>Soru fotoğrafları ve kamera analizi cihaz dışına çıkmaz.</span></div>
+      <a class="btn w s" href="gizlilik.html">Gizlilik politikası</a>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="proje">
+  <div class="wrap proj">
+    <div>
+      <span class="eye">Proje hakkında</span><h2>Bir TÜBİTAK projesinden doğdu</h2>
+      <p class="lead">Akıllı Öncelik, bir TÜBİTAK araştırma projesinin çekirdeği. Formül 30 senaryoyla, 1.000 sanal öğrenciyle ve 6 farklı öğrenci profiliyle sınandı; sonuçlar uygulamanın içinde, "Yöntem" ekranında herkesin görebileceği şekilde duruyor.</p>
+      <ul class="ticks" style="margin-top:18px">
+        <li><span>Flutter ile yazıldı; Ekran Süresi gibi Android parçaları Kotlin.</span></li>
+        <li><span>Her yeni özellik otomatik testlerle korunuyor.</span></li>
+        <li><span>Gerçek sınıf verisiyle pilot çalışma ve öğretmen görüşü için araçlar hazır.</span></li>
+      </ul>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><b data-n="30">30</b><span>doğrulama senaryosu, hepsi geçti</span></div>
+      <div class="kpi"><b data-n="1000">1000</b><span>sanal öğrenciyle sıralama testi</span></div>
+      <div class="kpi"><b data-n="583">583</b><span>otomatik test</span></div>
+      <div class="kpi"><b data-n="67">67</b><span>ekran</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="yenilikler">
+  <div class="wrap" style="max-width:980px">
+    <span class="eye">Yenilikler</span>
+    <h2>Sürekli gelişiyor</h2>
+    <p class="lead">Her satır bir sürüm. Turuncu noktalar Akıllı Öncelik'in adımları.</p>
+    <div class="tl short" id="tl"></div>
+    <div class="more"><button id="tlmore" aria-expanded="false">Bütün sürümleri göster ↓</button></div>
+  </div>
+</section>
+
+<section class="band soft" id="sss">
+  <div class="wrap" style="max-width:900px">
+    <span class="eye">SSS</span><h2>Sık sorulanlar</h2>
+    <div style="margin-top:18px">
+      <details><summary>Ücretli mi?</summary><p>Hayır. Uygulamanın bütün çalışma araçları ücretsizdir; reklam yoktur.</p></details>
+      <details><summary>Nereden indirebilirim?</summary><p>Android uygulaması yakında Google Play'de. O zamana kadar web sürümünü tarayıcıda hemen deneyebilirsin: <a href="https://batinerturan.github.io" target="_blank" rel="noopener">batinerturan.github.io</a>. Kamera, bildirim, widget ve Ekran Süresi gibi özellikler yalnızca Android uygulamasında çalışır.</p></details>
+      <details><summary>İnternet olmadan çalışır mı?</summary><p>Evet. Plan, zamanlayıcı, konu takibi, soru kaydı, Akıllı Öncelik ve koç tamamen cihazda çalışır. Yalnızca yapay zekâ öğretmen, ansiklopedi ve sözlük internet ister.</p></details>
+      <details><summary>Hangi sınıflar için?</summary><p>5–12. sınıf. 5–8. sınıf LGS müfredatını, 9–12. sınıf YKS (TYT, AYT) müfredatını görür. Hedef üniversite kartı yalnızca 12. sınıfta çıkar.</p></details>
+      <details><summary>Verilerim nereye gidiyor?</summary><p>Telefonda kalıyor. Rapor ve yedek yalnızca öğrenci paylaşınca, seçtiği uygulamayla gönderilir. Arkadaş yarışı isteğe bağlıdır ve yalnızca lisede açılır. Ayrıntılar <a href="gizlilik.html">gizlilik politikasında</a>.</p></details>
+      <details><summary>Akıllı Öncelik neden yüzde doğrudan daha iyi?</summary><p>Yüzde, bir ay önce iyi bildiğin ama şimdi unuttuğun konuyu yakalayamaz. ÇİP zamanı, sınav ağırlığını ve önkoşulları da hesaba katar; testlerde sıralamayı ham yüzdeye göre neredeyse iki kat daha doğru yaptı.</p></details>
+      <details><summary>Oyunlaştırma dersin önüne geçmiyor mu?</summary><p>XP yalnızca gerçek emekten gelir: çalışılan dakika, kaydedilen soru, tamamlanan tekrar. Seviyeler giderek zorlaşır ve rozetler çalışma alışkanlığını ödüllendirir.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="basla">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <span class="eye">Hemen başla</span>
+        <h2>Bugünün planı bir dakika uzağında</h2>
+        <p>Hesap açmadan, internet olmadan, ücretsiz.</p>
+        <div class="ctas" style="margin-top:22px">
+          <a class="btn w" href="https://batinerturan.github.io" target="_blank" rel="noopener">Web'de hemen dene</a>
+          <span class="play" aria-label="Google Play, yakında"><svg viewBox="0 0 24 24"><path fill="#34d399" d="M4 3l10 9-10 9z"/><path fill="#60a5fa" d="M4 3l13 7-3 2z"/><path fill="#f87171" d="M4 21l13-7-3-2z"/><path fill="#fbbf24" d="M17 10l3 2-3 2-3-2z"/></svg><span><small>Android uygulaması</small><b>Google Play</b><span class="soon">Yakında</span></span></span>
+        </div>
+      </div>
+      <ol class="how">
+        <li><span><b>Sınıfını seç</b><small>Konular ve örnek plan LGS ya da YKS'ye göre gelir.</small></span></li>
+        <li><span><b>Birkaç test çöz ya da soru kaydet</b><small>Akıllı Öncelik ilk puanlarını hesaplar.</small></span></li>
+        <li><span><b>Bugünün 3 konusuyla başla</b><small>Odak zamanlayıcısı derse bağlı çalışır.</small></span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="logo" href="#"><img src="img/icon.png" alt="">ERTURAN <em>io.</em></a>
+        <p style="margin-top:12px;max-width:34ch">LGS ve YKS için akıllı çalışma koçu. 5–12. sınıf öğrencileri için.</p>
+      </div>
+      <div><h4>Ürün</h4><ul><li><a href="#neden">Neden ERTURAN io.</a></li><li><a href="#oncelik">Akıllı Öncelik</a></li><li><a href="#hesapla">ÇİP hesaplayıcı</a></li><li><a href="#ozellikler">Özellikler</a></li></ul></div>
+      <div><h4>Aileler ve okul</h4><ul><li><a href="#kimler">Kimler için</a></li><li><a href="#veli">Veli raporu</a></li><li><a href="#veli">Ekran Süresi</a></li><li><a href="#veli">Sınıf kodu</a></li></ul></div>
+      <div><h4>Kaynaklar</h4><ul><li><a href="https://batinerturan.github.io" target="_blank" rel="noopener">Web uygulaması</a></li><li><a href="gizlilik.html">Gizlilik politikası</a></li><li><a href="#yenilikler">Yenilikler</a></li><li><a href="#sss">Sık sorulanlar</a></li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2026 ERTURAN io.</span><span>Türkiye'de geliştirildi · Reklamsız</span></div>
+  </div>
+</footer>
+
+<button id="top" aria-label="Başa dön">↑</button>
+
+<dialog id="lb" aria-label="Ekran görüntüsü">
+  <img id="lbimg" alt=""><p id="lbcap"></p>
+  <button class="lbx" id="lbx" aria-label="Kapat">×</button>
+  <button class="lbn l" id="lbp" aria-label="Önceki">‹</button>
+  <button class="lbn r" id="lbn" aria-label="Sonraki">›</button>
+</dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* menu */
+const hdr=$('#hdr'),mb=$('#menu');
+mb.onclick=()=>{const o=hdr.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Menüyü kapat':'Menüyü aç')};
+$$('#nav a').forEach(a=>a.addEventListener('click',()=>{hdr.classList.remove('open');mb.setAttribute('aria-expanded',false)}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&hdr.classList.contains('open')){hdr.classList.remove('open');mb.setAttribute('aria-expanded',false);mb.focus()}});
+
+/* theme */
+const root=document.documentElement;
+try{const s=localStorage.getItem('eio-theme');if(s)root.dataset.theme=s}catch(e){}
+$('#theme').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;const t=dark?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('eio-theme',t)}catch(e){}};
+
+/* scroll: progress, header shadow, back to top, active nav */
+const pb=$('#prog'),tp=$('#top');
+const onScroll=()=>{const h=document.documentElement,y=h.scrollTop;pb.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+'%';hdr.classList.toggle('sh',y>10);tp.classList.toggle('on',y>900)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+tp.onclick=()=>scrollTo({top:0,behavior:still?'auto':'smooth'});
+const links=$$('#nav a'),secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+if('IntersectionObserver' in window){
+  const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(s=>s&&so.observe(s));
+}
+
+/* audience tabs */
+const tabs=$$('[role=tab]');
+const pick=t=>{tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on})};
+tabs.forEach((t,i)=>{t.onclick=()=>pick(t);t.onkeydown=e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=tabs[(i+d+tabs.length)%tabs.length];pick(n);n.focus()}}});
+
+/* ÇİP comparison bars */
+const R=[['ÇİP',.693,1],['BKT (bilgi izleme)',.533],['SM-2 (Anki)',.381],['Ham başarı yüzdesi',.36],['Leitner kutuları',.323],['Rastgele',0]];
+$('#rho').innerHTML=R.map(([n,v,me])=>`<div class="rb${me?' me':''}"><span>${n}</span><span class="tr"><i data-w="${Math.max(1,v*100)}"></i></span><span class="v">${v.toFixed(2).replace('.',',')}</span></div>`).join('');
+const fillBars=()=>$$('#rho i').forEach(i=>i.style.width=i.dataset.w+'%');
+
+/* features */
+const ic={plan:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',coach:'<path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z"/>',focus:'<circle cx="12" cy="13" r="7"/><path d="M12 9v4l2.5 2M9 3h6"/>',learn:'<path d="M4 5h6a2 2 0 012 2v12a2 2 0 00-2-2H4zM20 5h-6a2 2 0 00-2 2v12a2 2 0 012-2h6z"/>',game:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0zM7 6H4v2a3 3 0 003 3M17 6h3v2a3 3 0 01-3 3"/>',chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'};
+const F=[['plan','#2563eb','Planlama ve takip',[['Çalışma planı','ertele, telafi et, hafif gün'],['Konu takibi','öğrenildi, tekrar gerekli, tamamlandı'],['Soru Takibi ve Dijital Optik','ders ders doğru-yanlış, net'],['Okul ajandası','ödev, yazılı, hazırlık planı']]],
+ ['coach','#0891b2','Akıllı koçluk',[['Akıllı Öncelik (ÇİP)','bugünün 3 konusu, 7 günlük plan'],['Akıllı Koç','ders dengesi ve yorgunluk uyarıları'],['Deneme analizi','net projeksiyonu ve zayıf konu'],['Haftalık ve aylık özet','ne değişti, ne yapmalı']]],
+ ['focus','#f97316','Odak ve iyi oluş',[['Pomodoro ve kronometre','derse bağlı, telefonsuz odak modu'],['Yorgunluk ölçer','kamerayla, cihaz içinde'],['Günlük Durum','uyku, ruh hali, enerji, stres'],['Nefes molası ve uyku hedefi','yatma saati hatırlatması']]],
+ ['learn','#7c3aed','Öğrenme araçları',[['Yanlış defteri','aralıklı tekrar, hata nedenleri'],['Soru Fotoğrafı Defteri','3 gün, 1 hafta, 2 hafta sonra tekrar'],['Bilgi kartları ve Kelime Defteri','Leitner kutuları'],['Formül kartları, Feynman modu','anlatarak öğren']]],
+ ['game','#d97706','Ölçülü oyunlaştırma',[['XP ve seviye','giderek zorlaşan seviyeler'],['24 rozet','emeği ödüllendirir'],['Seri ve seri dondurma','bir günlük boşluk affedilir'],['Beyin oyunları','hızlı matematik, kelime, hafıza']]],
+ ['chart','#16a34a','Grafik ve rapor',[['İlerleme','haftalık etkinlik, çalışma takvimi'],['Ders dağılımı','7 ve 30 günlük pasta grafik'],['Verimli saatlerin','en iyi 2 saatlik dilim'],['Veli raporu','haftalık ya da aylık PDF']]]];
+$('#feat').innerHTML=F.map(([k,c,t,l])=>`<div class="card fc"><h3><span class="ico" style="background:${c}"><svg viewBox="0 0 24 24">${ic[k]}</svg></span>${t}</h3><ul>${l.map(([a,b])=>`<li><b>${a}</b>: ${b}</li>`).join('')}</ul></div>`).join('');
+
+/* gallery + lightbox */
+const G=[['01_ana_sayfa','Ana sayfa: hedef, öncelik ve koç bir arada'],['03_odak','Odak zamanlayıcısı derse bağlı'],['02_yz_ogretmen','Yapay zekâ öğretmen'],['04_ilerleme','İlerleme ve rozetler'],['05_gorevler','Haftalık görevler'],['06_kelime','Kelime Defteri'],['07_gunluk_durum','Günlük Durum: uyku ve ruh hali'],['08_oyunlar','Beyin oyunları']];
+const g=$('#gal');
+g.innerHTML=G.map(([f,c],i)=>`<figure><button data-i="${i}" aria-label="${c}, büyüt"><img src="img/${f}.png" alt="${c}" loading="lazy"></button><figcaption>${c}</figcaption></figure>`).join('');
+const st=d=>g.scrollBy({left:d*(g.querySelector('figure').offsetWidth+18)*2,behavior:still?'auto':'smooth'});
+$('#gp').onclick=()=>st(-1);$('#gn').onclick=()=>st(1);
+g.addEventListener('keydown',e=>{if(e.target===g){if(e.key==='ArrowRight')st(1);if(e.key==='ArrowLeft')st(-1)}});
+const lb=$('#lb');let li=0;
+const show=i=>{li=(i+G.length)%G.length;$('#lbimg').src='img/'+G[li][0]+'.png';$('#lbimg').alt=G[li][1];$('#lbcap').textContent=G[li][1]};
+g.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;show(+b.dataset.i);lb.showModal?lb.showModal():lb.setAttribute('open','')});
+$('#lbx').onclick=()=>lb.close();$('#lbp').onclick=()=>show(li-1);$('#lbn').onclick=()=>show(li+1);
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(li+1);if(e.key==='ArrowLeft')show(li-1)});
+
+/* compare */
+const Y='<span class="y" aria-label="var">✓</span>',N='<span class="n" aria-label="yok">–</span>';
+const CM=[['Günlük plan',Y,N,N],['Bugün hangi konu önce, gerekçesiyle',N,N,N],['Unutmayı hesaba katar',N,N,N],['Derse bağlı süre ölçümü',N,Y,N],['Soru ve net takibi','Elle',N,Y],['Kaçırılan görevi yeniden dağıtır',N,N,N],['Veliye hazır rapor',N,N,'Elle'],['İnternetsiz çalışır',Y,Y,Y]];
+$('#cmpb').innerHTML=CM.map(([t,...c])=>`<tr><th scope="row">${t}</th>${c.map(x=>`<td>${x}</td>`).join('')}<td class="me">${Y}</td></tr>`).join('');
+
+/* timeline (newest first) */
+const TL=[['12 Ara','Sınıfa göre örnek plan','LGS öğrencisine LGS planı; zayıf dersler artık soru kayıtlarından da çıkıyor.'],['11 Ara','Yayın öncesi cila','Dengeli seviye eğrisi, widget\'tan hızlı kayıt, sade ilk hafta.'],['11 Ara','Öğrenci temel özellikleri','Telafili plan, foto yanlış defteri, PDF rapor, hızlı kayıt.'],['9 Ara','Kişisel Koç ve Ekran Süresi','Veli denetimi, uzaktan onay, okul saati.'],['7 Ara','Video özet ve Sınıfım','Mini test, erişilebilirlik, öğretmen birleştirmesi.'],['6 Ara','Akıllı Öncelik: doğrulama','Kalibrasyon, pilot çalışma, jüri sunumu, uzman uyumu.',1],['4 Ara','Akıllı Öncelik (ÇİP)','Çalışma ihtiyacı puanı motoru, 30 senaryoyla doğrulama.',1],['4 Ara','Kamera yorgunluk ölçer','Kanka asistan ve yeni tasarım sistemi.'],['1 Ara','Yapay zekâ herkese','Anahtarsız yapay zekâ, ansiklopedi ve sözlük.'],['29 Kas','Soru Takibi','Ders ders doğru-yanlış kaydı, sık kullanılanlar.'],['28 Kas','Deneme analizi ve odak modu','Seri dondurma ve yeni çalışma araçları.'],['27 Kas','Hedefler','Hedef netler, LGS/YKS hedefleri, günlük hediye.'],['22 Kas','Animasyonlar ve Nefes Molası','Uygulama canlandı.'],['4 Eki','İlk sürüm','Ana sayfa, zamanlayıcı ve temel ekranlar.']];
+$('#tl').innerHTML=TL.map(([d,t,s,big],i)=>`<div class="tli${big?' big':''}${i>=6?' old':''}"><time>${d}</time><i></i><div><b>${t}</b><span>${s}</span></div></div>`).join('');
+$('#tlmore').onclick=e=>{const tl=$('#tl'),open=tl.classList.toggle('short');e.target.textContent=open?'Bütün sürümleri göster ↓':'Daha az göster ↑';e.target.setAttribute('aria-expanded',!open)};
+
+/* reveal + counters */
+const count=el=>{const to=+el.dataset.n,d=+(el.dataset.d||0),fmt=v=>v.toFixed(d).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.');if(still){el.textContent=fmt(to);return}const t0=performance.now();const tick=t=>{const p=Math.min(1,(t-t0)/1200);el.textContent=fmt(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)};
+if(!still&&'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  $$('.band h2,.band .lead,.card,.q,.step,.kpi,.tli,.cats,.tall,.privacy,details,.cta-band').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%4)*60+'ms';io.observe(el)});
+  const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){co.unobserve(e.target);count(e.target)}}),{threshold:.6});
+  $$('[data-n]').forEach(el=>co.observe(el));
+  const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){ro.disconnect();fillBars()}}),{threshold:.4});
+  ro.observe($('#rho'));
+}else{$$('[data-n]').forEach(count);fillBars()}
+
+/* ÇİP calculator: same formulas as lib/services/study_need */
+const cs={w:3,tr:0};
+const segs={};
+const segc=(id,key)=>{const bs=$$('#'+id+' button');const sync=()=>bs.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===cs[key]));bs.forEach(b=>b.onclick=()=>{cs[key]=+b.dataset.v;sync();calc()});sync();segs[key]=sync};
+segc('sw','w');segc('st','tr');
+const f2=v=>v.toFixed(2).replace('.',',');
+function calc(){
+  const q=+$('#iq').value,ic=$('#ic');ic.max=q;const c=Math.min(+ic.value,q),t=+$('#it').value,r=+$('#ir').value;
+  $('#oq').textContent=q;$('#oc').textContent=c+(q?` (%${Math.round(c/q*100)})`:'');$('#ot').textContent=t+' gün';$('#or').textContent=r+' gün';
+  const wt=Math.pow(.5,t/21),B=(wt*c+1)/(wt*q+2);
+  const S=2*(1+r)*(.5+B),Rr=q?.5+.5*Math.exp(-t/S):1,M=q?B*Rr:.5;
+  const K=.9+(cs.w-1)*.2/3,cip=Math.max(0,Math.min(100,100*(.85*(1-M)+.15*cs.tr)*K));
+  const v=Math.round(cip),cat=v>=70?['Acil','#dc2626']:v>=50?['Öncelikli','#ea580c']:v>=30?['Tekrar gerekli','#d97706']:['İyi durumda','#16a34a'];
+  $('#gv').textContent=v;const a=$('#garc');a.setAttribute('stroke-dasharray',`${v} 100`);a.setAttribute('stroke',cat[1]);
+  const gc=$('#gcat');gc.textContent=cat[0];gc.style.background=cat[1];
+  $('#gsteps').innerHTML=[['Başarı tahmini B = (doğru+1)/(soru+2)',f2(B)],['Hatırlama R = 0,5 + 0,5·e^(−t/S)',q?f2(Rr):'–'],['Hakimiyet M = B × R',f2(M)],['Sınav çarpanı K',f2(K)],['ÇİP = 100·(0,85·(1−M) + 0,15·T)·K',String(v)]].map(([a,b])=>`<div><span>${a}</span><b>${b}</b></div>`).join('');
+}
+['iq','ic','it','ir'].forEach(id=>$('#'+id).addEventListener('input',calc));
+$$('#pre button').forEach(b=>b.onclick=()=>{const [q,c,t,r,w,tr]=b.dataset.p.split(',').map(Number);$('#iq').value=q;$('#ic').max=q;$('#ic').value=c;$('#it').value=t;$('#ir').value=r;cs.w=w;cs.tr=tr;segs.w();segs.tr();calc()});
+calc();
+}
+</script>
+</body>
+</html>

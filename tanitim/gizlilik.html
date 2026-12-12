@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ERTURAN io. – Gizlilik Politikası</title>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.65;color:#1f2937;background:#fff}
+  h1{font-size:1.7rem;margin-bottom:.2rem} h2{font-size:1.15rem;margin-top:2rem}
+  .muted{color:#6b7280;font-size:.9rem} code{background:#f3f4f6;padding:1px 5px;border-radius:4px}
+  @media (prefers-color-scheme:dark){body{background:#0f172a;color:#e5e7eb}.muted{color:#9ca3af}code{background:#1e293b}}
+</style>
+</head>
+<body>
+<h1>ERTURAN io. Gizlilik Politikası</h1>
+<p class="muted">Son güncelleme: 9 Aralık 2026</p>
+
+<p>ERTURAN io. ("Uygulama"), 5–12. sınıf öğrencileri (LGS ve YKS hazırlığı) için hazırlanmış bir çalışma asistanıdır. Bu politika, Uygulama'nın hangi verileri nasıl işlediğini açıklar.</p>
+
+<h2>1. Cihazda saklanan veriler</h2>
+<p>Hesabın (ad, e-posta, sınıf), şifren, çalışma istatistiklerin, test sonuçların, notların, bilgi kartların, çalışma planın ve ayarların <strong>yalnızca kendi cihazında</strong> saklanır. Bu veriler bize veya herhangi bir sunucuya gönderilmez. Şifren düz metin olarak değil, tuzlanmış PBKDF2-HMAC-SHA256 özeti olarak saklanır.</p>
+<p><strong>Soru Fotoğrafı Defteri:</strong> Çözemediğin sorular için çektiğin ya da galeriden seçtiğin fotoğraflar uygulamanın kendi klasörüne kopyalanır ve <strong>yalnızca cihazında</strong> saklanır; hiçbir sunucuya veya yapay zekâ servisine gönderilmez. Soruyu defterden sildiğinde fotoğraf da cihazdan silinir.</p>
+
+<h2>2. Yapay zekâ özellikleri (Google Gemini)</h2>
+<p>Yapay zekâ öğretmen, sesli öğretmen, fotoğraftan soru çözme, PDF analizi, PDF'ten video özet, bilgi kartı üretme, deneme analizi yorumu ve konudan soru üretme özelliklerini kullandığında; yazdığın metin, seçtiğin soru fotoğrafı veya PDF içeriği, cevap üretilmesi için <strong>Google'ın Gemini API hizmetine</strong> gönderilir. Bu istekler uygulamanın ya da senin girdiğin API anahtarıyla yapılır ve Google'ın <a href="https://ai.google.dev/gemini-api/terms">Gemini API Hizmet Şartları</a> ile <a href="https://policies.google.com/privacy">Gizlilik Politikası</a>'na tabidir. Bu özellikleri kullanmazsan hiçbir veri gönderilmez. Lütfen kişisel/hassas bilgi içeren fotoğraf veya metin gönderme.</p>
+<p>API anahtarın cihazının güvenli deposunda (Android Keystore / iOS Keychain) saklanır.</p>
+<p><strong>Aracı sunucu:</strong> Uygulamanın yayın sürümünde Gemini istekleri, API anahtarını telefonda tutmamak için bizim yönettiğimiz bir aracı sunucu (Cloudflare Workers) üzerinden Google'a iletilir. Bu sunucu istekleri kaydetmez ve saklamaz; yalnızca kötüye kullanımı önlemek için IP adresine göre dakikalık istek sayısını geçici olarak sayar.</p>
+<p><strong>Akıllı Öncelik (ÇİP):</strong> Konu bazlı soru sonuçların (konu, tarih, doğru ve toplam soru sayısı) yalnızca cihazında saklanır ve puan cihazda hesaplanır. "Planı sade dille anlat" düğmesine basarsan yapay zekâya yalnızca planın özeti (en fazla 3 konu adı, puan ve gerekçe cümleleri) gönderilir; cevap geçmişin gönderilmez.</p>
+<p><strong>Ücretsiz yapay zekâ modu (yalnızca lise, 9–12. sınıf):</strong> Gemini anahtarı yoksa, yazdığın metin anahtarsız ücretsiz bir servis olan <strong>Pollinations</strong>'a (text.pollinations.ai) gönderilir. Bu modda fotoğraf ve PDF gönderilmez. Ortaokul (5–8. sınıf) öğrencileri için bu mod kapalıdır; onların metni Pollinations'a hiçbir zaman gönderilmez. Profil → Ayarlar → "Ücretsiz yapay zekâ" seçeneğiyle istediğin an kapatabilirsin.</p>
+<p><strong>Konu Ansiklopedisi ve sözlük:</strong> Aradığın konu Vikipedi'ye (wikipedia.org), aradığın İngilizce kelime Free Dictionary API'ye (dictionaryapi.dev) gönderilir. Bu isteklerde kişisel bilgi yoktur.</p>
+
+<h2>3. Çevrimiçi arkadaş yarışı (isteğe bağlı, yalnızca lise)</h2>
+<p>"Arkadaşlar" bölümünde çevrimiçi yarışı <strong>kendin açarsan</strong>, haftalık XP sıralamasının arkadaşlarının telefonunda otomatik güncellenmesi için şu veriler <strong>Google Firebase</strong> (Cloud Firestore ve anonim Firebase Authentication) sunucularında saklanır: seçtiğin <strong>takma ad</strong>, bu haftaki XP'n, çalışma serin, 6 haneli arkadaş kodun ve eklediğin arkadaşlıklar. E-posta adresin, gerçek adın, sınıfın, şifren, notların ve çalışma içeriğin gönderilmez. Takma adını ve puanını yalnızca kodunu verdiğin ve arkadaş olarak eklenen kişiler görebilir; kullanıcı listesi taranamaz.</p>
+<p>Bu özellik ortaokul (5–8. sınıf) öğrencileri için kapalıdır; onlar sunucu kullanmayan kod paylaşma modunu kullanır. "Çevrimiçi yarıştan çık" ya da "Hesabı ve verileri sil" seçenekleri bu verileri sunucudan da kalıcı olarak siler. Firebase'in veri işleme koşulları için: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+<h2>3a. Mod &amp; Uyku Kamerası (isteğe bağlı)</h2>
+<p>Bu özellik yalnızca sen (veya 13 yaşından küçük çocuklar için ebeveyn) bilgilendirme ekranını onaylayıp takibi başlattığında çalışır. Kamera görüntüsü, Google ML Kit yüz algılama kütüphanesiyle <strong>tamamen cihaz üzerinde</strong> işlenir: gülümseme ve göz açıklığı olasılıklarından mod ("Mutlu / Sakin / Huzursuz") ve uyku ("Uyanık / Uykulu / Uyuyor") tahmini yapılır. <strong>Hiçbir fotoğraf veya video kaydedilmez, hiçbir görüntü sunucuya veya yapay zekâ servisine gönderilmez.</strong> Yüz tanıma (kimlik belirleme) yapılmaz; biyometrik şablon oluşturulmaz. Cihazda saklanan tek şey takip saatleri, uyku süreleri ve mod etiketleridir; bunları özelliğin "Geçmiş" sekmesinden ya da "Hesabı ve verileri sil" ile silebilir, onayı istediğin an geri çekebilirsin. Tahminler yaklaşıktır ve tıbbi değerlendirme yerine geçmez.</p>
+<p><strong>Kanka asistan:</strong> Ekrandaki robot asistana yazdığın mesajlar, yapay zekâ açıksa 2. bölümde anlatılan servise (Gemini ya da lisede ücretsiz mod) gönderilir; bu isteğe yalnızca bugünkü uyku süresi, son mod etiketi ve çalışma dakikası gibi sayısal özetler eklenir, kamera görüntüsü asla eklenmez. Yapay zekâ kapalıyken Kanka komutları tamamen cihazda çalışır.</p>
+
+<h2>3b. Ekran Süresi (veli denetimi, isteğe bağlı, yalnızca Android)</h2>
+<p>Veli bu özelliği bir veli PIN'i belirleyip açtığında, uygulama Android'in <strong>Kullanım erişimi</strong> izniyle telefondaki uygulamaların bugünkü kullanım sürelerini ve başlatıcıdaki uygulama listesini okur. Bu bilgiler <strong>yalnızca cihazda</strong> işlenir; hiçbir sunucuya, yapay zekâ servisine veya üçüncü tarafa gönderilmez. Veli PIN'i düz metin olarak değil, tuzlanmış SHA-256 özeti olarak cihazda saklanır. Süre dolduğunda uyarı bildirimi gösterilir ya da (veli "Engelle"yi seçtiyse) <strong>Diğer uygulamaların üzerinde gösterme</strong> izniyle bir engel ekranı açılır; denetimin sürmesi için kalıcı bir bildirimle ön plan hizmeti çalışır. Veli ayrıca toplam günlük ekran süresi, uygulama grubu sınırları, hafta içi/hafta sonu farklı süreler ve okul/odak saatleri belirleyebilir; bu kurallar da yalnızca cihazda saklanır ve uygulanır. Ek süre talepleri (uygulama adı, süre, saat) cihazdaki onay geçmişinde tutulur ve silinebilir. <strong>Uzaktan onay</strong> sunucu kullanmaz: veli ve çocuk telefonu eşleştirmede bir gizli kodu paylaşır; çocuğun istek kodu ve velinin ürettiği onay kodu yalnızca kişilerin kendi seçtiği mesajlaşma yoluyla (ör. SMS) iletilir, uygulama bu kodları hiçbir sunucuya göndermez. Özellik ve izinler istenildiği an kapatılabilir.</p>
+
+<h2>4. İzinler</h2>
+<ul>
+  <li><strong>Kullanım erişimi, diğer uygulamaların üzerinde gösterme ve ön plan hizmeti:</strong> Yalnızca veli Ekran Süresi denetimini açarsa; uygulama sürelerini ölçmek, süre dolunca engel ekranını göstermek ve denetimi arka planda sürdürmek için.</li>
+  <li><strong>Kamera ve fotoğraflar:</strong> Soru fotoğrafı çekmek/seçmek istediğinde ve "Mod &amp; Uyku Kamerası" takibini başlattığında kullanılır.</li>
+  <li><strong>Mikrofon ve konuşma tanıma:</strong> Yalnızca sesli öğretmeni veya Kanka asistana sesli soru sormayı kullanırken konuşmanı yazıya çevirmek için kullanılır. Konuşma tanıma, cihazının sistem hizmeti (ör. Google veya Apple) tarafından yapılır.</li>
+  <li><strong>Bildirimler:</strong> Çalışma, tekrar (yanlış defteri / bilgi kartı) ve okul programı akşam tekrarı hatırlatmaları için; bildirimler cihazda planlanır ve ayarlardan kapatılabilir.</li>
+  <li><strong>İnternet:</strong> Yapay zekâ özellikleri ve (açarsan) çevrimiçi arkadaş yarışı için.</li>
+</ul>
+
+<h2>5. Reklam, analiz ve takip</h2>
+<p>Uygulama reklam göstermez; analiz/izleme araçları kullanmaz ve verilerini üçüncü taraflarla satmaz veya paylaşmaz (yukarıdaki yapay zekâ istekleri ve isteğe bağlı arkadaş yarışı hariç).</p>
+
+<h2>6. Paylaşım (veli raporu ve başarı kartı)</h2>
+<p>"Veli Raporu" ve "Başarını Paylaş" özellikleri haftalık özetini, haftalık/aylık PDF raporunu veya başarı görselini <strong>yalnızca sen "Paylaş" dediğinde</strong>, telefonunun paylaşım menüsünden seçtiğin uygulamayla (ör. WhatsApp, e-posta) gönderir. Uygulama bu içerikleri kendi sunucusuna yüklemez; hangi kişiye ve uygulamaya gönderileceğine sen karar verirsin.</p>
+<p><strong>Sınıfım (isteğe bağlı):</strong> Öğretmeninin verdiği sınıf koduyla katılırsan, "Verimi öğretmene gönder" dediğinde konu sonuçların (konu, tarih, doğru ve toplam soru sayısı) bir CSV dosyası olarak paylaşım menüsünden seçtiğin uygulamayla gönderilir. Dosyada adın, e-postan veya sınıfın yoktur; yalnızca sınıf kodu ve cihazda rastgele üretilen anonim bir kod (ör. S7KQ) bulunur. Otomatik gönderim yapılmaz.</p>
+<p><strong>Hata kayıtları:</strong> Uygulama bir hata ile karşılaşırsa hata mesajı ve teknik ayrıntılar yalnızca cihazında saklanır (en fazla 30 kayıt). Hiçbir yere otomatik gönderilmez; Profil → Hata kayıtları'ndan istersen paylaşabilir ya da silebilirsin.</p>
+<p><strong>Geri bildirim ve puanlama:</strong> "Geri bildirim gönder" yazdığın metni seçtiğin uygulamayla gönderir. Lise öğrencilerine, uygulamayı en az 7 gün kullandıktan sonra seyrek olarak Google Play'in kendi puanlama penceresi gösterilebilir; ortaokul öğrencilerine gösterilmez.</p>
+
+
+<h2>7. Yedekleme</h2>
+<p>Profil → Yedekleme ile oluşturduğun JSON yedek dosyası senin seçtiğin konuma kaydedilir. Bu dosya API anahtarını ve oturum bilgisini içermez. Android cihazlarda ayrıca, telefonun Google hesabı yedeklemesi açıksa uygulama verileri (ilerleme, notlar, ayarlar) Android'in kendi otomatik yedeklemesiyle senin Google Drive alanına yedeklenir ve yeni telefona geçerken geri gelir; şifreli olarak saklanan API anahtarı bu yedeğe dahil edilmez.</p>
+
+<h2>8. Verilerin silinmesi</h2>
+<p>Profil sayfasının en altındaki <strong>"Hesabı ve verileri sil"</strong> seçeneğiyle hesabını, cihazdaki tüm verileri ve (açtıysan) çevrimiçi yarış verilerini kalıcı olarak silebilirsin. Uygulamayı kaldırmak da tüm verileri siler.</p>
+
+<h2>9. Çocuklar ve veli onayı</h2>
+<p>Uygulama 5–12. sınıf (yaklaşık 10–18 yaş) öğrencileri için tasarlanmıştır. 13 yaşından küçük kullanıcıların Uygulama'yı bir veli veya vasinin bilgisi ve onayıyla kullanması gerekir.</p>
+<ul>
+  <li>Ortaokul (5–8. sınıf) öğrencileri için hiçbir kişisel veri bizim veya Firebase sunucularına gönderilmez; çevrimiçi arkadaş yarışı bu öğrencilere kapalıdır ve tüm veriler cihazda kalır.</li>
+  <li>Yapay zekâ özellikleri kullanıldığında yazılan metin Google Gemini ya da (anahtar yoksa) Pollinations servisine gönderilir; Profil → Ayarlar → "Gemini AI" kapatılırsa hiçbir yapay zekâ isteği yapılmaz. Veliler, 13 yaşından küçük çocukların bu özellikleri kullanıp kullanmayacağına karar vermelidir.</li>
+  <li>Uygulama reklam göstermez, uygulama içi satın alma ve sohbet/mesajlaşma özelliği içermez.</li>
+</ul>
+<p>Bir velinin, çocuğuna ait verilerin silinmesini istemesi hâlinde verilerin tamamı Profil → "Hesabı ve verileri sil" ile cihazdan (ve varsa sunucudan) kalıcı olarak silinebilir; ayrıca aşağıdaki adresten bize ulaşılabilir.</p>
+
+<h2>10. Değişiklikler ve iletişim</h2>
+<p>Bu politika güncellenirse bu sayfada yayımlanır. Sorular için: <a href="mailto:ILETISIM_EPOSTASI">ILETISIM_EPOSTASI</a></p>
+</body>
+</html>
