@@ -7,8 +7,19 @@
 <meta name="description" content="ERTURAN io.: 5–12. sınıf öğrencileri için LGS ve YKS çalışma koçu. Bugün hangi konuya çalışacağını hesaplar, planını kurar, odaklanmanı ölçer ve veline rapor hazırlar.">
 <meta property="og:title" content="ERTURAN io. · LGS ve YKS için akıllı çalışma koçu">
 <meta property="og:description" content="Bugün neye çalışacağını bilen çalışma koçu. Çevrimdışı çalışır, veriler telefonda kalır.">
-<meta property="og:image" content="img/home.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="ERTURAN io.">
+<meta property="og:url" content="https://batinerturan.github.io/tanitim/">
+<meta property="og:image" content="https://batinerturan.github.io/tanitim/img/home.png">
+<meta property="og:image:alt" content="ERTURAN io. ana sayfası: hedef, öncelik ve koç bir arada">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://batinerturan.github.io/tanitim/">
+<link rel="apple-touch-icon" href="img/icon.png">
 <meta name="theme-color" content="#0b2a6b">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ERTURAN io.","applicationCategory":"EducationalApplication","operatingSystem":"Android, iOS, Web","inLanguage":"tr","description":"5–12. sınıf öğrencileri için LGS ve YKS çalışma koçu: akıllı öncelik puanı, çalışma planı, odak zamanlayıcısı ve veli raporu.","url":"https://batinerturan.github.io/tanitim/","image":"https://batinerturan.github.io/tanitim/img/home.png","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"}}
+</script>
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -226,6 +237,47 @@ dialog#lb p{color:#fff;text-align:center;margin:12px 0 0}
 .lbn{position:fixed;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#0f172a;font-size:26px;font-weight:900;cursor:pointer}
 .lbn.l{left:16px}.lbn.r{right:16px}
 
+/* alternating section backgrounds */
+main>section.band:nth-of-type(odd){background:var(--soft)}
+
+/* countdown */
+.cdt{justify-content:center}
+.cdt button[aria-pressed=true]{background:linear-gradient(135deg,var(--pri),var(--sec));color:#fff;border-color:transparent}
+.cd{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:16px;margin-top:24px}
+.cdbox{display:grid;align-content:center;background:linear-gradient(140deg,#0b2a6b,#1d4ed8 55%,#0891b2);color:#fff;border:0}
+.cdnums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;text-align:center}
+.cdnums div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:16px 6px}
+.cdnums b{display:block;font-size:clamp(30px,5vw,58px);font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.cdnums span{font-size:14px;opacity:.85}
+.cdbox .cdnote{color:#dbeafe;text-align:center;margin-top:14px}
+.cdnote{font-size:14px;color:var(--sub);margin:10px 0 0}
+.cdcalc{display:grid;gap:14px;align-content:start}
+.cdcalc label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.cdcalc .lv{display:flex;justify-content:space-between}
+.cdcalc .lv em{font-style:normal;color:var(--pri);font-weight:900}
+.cdres{display:flex;align-items:baseline;gap:10px;padding:10px 14px;border-radius:14px;background:var(--soft)}
+.cdres b{font-size:30px;font-weight:900;color:var(--pri);font-variant-numeric:tabular-nums}
+.cdres span{color:var(--sub);font-size:15px}
+@media(max-width:860px){.cd{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.cdnums{gap:6px}.cdnums div{padding:12px 2px}}
+
+/* live demo */
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:clamp(24px,5vw,72px);align-items:center}
+.dphone{width:min(360px,86vw);height:min(740px,160vw);border:12px solid #0a0f1d;border-radius:46px;overflow:hidden;background:#0a0f1d;box-shadow:0 30px 60px rgba(15,23,42,.3);margin-inline:auto;position:relative}
+.dphone::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:90px;height:22px;border-radius:12px;background:#0a0f1d;z-index:3}
+.dscreen{position:relative;width:100%;height:100%;border-radius:34px;overflow:hidden;background:#eaf0f8}
+.dprev{width:100%;height:100%;object-fit:cover;object-position:top;filter:blur(2px) brightness(.75)}
+.dstart{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap}
+.dstart:hover{transform:translate(-50%,-52%)}
+.dscreen iframe{width:100%;height:100%;border:0;display:block;background:#fff}
+.dload{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:700;background:rgba(11,42,107,.7);pointer-events:none;transition:opacity .4s}
+@media(max-width:860px){.demo{grid-template-columns:minmax(0,1fr)}}
+
+/* share */
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px;font-size:15px;color:#dbeafe}
+.sbtn{font:inherit;font-weight:700;font-size:14px;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.sbtn:hover{background:rgba(255,255,255,.2)}
+
 /* compare */
 .cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:26px;font-size:15px;min-width:640px}
 .cmp th,.cmp td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left}
@@ -310,7 +362,7 @@ footer a:hover{color:#fff;text-decoration:underline}
   <div class="wrap">
     <a class="logo" href="#"><img src="img/icon.png" alt="">ERTURAN <em>io.</em></a>
     <nav aria-label="Ana menü" id="nav">
-      <a href="#neden">Neden</a><a href="#kimler">Kimler için</a><a href="#oncelik">Akıllı Öncelik</a><a href="#ozellikler">Özellikler</a><a href="#veli">Veliler</a><a href="#yenilikler">Yenilikler</a><a href="#sss">SSS</a>
+      <a href="#neden">Neden</a><a href="#kimler">Kimler için</a><a href="#oncelik">Akıllı Öncelik</a><a href="#ozellikler">Özellikler</a><a href="#demo">Demo</a><a href="#veli">Veliler</a><a href="#yenilikler">Yenilikler</a><a href="#sss">SSS</a>
     </nav>
     <a class="btn w s hcta" href="https://batinerturan.github.io" target="_blank" rel="noopener">Web'de dene</a>
     <button class="tbtn" id="theme" aria-label="Açık ya da koyu tema"><svg viewBox="0 0 24 24"><path d="M21 13A9 9 0 1111 3a7 7 0 0010 10z"/></svg></button>
@@ -364,7 +416,30 @@ footer a:hover{color:#fff;text-decoration:underline}
   </div>
 </section>
 
-<section class="band soft" id="kimler">
+<section class="band" id="sayac">
+  <div class="wrap">
+    <div class="center"><span class="eye">Geri sayım</span><h2>Sınavına ne kadar kaldı?</h2>
+    <p class="lead">Kalan gün çok gibi görünür; günde ayıracağın süreyle çarpınca asıl tablo ortaya çıkar.</p></div>
+    <div class="tabs cdt" role="group" aria-label="Sınav seç">
+      <button data-x="lgs" aria-pressed="true">LGS</button><button data-x="yks" aria-pressed="false">YKS</button>
+    </div>
+    <div class="cd">
+      <div class="card cdbox">
+        <div class="cdnums" aria-live="polite"><div><b id="cdd">–</b><span>gün</span></div><div><b id="cdh">–</b><span>saat</span></div><div><b id="cdm">–</b><span>dakika</span></div><div><b id="cds">–</b><span>saniye</span></div></div>
+        <p class="cdnote" id="cdnote"></p>
+      </div>
+      <div class="card cdcalc">
+        <label><span class="lv">Günde çalışma süren <em id="cdmo"></em></span><input type="range" id="cdmin" min="30" max="360" step="15" value="120"></label>
+        <label><span class="lv">Haftada kaç gün <em id="cdwo"></em></span><input type="range" id="cdwk" min="3" max="7" value="6"></label>
+        <div class="cdres"><b id="cdtot">–</b><span>saat toplam çalışma</span></div>
+        <div class="cdres"><b id="cdpom">–</b><span>25 dakikalık odak oturumu</span></div>
+        <p class="cdnote">ERTURAN io. bu saatleri, Akıllı Öncelik'in seçtiği konulara gün gün dağıtır.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="kimler">
   <div class="wrap">
     <span class="eye">Kimler için</span><h2>Her sınıfa kendi sınavı</h2>
     <p class="lead">Sınıfını seçtiğin anda konular, hesaplayıcılar ve örnek plan sınavına göre değişir.</p>
@@ -431,7 +506,7 @@ footer a:hover{color:#fff;text-decoration:underline}
   </div>
 </section>
 
-<section class="band soft" id="oncelik">
+<section class="band" id="oncelik">
   <div class="wrap">
     <span class="eye">Uygulamanın kalbi</span><h2>Akıllı Öncelik: hangi konu önce?</h2>
     <p class="lead">Çalışma İhtiyacı Puanı (ÇİP), "yüzde kaç doğru" yerine bir konunun bugün ne kadar acil olduğunu beş etkenle hesaplar. Her kartta "Nasıl hesaplandı?" düğmesi adımları gösterir.</p>
@@ -491,7 +566,7 @@ footer a:hover{color:#fff;text-decoration:underline}
   </div>
 </section>
 
-<section class="band soft" id="koc">
+<section class="band" id="koc">
   <div class="wrap">
     <span class="eye">Akıllı Koç</span><h2>Koç, senin verinle konuşur</h2>
     <p class="lead">Akıllı Koç tamamen cihazda çalışan kurallarla öneri üretir; internet ya da yapay zekâ gerekmez. Aşağıdaki cümleler uygulamanın sanal öğrencilerle yapılan denemede gerçekten ürettikleri.</p>
@@ -519,7 +594,28 @@ footer a:hover{color:#fff;text-decoration:underline}
   </div>
 </section>
 
-<section class="band soft" id="fark">
+<section class="band" id="demo">
+  <div class="wrap demo">
+    <div>
+      <span class="eye">Canlı demo</span><h2>İndirmeden, burada dene</h2>
+      <p class="lead">Aşağıdaki telefon gerçek uygulamanın web sürümünü çalıştırır. Sınıfını seç, birkaç soru kaydet ve Akıllı Öncelik'in planı nasıl değiştirdiğini gör.</p>
+      <ul class="ticks" style="margin-top:18px">
+        <li><span>Hesap gerekmez; denemede girdiğin her şey yalnızca bu tarayıcıda kalır.</span></li>
+        <li><span>İlk açılış birkaç saniye sürebilir. Telefon çerçevesinde açılmazsa "Tam ekran aç"ı kullan.</span></li>
+        <li><span>Kamera, bildirim ve widget gibi özellikler telefon uygulamasında.</span></li>
+      </ul>
+      <div class="ctas" style="margin-top:22px"><a class="btn p" href="https://batinerturan.github.io" target="_blank" rel="noopener">Tam ekran aç ↗</a></div>
+    </div>
+    <div class="dphone">
+      <div class="dscreen" id="dscreen">
+        <img src="img/home.png" alt="" class="dprev">
+        <button class="btn p dstart" id="dstart"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>Demoyu başlat</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="fark">
   <div class="wrap">
     <span class="eye">Karşılaştırma</span>
     <h2>Üç ayrı araç yerine tek uygulama</h2>
@@ -550,7 +646,7 @@ footer a:hover{color:#fff;text-decoration:underline}
   </div>
 </section>
 
-<section class="band soft" id="proje">
+<section class="band" id="proje">
   <div class="wrap proj">
     <div>
       <span class="eye">Proje hakkında</span><h2>Bir TÜBİTAK projesinden doğdu</h2>
@@ -580,7 +676,7 @@ footer a:hover{color:#fff;text-decoration:underline}
   </div>
 </section>
 
-<section class="band soft" id="sss">
+<section class="band" id="sss">
   <div class="wrap" style="max-width:900px">
     <span class="eye">SSS</span><h2>Sık sorulanlar</h2>
     <div style="margin-top:18px">
@@ -607,6 +703,12 @@ footer a:hover{color:#fff;text-decoration:underline}
           <div class="stores"><span class="play" aria-label="App Store, yakında"><svg viewBox="0 0 24 24"><path fill="#fff" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.8zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>iPhone uygulaması</small><b>App Store</b><span class="soon">Yakında</span></span></span>
           <span class="play" aria-label="Google Play, yakında"><svg viewBox="0 0 24 24"><path fill="#34d399" d="M4 3l10 9-10 9z"/><path fill="#60a5fa" d="M4 3l13 7-3 2z"/><path fill="#f87171" d="M4 21l13-7-3-2z"/><path fill="#fbbf24" d="M17 10l3 2-3 2-3-2z"/></svg><span><small>Android uygulaması</small><b>Google Play</b><span class="soon">Yakında</span></span></span></div>
         </div>
+        <div class="share">
+        <span>Arkadaşına gönder:</span>
+        <a class="sbtn" id="shwa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <button class="sbtn" id="shcp">Bağlantıyı kopyala</button>
+        <button class="sbtn" id="shna" hidden>Paylaş…</button>
+      </div>
       </div>
       <ol class="how">
         <li><span><b>Sınıfını seç</b><small>Konular ve örnek plan LGS ya da YKS'ye göre gelir.</small></span></li>
@@ -625,7 +727,7 @@ footer a:hover{color:#fff;text-decoration:underline}
         <a class="logo" href="#"><img src="img/icon.png" alt="">ERTURAN <em>io.</em></a>
         <p style="margin-top:12px;max-width:34ch">LGS ve YKS için akıllı çalışma koçu. 5–12. sınıf öğrencileri için.</p>
       </div>
-      <div><h4>Ürün</h4><ul><li><a href="#neden">Neden ERTURAN io.</a></li><li><a href="#oncelik">Akıllı Öncelik</a></li><li><a href="#hesapla">ÇİP hesaplayıcı</a></li><li><a href="#ozellikler">Özellikler</a></li></ul></div>
+      <div><h4>Ürün</h4><ul><li><a href="#neden">Neden ERTURAN io.</a></li><li><a href="#oncelik">Akıllı Öncelik</a></li><li><a href="#hesapla">ÇİP hesaplayıcı</a></li><li><a href="#ozellikler">Özellikler</a></li><li><a href="#demo">Canlı demo</a></li><li><a href="#sayac">Sınav geri sayımı</a></li></ul></div>
       <div><h4>Aileler ve okul</h4><ul><li><a href="#kimler">Kimler için</a></li><li><a href="#veli">Veli raporu</a></li><li><a href="#veli">Ekran Süresi</a></li><li><a href="#veli">Sınıf kodu</a></li></ul></div>
       <div><h4>Kaynaklar</h4><ul><li><a href="https://batinerturan.github.io" target="_blank" rel="noopener">Web uygulaması</a></li><li><a href="gizlilik.html">Gizlilik politikası</a></li><li><a href="#yenilikler">Yenilikler</a></li><li><a href="#sss">Sık sorulanlar</a></li></ul></div>
     </div>
@@ -744,6 +846,34 @@ function calc(){
 ['iq','ic','it','ir'].forEach(id=>$('#'+id).addEventListener('input',calc));
 $$('#pre button').forEach(b=>b.onclick=()=>{const [q,c,t,r,w,tr]=b.dataset.p.split(',').map(Number);$('#iq').value=q;$('#ic').max=q;$('#ic').value=c;$('#it').value=t;$('#ir').value=r;cs.w=w;cs.tr=tr;segs.w();segs.tr();calc()});
 calc();
+
+/* exam countdown (uygulamadaki varsayılan tahmini tarihler) */
+const EX={lgs:{d:new Date('2027-06-13T09:30:00+03:00'),t:'LGS: 13 Haziran 2027, 09:30'},yks:{d:new Date('2027-06-19T10:15:00+03:00'),t:'YKS (TYT): 19 Haziran 2027, 10:15'}};
+let ex='lgs';try{const s=localStorage.getItem('eio-exam');if(EX[s])ex=s}catch(e){}
+const cdBtns=$$('.cdt button');
+const pad=n=>String(n).padStart(2,'0');
+const tickCd=()=>{const ms=EX[ex].d-Date.now();
+  if(ms<=0){['#cdd','#cdh','#cdm','#cds'].forEach(i=>$(i).textContent='0');$('#cdnote').textContent='Sınav günü geldi. Başarılar!';return}
+  const s=Math.floor(ms/1000);$('#cdd').textContent=Math.floor(s/86400);$('#cdh').textContent=pad(Math.floor(s%86400/3600));$('#cdm').textContent=pad(Math.floor(s%3600/60));$('#cds').textContent=pad(s%60);
+  $('#cdnote').textContent=EX[ex].t+' · tahmini tarih, resmî takvim açıklanınca güncellenir.'};
+const cdCalc=()=>{const m=+$('#cdmin').value,w=+$('#cdwk').value,days=Math.max(0,(EX[ex].d-Date.now())/864e5);
+  $('#cdmo').textContent=m>=60?`${Math.floor(m/60)} sa${m%60?' '+m%60+' dk':''}`:m+' dk';$('#cdwo').textContent=w+' gün';
+  const hrs=days*w/7*m/60;$('#cdtot').textContent=Math.round(hrs).toLocaleString('tr-TR');$('#cdpom').textContent=Math.round(hrs*60/25).toLocaleString('tr-TR')};
+const pickEx=x=>{ex=x;cdBtns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.x===x));try{localStorage.setItem('eio-exam',x)}catch(e){}tickCd();cdCalc()};
+cdBtns.forEach(b=>b.onclick=()=>pickEx(b.dataset.x));
+['#cdmin','#cdwk'].forEach(i=>$(i).addEventListener('input',cdCalc));
+pickEx(ex);setInterval(tickCd,1000);
+
+/* live demo: iframe yalnızca istenince yüklenir */
+$('#dstart').onclick=()=>{const sc=$('#dscreen');
+  sc.innerHTML='<iframe src="https://batinerturan.github.io/" title="ERTURAN io. web sürümü" allow="clipboard-write"></iframe><div class="dload" id="dload">Uygulama yükleniyor…</div>';
+  const f=sc.querySelector('iframe'),l=$('#dload');const done=()=>{l.style.opacity=0;setTimeout(()=>l.remove(),400)};f.addEventListener('load',()=>setTimeout(done,1500));setTimeout(done,12000)};
+
+/* share */
+const url='https://batinerturan.github.io/tanitim/',msg='LGS ve YKS için akıllı çalışma koçu ERTURAN io.: bugün neye çalışacağını hesaplıyor. ';
+$('#shwa').href='https://wa.me/?text='+encodeURIComponent(msg+url);
+$('#shcp').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(url);b.textContent='Kopyalandı ✓'}catch(_){prompt('Bağlantıyı kopyala:',url)}setTimeout(()=>b.textContent='Bağlantıyı kopyala',2000)};
+if(navigator.share){const b=$('#shna');b.hidden=false;b.onclick=()=>navigator.share({title:'ERTURAN io.',text:msg,url}).catch(()=>{})}
 }
 </script>
 </body>
