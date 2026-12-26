@@ -1,11 +1,11 @@
 {
-    "name": "ERTURAN io.",
-    "short_name": "ERTURAN io.",
+    "name": "AkılRota io.",
+    "short_name": "AkılRota io.",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0F0C29",
-    "theme_color": "#4F46E5",
-    "description": "ERTURAN io. - Akıllı çalış, rahat öğren.",
+    "background_color": "#0B1033",
+    "theme_color": "#2563EB",
+    "description": "AkılRota io. - Akıllı çalış, rahat öğren.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

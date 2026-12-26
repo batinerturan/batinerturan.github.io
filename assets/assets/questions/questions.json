@@ -18,6 +18,9 @@
     "id": "mat2",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "lgs_mat|Doğrusal Denklemler"
+    ],
     "text": "5x = 45 ise x kaçtır?",
     "options": [
       "5",
@@ -33,6 +36,9 @@
     "id": "mat3",
     "subject": "Matematik",
     "topic": "Geometri",
+    "cipTopics": [
+      "tyt_geo|Çokgenler ve Dörtgenler"
+    ],
     "text": "Kısa kenarı 5 cm, uzun kenarı 8 cm olan dikdörtgenin çevresi kaç cm'dir?",
     "options": [
       "13",
@@ -48,6 +54,9 @@
     "id": "mat4",
     "subject": "Matematik",
     "topic": "Fonksiyonlar",
+    "cipTopics": [
+      "tyt_mat|Fonksiyonlar"
+    ],
     "text": "f(x) = 2x + 3 ise f(4) kaçtır?",
     "options": [
       "8",
@@ -63,6 +72,10 @@
     "id": "mat5",
     "subject": "Matematik",
     "topic": "Olasılık ve İstatistik",
+    "cipTopics": [
+      "lgs_mat|Basit Olayların Olma Olasılığı",
+      "tyt_mat|Olasılık"
+    ],
     "text": "Bir torbada 3 kırmızı, 5 mavi bilye vardır. Rastgele çekilen bir bilyenin mavi olma olasılığı kaçtır?",
     "options": [
       "3/8",
@@ -78,6 +91,9 @@
     "id": "mat6",
     "subject": "Matematik",
     "topic": "Sayılar",
+    "cipTopics": [
+      "tyt_mat|Rasyonel Sayılar"
+    ],
     "text": "3/4 kesrinin ondalık gösterimi nedir?",
     "options": [
       "0,75",
@@ -93,6 +109,9 @@
     "id": "mat7",
     "subject": "Matematik",
     "topic": "Problemler",
+    "cipTopics": [
+      "tyt_mat|Problemler"
+    ],
     "text": "Bir sayının %20'si 40 ise bu sayı kaçtır?",
     "options": [
       "80",
@@ -108,6 +127,10 @@
     "id": "tur1",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Yazım Kuralları",
+    "cipTopics": [
+      "lgs_tr|Yazım Kuralları",
+      "tyt_tr|Yazım Kuralları"
+    ],
     "text": "Aşağıdaki sözcüklerden hangisinin yazımı yanlıştır?",
     "options": [
       "yalnız",
@@ -123,6 +146,10 @@
     "id": "tur2",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Sözcükte Anlam",
+    "cipTopics": [
+      "lgs_tr|Sözcükte Anlam",
+      "tyt_tr|Sözcükte Anlam"
+    ],
     "text": "\"Küçük\" sözcüğünün zıt (karşıt) anlamlısı hangisidir?",
     "options": [
       "Ufak",
@@ -138,6 +165,10 @@
     "id": "tur3",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Paragrafta Anlam",
+    "cipTopics": [
+      "lgs_tr|Paragrafta Anlam",
+      "tyt_tr|Paragraf"
+    ],
     "text": "Bir paragrafın ana düşüncesi nerede aranır?",
     "options": [
       "Sadece ilk cümlede",
@@ -153,6 +184,10 @@
     "id": "tur4",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Yazım Kuralları",
+    "cipTopics": [
+      "lgs_tr|Yazım Kuralları",
+      "tyt_tr|Yazım Kuralları"
+    ],
     "text": "\"da/de\" bağlacının yazımı hangi cümlede doğrudur?",
     "options": [
       "Ben de geleceğim.",
@@ -168,6 +203,9 @@
     "id": "tur5",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Edebi Türler",
+    "cipTopics": [
+      "lgs_tr|Metin Türleri"
+    ],
     "text": "Aşağıdakilerden hangisi bir edebî türdür?",
     "options": [
       "Roman",
@@ -183,6 +221,10 @@
     "id": "tur6",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Noktalama İşaretleri",
+    "cipTopics": [
+      "lgs_tr|Noktalama İşaretleri",
+      "tyt_tr|Noktalama İşaretleri"
+    ],
     "text": "Aşağıdaki noktalama işaretlerinden hangisi cümle sonunda kullanılmaz?",
     "options": [
       "Nokta",
@@ -198,6 +240,9 @@
     "id": "tur7",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Cümlede Anlam",
+    "cipTopics": [
+      "lgs_tr|Fiilimsiler"
+    ],
     "text": "\"Dün akşam eve gelir gelmez ödevini yaptı.\" cümlesinde zarf-fiil (ulaç) olan söz öbeği hangisidir?",
     "options": [
       "Dün akşam",
@@ -213,6 +258,9 @@
     "id": "fiz1",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet"
+    ],
     "text": "Kuvvetin birimi nedir?",
     "options": [
       "Joule",
@@ -228,6 +276,9 @@
     "id": "fiz2",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet"
+    ],
     "text": "Bir cismin birim zamanda aldığı yola ne ad verilir?",
     "options": [
       "Hız",
@@ -243,6 +294,9 @@
     "id": "fiz3",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "Elektrik devresinde akım şiddetini hangi alet ölçer?",
     "options": [
       "Voltmetre",
@@ -258,6 +312,9 @@
     "id": "fiz4",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet"
+    ],
     "text": "Bir cisme, hareket yönüne ters yönde kuvvet uygulanırsa cisim nasıl hareket eder?",
     "options": [
       "Hızlanır",
@@ -273,6 +330,9 @@
     "id": "fiz5",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "İşin birimi nedir?",
     "options": [
       "Newton",
@@ -288,6 +348,9 @@
     "id": "fiz6",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "Seri bağlı 4 Ω ve 6 Ω'luk iki direncin toplam direnci kaç Ω'dur?",
     "options": [
       "2,4",
@@ -303,6 +366,9 @@
     "id": "kim1",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimya Bilimi"
+    ],
     "text": "Suyun kimyasal formülü nedir?",
     "options": [
       "CO₂",
@@ -318,6 +384,10 @@
     "id": "kim2",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Elementler periyodik tabloda neye göre dizilir?",
     "options": [
       "Atom numarasına",
@@ -333,6 +403,9 @@
     "id": "kim3",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Maddenin en küçük yapı birimi nedir?",
     "options": [
       "Molekül",
@@ -348,6 +421,10 @@
     "id": "kim4",
     "subject": "Kimya",
     "topic": "Asitler ve Bazlar",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Asitler, Bazlar ve Tuzlar"
+    ],
     "text": "Bir çözeltinin asit olması için pH değeri ne olmalıdır?",
     "options": [
       "7'den büyük",
@@ -363,6 +440,9 @@
     "id": "kim5",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "Sofra tuzu (NaCl) hangi iyonlardan oluşur?",
     "options": [
       "Na⁺ ve Cl⁻",
@@ -378,6 +458,10 @@
     "id": "kim6",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "Aşağıdakilerden hangisi bir kimyasal değişim örneğidir?",
     "options": [
       "Kâğıdın yırtılması",
@@ -393,6 +477,10 @@
     "id": "biy1",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "lgs_fen|DNA ve Genetik Kod",
+      "tyt_bio|Canlıların Temel Bileşenleri"
+    ],
     "text": "Kalıtsal bilgiyi taşıyan molekül aşağıdakilerden hangisidir?",
     "options": [
       "Protein",
@@ -408,6 +496,9 @@
     "id": "biy2",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "tyt_bio|Hücre ve Organeller"
+    ],
     "text": "Hücrede besinlerin enerjiye dönüştürüldüğü organel hangisidir?",
     "options": [
       "Kloroplast",
@@ -423,6 +514,9 @@
     "id": "biy3",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "tyt_bio|Hücre ve Organeller"
+    ],
     "text": "Fotosentez hücrenin hangi organelinde gerçekleşir?",
     "options": [
       "Kloroplast",
@@ -438,6 +532,9 @@
     "id": "biy4",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "ayt_bio|Üriner ve Üreme Sistemi"
+    ],
     "text": "Böbreklerin temel görevi nedir?",
     "options": [
       "Besinleri sindirmek",
@@ -453,6 +550,9 @@
     "id": "biy5",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "Canlıların sınıflandırılmasında en geniş kategoriden en dar kategoriye doğru sıralama hangisidir?",
     "options": [
       "Âlem - Şube - Sınıf - Takım",
@@ -468,6 +568,10 @@
     "id": "biy6",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "lgs_fen|Enerji Dönüşümleri ve Çevre Bilimi",
+      "tyt_bio|Ekosistem Ekolojisi"
+    ],
     "text": "Aşağıdakilerden hangisi bir ekosistemde üretici canlıya örnektir?",
     "options": [
       "Aslan",
@@ -483,6 +587,10 @@
     "id": "tar1",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Uyanış",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Mustafa Kemal, Kurtuluş Savaşı'nı başlatmak için 19 Mayıs 1919'da nereye çıkmıştır?",
     "options": [
       "İstanbul",
@@ -498,6 +606,10 @@
     "id": "tar2",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Milli Uyanış",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "TBMM hangi tarihte açılmıştır?",
     "options": [
       "19 Mayıs 1919",
@@ -513,6 +625,10 @@
     "id": "tar3",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Cumhuriyet hangi tarihte ilan edilmiştir?",
     "options": [
       "23 Nisan 1920",
@@ -528,6 +644,10 @@
     "id": "tar4",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "\"Yurtta sulh, cihanda sulh\" sözü Atatürk'ün hangi ilkesini ifade eder?",
     "options": [
       "Devletçilik",
@@ -543,6 +663,11 @@
     "id": "tar5",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "lgs_ink|Milli Uyanış",
+      "tyt_tar|XX. Yüzyıl Başlarında Osmanlı",
+      "ayt_tar|I. Dünya Savaşı"
+    ],
     "text": "Birinci Dünya Savaşı'nda Osmanlı Devleti hangi devletler grubunda yer almıştır?",
     "options": [
       "İtilaf Devletleri",
@@ -558,6 +683,10 @@
     "id": "tar6",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Türk Medeni Kanunu hangi yıl kabul edilmiştir?",
     "options": [
       "1923",
@@ -618,6 +747,9 @@
     "id": "cog4",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Türkiye'nin en kalabalık ili hangisidir?",
     "options": [
       "Ankara",
@@ -633,6 +765,9 @@
     "id": "cog5",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Karadeniz ikliminin en belirgin özelliği aşağıdakilerden hangisidir?",
     "options": [
       "Yazları çok sıcak olması",
@@ -648,6 +783,9 @@
     "id": "cog6",
     "subject": "Coğrafya",
     "topic": "Yer Şekilleri",
+    "cipTopics": [
+      "tyt_cog|Harita Bilgisi"
+    ],
     "text": "Haritadaki uzunluk ile gerçek uzunluk arasındaki orana ne ad verilir?",
     "options": [
       "Ölçek",
@@ -663,6 +801,10 @@
     "id": "mat8",
     "subject": "Matematik",
     "topic": "Sayılar",
+    "cipTopics": [
+      "lgs_mat|Üslü İfadeler",
+      "tyt_mat|Üslü Sayılar"
+    ],
     "text": "(-3)² - 2³ işleminin sonucu kaçtır?",
     "options": [
       "-17",
@@ -678,6 +820,10 @@
     "id": "mat9",
     "subject": "Matematik",
     "topic": "Sayılar",
+    "cipTopics": [
+      "lgs_mat|Çarpanlar ve Katlar",
+      "tyt_mat|EBOB - EKOK"
+    ],
     "text": "48 ile 60 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
     "options": [
       "6",
@@ -693,6 +839,10 @@
     "id": "mat10",
     "subject": "Matematik",
     "topic": "Sayılar",
+    "cipTopics": [
+      "lgs_mat|Kareköklü İfadeler",
+      "tyt_mat|Köklü Sayılar"
+    ],
     "text": "√50 + √18 - √8 işleminin sonucu kaçtır?",
     "options": [
       "6√2",
@@ -708,6 +858,10 @@
     "id": "mat11",
     "subject": "Matematik",
     "topic": "Sayılar",
+    "cipTopics": [
+      "lgs_mat|Üslü İfadeler",
+      "tyt_mat|Üslü Sayılar"
+    ],
     "text": "2⁵ · 2³ ifadesi aşağıdakilerden hangisine eşittir?",
     "options": [
       "2¹⁵",
@@ -723,6 +877,10 @@
     "id": "mat12",
     "subject": "Matematik",
     "topic": "Sayılar",
+    "cipTopics": [
+      "lgs_mat|Çarpanlar ve Katlar",
+      "tyt_mat|Temel Kavramlar"
+    ],
     "text": "a ve b pozitif tam sayılar ve a · b = 36 ise a + b toplamının alabileceği en küçük değer kaçtır?",
     "options": [
       "12",
@@ -738,6 +896,9 @@
     "id": "mat13",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "lgs_mat|Doğrusal Denklemler"
+    ],
     "text": "3x - 7 = 11 denkleminin çözümü kaçtır?",
     "options": [
       "4",
@@ -753,6 +914,9 @@
     "id": "mat14",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "ayt_mat|İkinci Dereceden Denklemler"
+    ],
     "text": "x² - 5x + 6 = 0 denkleminin kökler toplamı kaçtır?",
     "options": [
       "-5",
@@ -768,6 +932,9 @@
     "id": "mat15",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "lgs_mat|Doğrusal Denklemler"
+    ],
     "text": "x + y = 10 ve x - y = 4 ise x · y kaçtır?",
     "options": [
       "24",
@@ -783,6 +950,10 @@
     "id": "mat16",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "lgs_mat|Eşitsizlikler",
+      "tyt_mat|Basit Eşitsizlikler"
+    ],
     "text": "2(x - 3) ≥ x + 1 eşitsizliğini sağlayan en küçük x tam sayısı kaçtır?",
     "options": [
       "7",
@@ -798,6 +969,9 @@
     "id": "mat17",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "tyt_mat|Çarpanlara Ayırma"
+    ],
     "text": "x ≠ 3 olmak üzere (x² - 9) / (x - 3) ifadesinin en sade hâli hangisidir?",
     "options": [
       "x - 3",
@@ -813,6 +987,9 @@
     "id": "mat18",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "tyt_mat|Mutlak Değer"
+    ],
     "text": "|2x - 5| = 7 denklemini sağlayan x değerlerinin toplamı kaçtır?",
     "options": [
       "6",
@@ -828,6 +1005,9 @@
     "id": "mat19",
     "subject": "Matematik",
     "topic": "Fonksiyonlar",
+    "cipTopics": [
+      "tyt_mat|Fonksiyonlar"
+    ],
     "text": "f(x) = x² - 1 ise f(3) kaçtır?",
     "options": [
       "5",
@@ -843,6 +1023,9 @@
     "id": "mat20",
     "subject": "Matematik",
     "topic": "Fonksiyonlar",
+    "cipTopics": [
+      "tyt_mat|Fonksiyonlar"
+    ],
     "text": "f(x) = 3x - 2 ve g(x) = x + 4 ise (f∘g)(1) kaçtır?",
     "options": [
       "13",
@@ -858,6 +1041,9 @@
     "id": "mat21",
     "subject": "Matematik",
     "topic": "Fonksiyonlar",
+    "cipTopics": [
+      "tyt_mat|Fonksiyonlar"
+    ],
     "text": "f(x) = 2x + 6 fonksiyonunun tersi f⁻¹(x) aşağıdakilerden hangisidir?",
     "options": [
       "(x + 6) / 2",
@@ -873,6 +1059,9 @@
     "id": "mat22",
     "subject": "Matematik",
     "topic": "Fonksiyonlar",
+    "cipTopics": [
+      "tyt_mat|Fonksiyonlar"
+    ],
     "text": "f(x + 1) = 3x + 5 ise f(4) kaçtır?",
     "options": [
       "17",
@@ -888,6 +1077,10 @@
     "id": "mat23",
     "subject": "Matematik",
     "topic": "Geometri",
+    "cipTopics": [
+      "lgs_mat|Üçgenler",
+      "tyt_geo|Doğruda ve Üçgende Açılar"
+    ],
     "text": "Bir üçgenin iki iç açısı 50° ve 70° ise üçüncü iç açısı kaç derecedir?",
     "options": [
       "50",
@@ -903,6 +1096,10 @@
     "id": "mat24",
     "subject": "Matematik",
     "topic": "Geometri",
+    "cipTopics": [
+      "lgs_mat|Üçgenler",
+      "tyt_geo|Özel Üçgenler"
+    ],
     "text": "Dik kenarları 6 cm ve 8 cm olan bir dik üçgenin hipotenüsü kaç cm'dir?",
     "options": [
       "10",
@@ -918,6 +1115,9 @@
     "id": "mat25",
     "subject": "Matematik",
     "topic": "Geometri",
+    "cipTopics": [
+      "tyt_geo|Çokgenler ve Dörtgenler"
+    ],
     "text": "Düzgün altıgenin bir iç açısı kaç derecedir?",
     "options": [
       "108",
@@ -933,6 +1133,9 @@
     "id": "mat26",
     "subject": "Matematik",
     "topic": "Geometri",
+    "cipTopics": [
+      "tyt_geo|Üçgende Alan ve Benzerlik"
+    ],
     "text": "Bir kenarı 4 cm olan eşkenar üçgenin alanı kaç cm²'dir?",
     "options": [
       "8√3",
@@ -948,6 +1151,9 @@
     "id": "mat27",
     "subject": "Matematik",
     "topic": "Geometri",
+    "cipTopics": [
+      "tyt_geo|Çember ve Daire"
+    ],
     "text": "Yarıçapı 3 cm olan bir dairenin alanı kaç cm²'dir? (π = 3 alınız)",
     "options": [
       "18",
@@ -963,6 +1169,9 @@
     "id": "mat28",
     "subject": "Matematik",
     "topic": "Olasılık ve İstatistik",
+    "cipTopics": [
+      "tyt_mat|Veri - İstatistik"
+    ],
     "text": "2, 4, 6, 8, 10 sayılarının aritmetik ortalaması kaçtır?",
     "options": [
       "6",
@@ -978,6 +1187,10 @@
     "id": "mat29",
     "subject": "Matematik",
     "topic": "Olasılık ve İstatistik",
+    "cipTopics": [
+      "lgs_mat|Basit Olayların Olma Olasılığı",
+      "tyt_mat|Olasılık"
+    ],
     "text": "Bir zar atıldığında üst yüze asal sayı gelme olasılığı kaçtır?",
     "options": [
       "1/3",
@@ -993,6 +1206,9 @@
     "id": "mat30",
     "subject": "Matematik",
     "topic": "Olasılık ve İstatistik",
+    "cipTopics": [
+      "tyt_mat|Permütasyon - Kombinasyon"
+    ],
     "text": "5 kişilik bir gruptan 2 kişilik bir komisyon kaç farklı şekilde seçilebilir?",
     "options": [
       "20",
@@ -1008,6 +1224,9 @@
     "id": "mat31",
     "subject": "Matematik",
     "topic": "Olasılık ve İstatistik",
+    "cipTopics": [
+      "tyt_mat|Olasılık"
+    ],
     "text": "İki madeni para birlikte atıldığında en az birinin yazı gelme olasılığı kaçtır?",
     "options": [
       "1/2",
@@ -1023,6 +1242,9 @@
     "id": "mat32",
     "subject": "Matematik",
     "topic": "Olasılık ve İstatistik",
+    "cipTopics": [
+      "tyt_mat|Veri - İstatistik"
+    ],
     "text": "3, 7, 5, 9, 5, 11, 2 veri grubunun medyanı kaçtır?",
     "options": [
       "5",
@@ -1038,6 +1260,9 @@
     "id": "mat33",
     "subject": "Matematik",
     "topic": "Problemler",
+    "cipTopics": [
+      "tyt_mat|Problemler"
+    ],
     "text": "Saatte 80 km hızla giden bir otomobil 3 saatte kaç km yol alır?",
     "options": [
       "83",
@@ -1053,6 +1278,9 @@
     "id": "mat34",
     "subject": "Matematik",
     "topic": "Problemler",
+    "cipTopics": [
+      "tyt_mat|Problemler"
+    ],
     "text": "Ali'nin yaşı Ayşe'nin yaşının 3 katıdır. Yaşları toplamı 48 ise Ali kaç yaşındadır?",
     "options": [
       "12",
@@ -1068,6 +1296,9 @@
     "id": "mat35",
     "subject": "Matematik",
     "topic": "Problemler",
+    "cipTopics": [
+      "tyt_mat|Problemler"
+    ],
     "text": "Bir işi Ahmet tek başına 6 günde, Mehmet tek başına 12 günde bitirebiliyor. İkisi birlikte bu işi kaç günde bitirir?",
     "options": [
       "9",
@@ -1083,6 +1314,9 @@
     "id": "mat36",
     "subject": "Matematik",
     "topic": "Problemler",
+    "cipTopics": [
+      "tyt_mat|Problemler"
+    ],
     "text": "Fiyatı 250 TL olan bir ürüne %20 indirim yapılırsa yeni fiyatı kaç TL olur?",
     "options": [
       "200",
@@ -1098,6 +1332,9 @@
     "id": "mat37",
     "subject": "Matematik",
     "topic": "Problemler",
+    "cipTopics": [
+      "tyt_mat|Problemler"
+    ],
     "text": "Bir miktar para önce %10 artırılıyor, ardından yeni değer %10 azaltılıyor. Son değer ilk değere göre nasıl değişir?",
     "options": [
       "Değişmez",
@@ -1113,6 +1350,10 @@
     "id": "tur8",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Sözcükte Anlam",
+    "cipTopics": [
+      "lgs_tr|Sözcükte Anlam",
+      "tyt_tr|Sözcükte Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde \"kırmak\" sözcüğü mecaz anlamda kullanılmıştır?",
     "options": [
       "Bardağı yanlışlıkla kırdı.",
@@ -1128,6 +1369,10 @@
     "id": "tur9",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Sözcükte Anlam",
+    "cipTopics": [
+      "lgs_tr|Sözcükte Anlam",
+      "tyt_tr|Sözcükte Anlam"
+    ],
     "text": "Aşağıdaki sözcük çiftlerinden hangisi eş anlamlıdır?",
     "options": [
       "siyah - beyaz",
@@ -1143,6 +1388,10 @@
     "id": "tur10",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Sözcükte Anlam",
+    "cipTopics": [
+      "lgs_tr|Sözcükte Anlam",
+      "tyt_tr|Sözcükte Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde \"yüz\" sözcüğü sayı anlamında kullanılmıştır?",
     "options": [
       "Yüzünü soğuk suyla yıkadı.",
@@ -1158,6 +1407,10 @@
     "id": "tur11",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Sözcükte Anlam",
+    "cipTopics": [
+      "lgs_tr|Sözcükte Anlam",
+      "tyt_tr|Sözcükte Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde terim anlamlı bir sözcük kullanılmıştır?",
     "options": [
       "Bu konuya farklı bir açıdan bakmalıyız.",
@@ -1173,6 +1426,10 @@
     "id": "tur12",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Cümlede Anlam",
+    "cipTopics": [
+      "lgs_tr|Cümlede Anlam",
+      "tyt_tr|Cümlede Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi vardır?",
     "options": [
       "Yağmur yağdığı için maç ertelendi.",
@@ -1188,6 +1445,10 @@
     "id": "tur13",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Cümlede Anlam",
+    "cipTopics": [
+      "lgs_tr|Cümlede Anlam",
+      "tyt_tr|Cümlede Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde amaç-sonuç ilişkisi vardır?",
     "options": [
       "Hava soğuk olduğundan kalın giyindi.",
@@ -1203,6 +1464,10 @@
     "id": "tur14",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Cümlede Anlam",
+    "cipTopics": [
+      "lgs_tr|Cümlede Anlam",
+      "tyt_tr|Cümlede Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde nesnel bir yargı vardır?",
     "options": [
       "Bu roman, yazarın en etkileyici eseridir.",
@@ -1218,6 +1483,10 @@
     "id": "tur15",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Cümlede Anlam",
+    "cipTopics": [
+      "lgs_tr|Cümlede Anlam",
+      "tyt_tr|Cümlede Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde koşul (şart) anlamı vardır?",
     "options": [
       "Bu kitabı okursan çok şey öğrenirsin.",
@@ -1233,6 +1502,10 @@
     "id": "tur16",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Cümlede Anlam",
+    "cipTopics": [
+      "lgs_tr|Cümlede Anlam",
+      "tyt_tr|Cümlede Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde örtülü (dolaylı) bir anlam vardır?",
     "options": [
       "Sınav sabah dokuzda başladı.",
@@ -1248,6 +1521,10 @@
     "id": "tur17",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Paragrafta Anlam",
+    "cipTopics": [
+      "lgs_tr|Paragrafta Anlam",
+      "tyt_tr|Paragraf"
+    ],
     "text": "Bir paragrafta ana düşünceyi desteklemek için kullanılan düşüncelere ne ad verilir?",
     "options": [
       "Konu",
@@ -1263,6 +1540,10 @@
     "id": "tur18",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Paragrafta Anlam",
+    "cipTopics": [
+      "lgs_tr|Paragrafta Anlam",
+      "tyt_tr|Paragraf"
+    ],
     "text": "\"Kitap okumak, insanın hayal gücünü geliştirir; farklı hayatları tanımasını ve empati kurmasını sağlar. Okuyan insan, olaylara tek bir pencereden bakmaz. Bu yüzden düzenli okuma alışkanlığı, kişinin dünyayı daha geniş bir bakış açısıyla değerlendirmesine katkı sağlar.\" Bu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
     "options": [
       "Kitap okumak yalnızca hayal gücünü geliştirir.",
@@ -1278,6 +1559,10 @@
     "id": "tur19",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Paragrafta Anlam",
+    "cipTopics": [
+      "lgs_tr|Paragrafta Anlam",
+      "tyt_tr|Paragraf"
+    ],
     "text": "\"Deprem, zamanı önceden kesin olarak bilinemeyen bir doğal afettir. Bu nedenle depreme karşı alınacak en etkili önlem, binaların sağlam zemine ve yönetmeliklere uygun olarak inşa edilmesidir. Bunun yanında her ailenin bir afet çantası hazırlaması ve toplanma alanlarını önceden öğrenmesi hayat kurtarabilir.\" Bu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?",
     "options": [
       "Depremlerin zamanı bilimsel yöntemlerle kesin olarak tahmin edilebilir.",
@@ -1293,6 +1578,10 @@
     "id": "tur20",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Paragrafta Anlam",
+    "cipTopics": [
+      "lgs_tr|Paragrafta Anlam",
+      "tyt_tr|Paragraf"
+    ],
     "text": "\"Sonuç olarak, kısacası, bu nedenle\" gibi ifadelerle başlayan cümleler genellikle paragrafın hangi bölümünde yer alır?",
     "options": [
       "Sonuç bölümünde",
@@ -1308,6 +1597,10 @@
     "id": "tur21",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Yazım Kuralları",
+    "cipTopics": [
+      "lgs_tr|Yazım Kuralları",
+      "tyt_tr|Yazım Kuralları"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde \"ki\"nin yazımı yanlıştır?",
     "options": [
       "Duydum ki yarın okula gelmeyecekmişsin.",
@@ -1323,6 +1616,10 @@
     "id": "tur22",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Yazım Kuralları",
+    "cipTopics": [
+      "lgs_tr|Yazım Kuralları",
+      "tyt_tr|Yazım Kuralları"
+    ],
     "text": "Aşağıdaki sözcüklerden hangisinin yazımı doğrudur?",
     "options": [
       "herkez",
@@ -1338,6 +1635,10 @@
     "id": "tur23",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Yazım Kuralları",
+    "cipTopics": [
+      "lgs_tr|Yazım Kuralları",
+      "tyt_tr|Yazım Kuralları"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımıyla ilgili bir yanlışlık yapılmıştır?",
     "options": [
       "Ankara'ya 29 Ekim'de gittik.",
@@ -1353,6 +1654,10 @@
     "id": "tur24",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Yazım Kuralları",
+    "cipTopics": [
+      "lgs_tr|Yazım Kuralları",
+      "tyt_tr|Yazım Kuralları"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde sayının yazımı yanlıştır?",
     "options": [
       "Toplantı 3'ncü katta yapılacak.",
@@ -1368,6 +1673,10 @@
     "id": "tur25",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Noktalama İşaretleri",
+    "cipTopics": [
+      "lgs_tr|Noktalama İşaretleri",
+      "tyt_tr|Noktalama İşaretleri"
+    ],
     "text": "Aşağıdaki cümlelerden hangisinin sonuna soru işareti (?) konmalıdır?",
     "options": [
       "Ne güzel bir gün",
@@ -1383,6 +1692,10 @@
     "id": "tur26",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Noktalama İşaretleri",
+    "cipTopics": [
+      "lgs_tr|Noktalama İşaretleri",
+      "tyt_tr|Noktalama İşaretleri"
+    ],
     "text": "Aşağıdakilerin hangisinde kesme işareti (') yanlış kullanılmıştır?",
     "options": [
       "İzmir'e gidiyoruz.",
@@ -1398,6 +1711,10 @@
     "id": "tur27",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Noktalama İşaretleri",
+    "cipTopics": [
+      "lgs_tr|Noktalama İşaretleri",
+      "tyt_tr|Noktalama İşaretleri"
+    ],
     "text": "Atatürk, \"Hayatta en hakiki mürşit ilimdir.\" demiştir. Bu cümlede tırnak işareti hangi amaçla kullanılmıştır?",
     "options": [
       "Bir ara sözü belirtmek için",
@@ -1413,6 +1730,10 @@
     "id": "tur28",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Noktalama İşaretleri",
+    "cipTopics": [
+      "lgs_tr|Noktalama İşaretleri",
+      "tyt_tr|Noktalama İşaretleri"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde virgül, sıralı cümleleri ayırmak için kullanılmıştır?",
     "options": [
       "Kapıyı açtı, içeri girdi, ışığı yaktı.",
@@ -1428,6 +1749,9 @@
     "id": "tur29",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Edebi Türler",
+    "cipTopics": [
+      "lgs_tr|Metin Türleri"
+    ],
     "text": "Olaylar çevresinde gelişen; kişi, yer ve zaman unsurlarına geniş yer veren uzun anlatı türü hangisidir?",
     "options": [
       "Deneme",
@@ -1443,6 +1767,9 @@
     "id": "tur30",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Edebi Türler",
+    "cipTopics": [
+      "lgs_tr|Metin Türleri"
+    ],
     "text": "Sahnede oynanmak üzere yazılan edebî tür hangisidir?",
     "options": [
       "Deneme",
@@ -1458,6 +1785,9 @@
     "id": "tur31",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Edebi Türler",
+    "cipTopics": [
+      "lgs_tr|Metin Türleri"
+    ],
     "text": "Bir kişinin hayatının başka biri tarafından anlatıldığı edebî türe ne ad verilir?",
     "options": [
       "Otobiyografi",
@@ -1473,6 +1803,9 @@
     "id": "tur32",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Edebi Türler",
+    "cipTopics": [
+      "lgs_tr|Metin Türleri"
+    ],
     "text": "Yazarın herhangi bir konudaki kişisel görüşlerini, kanıtlama amacı gütmeden samimi bir dille anlattığı düşünce yazısı türü hangisidir?",
     "options": [
       "Deneme",
@@ -1488,6 +1821,9 @@
     "id": "tur33",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Edebi Türler",
+    "cipTopics": [
+      "ayt_edb|Tanzimat Edebiyatı"
+    ],
     "text": "Aşağıdaki eserlerden hangisi Türk edebiyatının ilk yerli romanı kabul edilir?",
     "options": [
       "Araba Sevdası",
@@ -1503,6 +1839,10 @@
     "id": "fiz7",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet",
+      "ayt_fiz|Newton'un Hareket Yasaları"
+    ],
     "text": "Kütlesi 4 kg olan bir cisme 20 N net kuvvet uygulanırsa cismin ivmesi kaç m/s² olur?",
     "options": [
       "5",
@@ -1518,6 +1858,9 @@
     "id": "fiz8",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet"
+    ],
     "text": "Durgun hâlden harekete başlayan bir araç 2 m/s² sabit ivmeyle 5 saniye hızlanıyor. 5. saniyenin sonunda aracın hızı kaç m/s olur?",
     "options": [
       "25",
@@ -1533,6 +1876,9 @@
     "id": "fiz9",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet"
+    ],
     "text": "Durgun hâlden 2 m/s² sabit ivmeyle hızlanan bir aracın ilk 4 saniyede aldığı yol kaç metredir?",
     "options": [
       "8",
@@ -1548,6 +1894,9 @@
     "id": "fiz10",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "ayt_fiz|Atışlar"
+    ],
     "text": "Yerden 45 m yükseklikten serbest bırakılan bir cisim kaç saniyede yere düşer? (g = 10 m/s², hava direnci önemsiz)",
     "options": [
       "3",
@@ -1563,6 +1912,10 @@
     "id": "fiz11",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet",
+      "ayt_fiz|Newton'un Hareket Yasaları"
+    ],
     "text": "Newton'un üçüncü hareket yasası olarak bilinen ilke hangisidir?",
     "options": [
       "Etki-tepki prensibi",
@@ -1578,6 +1931,9 @@
     "id": "fiz12",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "Kütlesi 2 kg, hızı 4 m/s olan bir cismin kinetik enerjisi kaç J'dür?",
     "options": [
       "8",
@@ -1593,6 +1949,9 @@
     "id": "fiz13",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "Bir cisme uygulanan 30 N'luk kuvvet, cismi kuvvet doğrultusunda 5 m hareket ettiriyor. Yapılan iş kaç J'dür?",
     "options": [
       "6",
@@ -1608,6 +1967,9 @@
     "id": "fiz14",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "Kütlesi 5 kg olan bir cisim yerden 4 m yüksekliğe çıkarılıyor. Cismin kazandığı potansiyel enerji kaç J'dür? (g = 10 m/s²)",
     "options": [
       "20",
@@ -1623,6 +1985,9 @@
     "id": "fiz15",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "600 J'lük iş 20 saniyede yapılıyorsa ortalama güç kaç W'tır?",
     "options": [
       "30",
@@ -1638,6 +2003,9 @@
     "id": "fiz16",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "Sürtünmesiz ortamda 20 m yükseklikten serbest bırakılan bir cismin yere çarpma hızı kaç m/s'dir? (g = 10 m/s²)",
     "options": [
       "10",
@@ -1653,6 +2021,9 @@
     "id": "fiz17",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "Gücün birimi olan watt (W) aşağıdakilerden hangisine eşittir?",
     "options": [
       "N · m",
@@ -1668,6 +2039,9 @@
     "id": "fiz18",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "Direnci 5 Ω olan bir iletkenin uçları arasına 20 V gerilim uygulanırsa iletkenden geçen akım kaç A olur?",
     "options": [
       "100",
@@ -1683,6 +2057,9 @@
     "id": "fiz19",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "6 Ω'luk iki özdeş direnç paralel bağlanırsa eşdeğer direnç kaç Ω olur?",
     "options": [
       "3",
@@ -1698,6 +2075,9 @@
     "id": "fiz20",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "220 V gerilimle çalışan bir ütüden 5 A akım geçmektedir. Ütünün gücü kaç W'tır?",
     "options": [
       "44",
@@ -1713,6 +2093,9 @@
     "id": "fiz21",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "3 Ω ve 6 Ω'luk dirençler paralel bağlanıyor ve bu gruba 2 Ω'luk bir direnç seri bağlanıyor. Sistemin eşdeğer direnci kaç Ω'dur?",
     "options": [
       "11",
@@ -1728,6 +2111,9 @@
     "id": "fiz22",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "Gerilimin (potansiyel farkının) birimi nedir?",
     "options": [
       "Amper",
@@ -1743,6 +2129,9 @@
     "id": "fiz23",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrostatik"
+    ],
     "text": "Aralarında d uzaklığı bulunan iki noktasal yük arasındaki uzaklık 2d yapılırsa aralarındaki elektriksel kuvvet nasıl değişir?",
     "options": [
       "Dörtte birine iner",
@@ -1758,6 +2147,10 @@
     "id": "fiz24",
     "subject": "Fizik",
     "topic": "Basınç",
+    "cipTopics": [
+      "lgs_fen|Basınç",
+      "tyt_fiz|Basınç ve Kaldırma Kuvveti"
+    ],
     "text": "Basıncın SI birimi nedir?",
     "options": [
       "Newton",
@@ -1773,6 +2166,10 @@
     "id": "fiz25",
     "subject": "Fizik",
     "topic": "Basınç",
+    "cipTopics": [
+      "lgs_fen|Basınç",
+      "tyt_fiz|Basınç ve Kaldırma Kuvveti"
+    ],
     "text": "Ağırlığı 200 N olan bir cisim yere 0,5 m²'lik yüzeyle temas ediyor. Cismin yere uyguladığı basınç kaç Pa'dır?",
     "options": [
       "100",
@@ -1788,6 +2185,10 @@
     "id": "fiz26",
     "subject": "Fizik",
     "topic": "Basınç",
+    "cipTopics": [
+      "lgs_fen|Basınç",
+      "tyt_fiz|Basınç ve Kaldırma Kuvveti"
+    ],
     "text": "Yoğunluğu 1000 kg/m³ olan suyun 5 m derinliğindeki bir noktada oluşturduğu sıvı basıncı kaç Pa'dır? (g = 10 m/s²)",
     "options": [
       "5000",
@@ -1803,6 +2204,10 @@
     "id": "fiz27",
     "subject": "Fizik",
     "topic": "Basınç",
+    "cipTopics": [
+      "lgs_fen|Basınç",
+      "tyt_fiz|Basınç ve Kaldırma Kuvveti"
+    ],
     "text": "Durgun bir sıvının bir noktada yaptığı basınç aşağıdakilerden hangisine bağlıdır?",
     "options": [
       "Noktanın sıvı yüzeyinden derinliğine",
@@ -1818,6 +2223,10 @@
     "id": "fiz28",
     "subject": "Fizik",
     "topic": "Basınç",
+    "cipTopics": [
+      "lgs_fen|Basınç",
+      "tyt_fiz|Basınç ve Kaldırma Kuvveti"
+    ],
     "text": "Deniz seviyesinden yükseklere çıkıldıkça açık hava basıncı ve suyun kaynama sıcaklığı nasıl değişir?",
     "options": [
       "İkisi de artar",
@@ -1833,6 +2242,9 @@
     "id": "fiz29",
     "subject": "Fizik",
     "topic": "Işık",
+    "cipTopics": [
+      "tyt_fiz|Optik"
+    ],
     "text": "Düz bir aynaya 30°'lik gelme açısıyla gelen ışın kaç derecelik yansıma açısıyla yansır?",
     "options": [
       "60",
@@ -1848,6 +2260,9 @@
     "id": "fiz30",
     "subject": "Fizik",
     "topic": "Işık",
+    "cipTopics": [
+      "tyt_fiz|Optik"
+    ],
     "text": "Işığın bir ortamdan farklı bir ortama geçerken doğrultu değiştirmesine ne ad verilir?",
     "options": [
       "Yansıma",
@@ -1863,6 +2278,9 @@
     "id": "fiz31",
     "subject": "Fizik",
     "topic": "Işık",
+    "cipTopics": [
+      "tyt_fiz|Optik"
+    ],
     "text": "Düz aynada oluşan görüntü için aşağıdakilerden hangisi doğrudur?",
     "options": [
       "Sanaldır ve cisimle aynı boydadır.",
@@ -1878,6 +2296,9 @@
     "id": "fiz32",
     "subject": "Fizik",
     "topic": "Işık",
+    "cipTopics": [
+      "tyt_fiz|Optik"
+    ],
     "text": "Odak uzaklığı 10 cm olan ince kenarlı (yakınsak) merceğin 20 cm önüne konan bir cismin görüntüsü nerede oluşur?",
     "options": [
       "Merceğin arkasında, 10 cm uzaklıkta",
@@ -1893,6 +2314,9 @@
     "id": "fiz33",
     "subject": "Fizik",
     "topic": "Işık",
+    "cipTopics": [
+      "tyt_fiz|Optik"
+    ],
     "text": "Beyaz ışığın prizmadan geçerken renklerine ayrılmasına ne ad verilir?",
     "options": [
       "Tam yansıma",
@@ -1908,6 +2332,9 @@
     "id": "kim7",
     "subject": "Kimya",
     "topic": "Madde ve Özellikleri",
+    "cipTopics": [
+      "tyt_kim|Karışımlar"
+    ],
     "text": "Aşağıdakilerden hangisi homojen bir karışımdır?",
     "options": [
       "Saf su",
@@ -1923,6 +2350,9 @@
     "id": "kim8",
     "subject": "Kimya",
     "topic": "Madde ve Özellikleri",
+    "cipTopics": [
+      "tyt_kim|Kimya Bilimi"
+    ],
     "text": "Aşağıdakilerden hangisi bir elementtir?",
     "options": [
       "Su (H₂O)",
@@ -1938,6 +2368,9 @@
     "id": "kim9",
     "subject": "Kimya",
     "topic": "Madde ve Özellikleri",
+    "cipTopics": [
+      "tyt_fiz|Madde ve Özellikleri"
+    ],
     "text": "Kütlesi 60 g, hacmi 20 cm³ olan bir maddenin yoğunluğu kaç g/cm³'tür?",
     "options": [
       "1200",
@@ -1968,6 +2401,9 @@
     "id": "kim11",
     "subject": "Kimya",
     "topic": "Madde ve Özellikleri",
+    "cipTopics": [
+      "tyt_kim|Karışımlar"
+    ],
     "text": "Su ve zeytinyağından oluşan bir karışımı ayırmak için en uygun yöntem hangisidir?",
     "options": [
       "Ayırma hunisi kullanmak",
@@ -1983,6 +2419,10 @@
     "id": "kim12",
     "subject": "Kimya",
     "topic": "Madde ve Özellikleri",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_fiz|Isı ve Sıcaklık"
+    ],
     "text": "Saf bir katı ısıtılırken erime süresince sıcaklığı nasıl değişir?",
     "options": [
       "Sürekli artar",
@@ -1998,6 +2438,9 @@
     "id": "kim13",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Atom çekirdeğinde bulunan pozitif yüklü tanecik hangisidir?",
     "options": [
       "Elektron",
@@ -2013,6 +2456,9 @@
     "id": "kim14",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Atom numarası 11, kütle numarası 23 olan sodyum atomunun nötron sayısı kaçtır?",
     "options": [
       "11",
@@ -2028,6 +2474,9 @@
     "id": "kim15",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Atom numarası 17 olan klor atomunun periyodik sistemdeki yeri neresidir?",
     "options": [
       "3. periyot, 7A grubu",
@@ -2043,6 +2492,10 @@
     "id": "kim16",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Periyodik sistemde 8A grubunda bulunan elementlere ne ad verilir?",
     "options": [
       "Halojenler",
@@ -2058,6 +2511,9 @@
     "id": "kim17",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Proton sayıları aynı, nötron sayıları farklı olan atomlara ne ad verilir?",
     "options": [
       "İzobar",
@@ -2073,6 +2529,9 @@
     "id": "kim18",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Periyodik sistemde aynı periyotta soldan sağa doğru gidildikçe atom yarıçapı genel olarak nasıl değişir?",
     "options": [
       "Artar",
@@ -2088,6 +2547,9 @@
     "id": "kim19",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "Aşağıdakilerden hangisi bir iyondur?",
     "options": [
       "Cl⁻",
@@ -2103,6 +2565,9 @@
     "id": "kim20",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "Atom numarası 12 olan magnezyum (Mg) atomu kararlı hâle geçerken kaç elektron verir?",
     "options": [
       "1",
@@ -2118,6 +2583,9 @@
     "id": "kim21",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "Aşağıdaki bileşiklerden hangisinde atomlar arasında iyonik bağ bulunur?",
     "options": [
       "H₂O",
@@ -2133,6 +2601,9 @@
     "id": "kim22",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "H₂O molekülünde hidrojen ile oksijen atomları arasındaki bağın türü nedir?",
     "options": [
       "Apolar kovalent bağ",
@@ -2148,6 +2619,9 @@
     "id": "kim23",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "Aşağıdakilerden hangisi zayıf etkileşimlere (moleküller arası etkileşimlere) örnektir?",
     "options": [
       "Hidrojen bağı",
@@ -2163,6 +2637,10 @@
     "id": "kim24",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Kimyanın Temel Kanunları"
+    ],
     "text": "Kimyasal tepkimelerde aşağıdakilerden hangisi her zaman korunur?",
     "options": [
       "Molekül sayısı",
@@ -2178,6 +2656,9 @@
     "id": "kim25",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "tyt_kim|Kimyanın Temel Kanunları"
+    ],
     "text": "H₂ + O₂ → H₂O tepkimesi en küçük tam sayılarla denkleştirildiğinde H₂O'nun katsayısı kaç olur?",
     "options": [
       "1",
@@ -2193,6 +2674,9 @@
     "id": "kim26",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "tyt_kim|Kimyanın Temel Kanunları"
+    ],
     "text": "1 mol CH₄'ün tamamen yanması için kaç mol O₂ gerekir?",
     "options": [
       "1",
@@ -2208,6 +2692,9 @@
     "id": "kim27",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "tyt_kim|Kimyanın Temel Kanunları"
+    ],
     "text": "Mol kütlesi 18 g/mol olan sudan 36 g kaç moldür?",
     "options": [
       "2",
@@ -2223,6 +2710,10 @@
     "id": "kim28",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Kimyanın Temel Kanunları"
+    ],
     "text": "Aşağıdakilerden hangisi bir yanma tepkimesine örnektir?",
     "options": [
       "Şekerin suda çözünmesi",
@@ -2238,6 +2729,9 @@
     "id": "kim29",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "tyt_kim|Kimyanın Temel Kanunları"
+    ],
     "text": "Zn + 2HCl → ZnCl₂ + H₂ tepkimesinin türü nedir?",
     "options": [
       "Sentez (birleşme)",
@@ -2253,6 +2747,10 @@
     "id": "kim30",
     "subject": "Kimya",
     "topic": "Asitler ve Bazlar",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Asitler, Bazlar ve Tuzlar"
+    ],
     "text": "Bazların turnusol kâğıdına etkisi nasıldır?",
     "options": [
       "Mavi turnusolü kırmızıya çevirir.",
@@ -2268,6 +2766,10 @@
     "id": "kim31",
     "subject": "Kimya",
     "topic": "Asitler ve Bazlar",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Asitler, Bazlar ve Tuzlar"
+    ],
     "text": "Asit ile bazın tepkimeye girerek tuz ve su oluşturmasına ne ad verilir?",
     "options": [
       "Nötralleşme",
@@ -2283,6 +2785,9 @@
     "id": "kim32",
     "subject": "Kimya",
     "topic": "Asitler ve Bazlar",
+    "cipTopics": [
+      "tyt_kim|Asitler, Bazlar ve Tuzlar"
+    ],
     "text": "HCl + NaOH → ? + H₂O tepkimesinde oluşan tuz hangisidir?",
     "options": [
       "NaH",
@@ -2298,6 +2803,9 @@
     "id": "kim33",
     "subject": "Kimya",
     "topic": "Asitler ve Bazlar",
+    "cipTopics": [
+      "tyt_kim|Asitler, Bazlar ve Tuzlar"
+    ],
     "text": "25 °C'de pH değeri 3 olan bir çözelti için aşağıdakilerden hangisi doğrudur?",
     "options": [
       "Baziktir; OH⁻ derişimi H⁺ derişiminden büyüktür.",
@@ -2313,6 +2821,9 @@
     "id": "kim34",
     "subject": "Kimya",
     "topic": "Asitler ve Bazlar",
+    "cipTopics": [
+      "tyt_kim|Asitler, Bazlar ve Tuzlar"
+    ],
     "text": "Aşağıdakilerden hangisi bir bazdır?",
     "options": [
       "HNO₃",
@@ -2328,6 +2839,9 @@
     "id": "biy7",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre ve Organeller"
+    ],
     "text": "Hücre zarının temel görevi nedir?",
     "options": [
       "Protein sentezlemek",
@@ -2343,6 +2857,9 @@
     "id": "biy8",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre ve Organeller"
+    ],
     "text": "Protein sentezinin gerçekleştiği organel hangisidir?",
     "options": [
       "Lizozom",
@@ -2358,6 +2875,9 @@
     "id": "biy9",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre ve Organeller"
+    ],
     "text": "Aşağıdakilerden hangisi bitki hücresinde bulunup hayvan hücresinde bulunmaz?",
     "options": [
       "Mitokondri",
@@ -2373,6 +2893,9 @@
     "id": "biy10",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre Bölünmeleri"
+    ],
     "text": "2n = 46 kromozomlu bir insan vücut hücresi mitoz bölünme geçirdiğinde oluşan her bir yavru hücrede kaç kromozom bulunur?",
     "options": [
       "23",
@@ -2388,6 +2911,9 @@
     "id": "biy11",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre Bölünmeleri"
+    ],
     "text": "Mayoz bölünme ile ilgili aşağıdakilerden hangisi doğrudur?",
     "options": [
       "Kromozom sayısı yarıya iner.",
@@ -2403,6 +2929,9 @@
     "id": "biy12",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre Bölünmeleri"
+    ],
     "text": "Krossing-over (parça değişimi) hangi bölünmenin hangi evresinde görülür?",
     "options": [
       "Mitoz - Metafaz",
@@ -2418,6 +2947,9 @@
     "id": "biy13",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre ve Organeller"
+    ],
     "text": "Prokaryot hücrelerde aşağıdakilerden hangisi bulunmaz?",
     "options": [
       "Ribozom",
@@ -2433,6 +2965,10 @@
     "id": "biy14",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "lgs_fen|DNA ve Genetik Kod",
+      "tyt_bio|Canlıların Temel Bileşenleri"
+    ],
     "text": "Aşağıdaki organik bazlardan hangisi DNA'nın yapısında bulunmaz?",
     "options": [
       "Adenin",
@@ -2448,6 +2984,9 @@
     "id": "biy15",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Canlıların Temel Bileşenleri"
+    ],
     "text": "Enzimlerle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
     "options": [
       "Tepkimeden sonra yapıları bozularak tükenirler.",
@@ -2463,6 +3002,9 @@
     "id": "biy16",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "Sınıflandırmada en küçük (en dar) kategori hangisidir?",
     "options": [
       "Cins",
@@ -2478,6 +3020,9 @@
     "id": "biy17",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "İkili adlandırma sistemini geliştiren bilim insanı kimdir?",
     "options": [
       "Charles Darwin",
@@ -2493,6 +3038,9 @@
     "id": "biy18",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "İkili adlandırmada kullanılan iki kelime sırasıyla neyi belirtir?",
     "options": [
       "Âlem ve şube adını",
@@ -2508,6 +3056,9 @@
     "id": "biy19",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "Aşağıdaki canlılardan hangisi omurgalılar alt şubesinde yer almaz?",
     "options": [
       "Ahtapot",
@@ -2523,6 +3074,9 @@
     "id": "biy20",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "Aşağıdaki canlı gruplarından hangisi prokaryot hücre yapısına sahiptir?",
     "options": [
       "Mantarlar",
@@ -2538,6 +3092,9 @@
     "id": "biy21",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "Aynı familyada bulunan iki canlı için aşağıdakilerden hangisi kesinlikle söylenebilir?",
     "options": [
       "Aynı cinste yer alırlar.",
@@ -2553,6 +3110,10 @@
     "id": "biy22",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "lgs_fen|Enerji Dönüşümleri ve Çevre Bilimi",
+      "ayt_bio|Canlılarda Enerji Dönüşümleri"
+    ],
     "text": "Fotosentez sırasında atmosfere verilen gaz hangisidir?",
     "options": [
       "Karbondioksit",
@@ -2568,6 +3129,10 @@
     "id": "biy23",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "lgs_fen|Enerji Dönüşümleri ve Çevre Bilimi",
+      "ayt_bio|Canlılarda Enerji Dönüşümleri"
+    ],
     "text": "Yoğun egzersiz sırasında insan kas hücrelerinde oksijensiz solunum sonucu biriken madde hangisidir?",
     "options": [
       "Laktik asit",
@@ -2583,6 +3148,10 @@
     "id": "biy24",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "lgs_fen|Enerji Dönüşümleri ve Çevre Bilimi",
+      "ayt_bio|Canlılarda Enerji Dönüşümleri"
+    ],
     "text": "Glikozun oksijenli solunumla tamamen yıkılması sonucu oluşan son ürünler hangileridir?",
     "options": [
       "O₂ ve glikoz",
@@ -2598,6 +3167,9 @@
     "id": "biy25",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "ayt_bio|Sindirim, Dolaşım ve Solunum"
+    ],
     "text": "İnsanda proteinlerin kimyasal sindirimi ilk olarak nerede başlar?",
     "options": [
       "Ağız",
@@ -2613,6 +3185,10 @@
     "id": "biy26",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "lgs_fen|Enerji Dönüşümleri ve Çevre Bilimi",
+      "tyt_bio|Ekosistem Ekolojisi"
+    ],
     "text": "Ölü organizmaları parçalayarak maddelerin doğaya geri dönmesini sağlayan canlılara ne ad verilir?",
     "options": [
       "Üreticiler",
@@ -2628,6 +3204,10 @@
     "id": "biy27",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "lgs_fen|Enerji Dönüşümleri ve Çevre Bilimi",
+      "tyt_bio|Ekosistem Ekolojisi"
+    ],
     "text": "Ot → Çekirge → Kurbağa → Yılan besin zincirinde ikincil tüketici hangisidir?",
     "options": [
       "Kurbağa",
@@ -2643,6 +3223,10 @@
     "id": "biy28",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "lgs_fen|Enerji Dönüşümleri ve Çevre Bilimi",
+      "tyt_bio|Ekosistem Ekolojisi"
+    ],
     "text": "Bir besin piramidinde üst basamaklara çıkıldıkça aktarılan enerji miktarı nasıl değişir?",
     "options": [
       "Artar",
@@ -2658,6 +3242,9 @@
     "id": "biy29",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "tyt_bio|Ekosistem Ekolojisi"
+    ],
     "text": "Besin zincirinde DDT gibi zararlı maddelerin üst basamaklardaki canlılarda daha yoğun birikmesine ne ad verilir?",
     "options": [
       "Ötrofikasyon",
@@ -2673,6 +3260,9 @@
     "id": "biy30",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "tyt_bio|Ekosistem Ekolojisi"
+    ],
     "text": "Belirli bir alanda yaşayan aynı türden bireylerin oluşturduğu topluluğa ne ad verilir?",
     "options": [
       "Komünite",
@@ -2688,6 +3278,9 @@
     "id": "biy31",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "ayt_bio|Komünite ve Popülasyon Ekolojisi"
+    ],
     "text": "Baklagil köklerinde yaşayan ve havadaki azotu bağlayan bakteriler ile baklagiller arasındaki ilişki hangisidir?",
     "options": [
       "Mutualizm",
@@ -2703,6 +3296,9 @@
     "id": "biy32",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "tyt_bio|Ekosistem Ekolojisi"
+    ],
     "text": "Aşağıdakilerden hangisi ekosistemin cansız (abiyotik) bileşenlerindendir?",
     "options": [
       "Bakteri",
@@ -2718,6 +3314,10 @@
     "id": "tar7",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Bir Destan: Ya İstiklal Ya Ölüm",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Kurtuluş Savaşı'nda düzenli ordunun kazandığı ilk zafer hangisidir?",
     "options": [
       "I. İnönü Muharebesi",
@@ -2733,6 +3333,10 @@
     "id": "tar8",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Bir Destan: Ya İstiklal Ya Ölüm",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Büyük Taarruz hangi yıl gerçekleştirilmiştir?",
     "options": [
       "1920",
@@ -2748,6 +3352,10 @@
     "id": "tar9",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Uyanış",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Manda ve himayenin ilk kez reddedildiği kongre hangisidir?",
     "options": [
       "Sivas Kongresi",
@@ -2763,6 +3371,10 @@
     "id": "tar10",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Uyanış",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Amasya Genelgesi'ndeki \"Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.\" ifadesi aşağıdakilerden hangisini gösterir?",
     "options": [
       "Millî egemenliğe dayalı bir mücadele anlayışını",
@@ -2778,6 +3390,10 @@
     "id": "tar11",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Bir Destan: Ya İstiklal Ya Ölüm",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Sakarya Meydan Muharebesi'nden sonra TBMM tarafından Mustafa Kemal'e hangi rütbe ve unvan verilmiştir?",
     "options": [
       "Mareşal rütbesi ve Gazi unvanı",
@@ -2793,6 +3409,10 @@
     "id": "tar12",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Bir Destan: Ya İstiklal Ya Ölüm",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Kurtuluş Savaşı'nın silahlı mücadele dönemini sona erdiren antlaşma hangisidir?",
     "options": [
       "Lozan Barış Antlaşması",
@@ -2808,6 +3428,10 @@
     "id": "tar13",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Bir Destan: Ya İstiklal Ya Ölüm",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "TBMM'nin uluslararası alanda imzaladığı ilk antlaşma hangisidir?",
     "options": [
       "Moskova Antlaşması",
@@ -2823,6 +3447,10 @@
     "id": "tar14",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Bir Destan: Ya İstiklal Ya Ölüm",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "İstiklal Marşı'nın şairi kimdir?",
     "options": [
       "Namık Kemal",
@@ -2838,6 +3466,11 @@
     "id": "tar15",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "lgs_ink|Milli Uyanış",
+      "tyt_tar|XX. Yüzyıl Başlarında Osmanlı",
+      "ayt_tar|I. Dünya Savaşı"
+    ],
     "text": "Osmanlı Devleti'nin Birinci Dünya Savaşı'ndan çekilmesini sağlayan Mondros Ateşkes Antlaşması hangi yıl imzalanmıştır?",
     "options": [
       "1918",
@@ -2853,6 +3486,10 @@
     "id": "tar16",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Saltanat hangi yıl kaldırılmıştır?",
     "options": [
       "1920",
@@ -2868,6 +3505,10 @@
     "id": "tar17",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Halifelik hangi yıl kaldırılmıştır?",
     "options": [
       "1922",
@@ -2883,6 +3524,10 @@
     "id": "tar18",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Milli Bir Destan: Ya İstiklal Ya Ölüm",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Türkiye'nin bağımsızlığının uluslararası alanda tanındığı antlaşma hangisidir?",
     "options": [
       "Sevr Antlaşması",
@@ -2898,6 +3543,10 @@
     "id": "tar19",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Türk kadınlarına milletvekili seçme ve seçilme hakkı hangi yıl tanınmıştır?",
     "options": [
       "1934",
@@ -2913,6 +3562,10 @@
     "id": "tar20",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Yeni Türk harfleri hangi yıl kabul edilmiştir?",
     "options": [
       "1925",
@@ -2928,6 +3581,10 @@
     "id": "tar21",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Tevhid-i Tedrisat Kanunu ile aşağıdakilerden hangisi amaçlanmıştır?",
     "options": [
       "Kadınlara seçme hakkı verilmesi",
@@ -2943,6 +3600,10 @@
     "id": "tar22",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Aşağıdakilerden hangisi Atatürk ilkelerinden biri değildir?",
     "options": [
       "Halkçılık",
@@ -2958,6 +3619,10 @@
     "id": "tar23",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Din ve devlet işlerinin birbirinden ayrılmasını ifade eden Atatürk ilkesi hangisidir?",
     "options": [
       "Laiklik",
@@ -2973,6 +3638,10 @@
     "id": "tar24",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Özel sektörün yetersiz kaldığı alanlarda devletin ekonomik yatırım yapmasını öngören ilke hangisidir?",
     "options": [
       "Laiklik",
@@ -2988,6 +3657,10 @@
     "id": "tar25",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Soyadı Kanunu ile ağa, bey, paşa gibi ayrıcalık bildiren unvanların kaldırılması en çok hangi ilkeyle ilgilidir?",
     "options": [
       "Devletçilik",
@@ -3003,6 +3676,10 @@
     "id": "tar26",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Millî egemenliği esas alan ve yönetimin halkın seçtiği temsilciler aracılığıyla yürütülmesini öngören ilke hangisidir?",
     "options": [
       "Devletçilik",
@@ -3018,6 +3695,10 @@
     "id": "tar27",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Türk Tarih Kurumu ve Türk Dil Kurumu'nun kurulması doğrudan hangi ilkeyle ilişkilidir?",
     "options": [
       "Milliyetçilik",
@@ -3033,6 +3714,10 @@
     "id": "tar28",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "lgs_ink|Atatürk'ün Ölümü ve Sonrası",
+      "ayt_tar|II. Dünya Savaşı"
+    ],
     "text": "İkinci Dünya Savaşı hangi yıl başlamıştır?",
     "options": [
       "1914",
@@ -3048,6 +3733,11 @@
     "id": "tar29",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "lgs_ink|Milli Uyanış",
+      "tyt_tar|XX. Yüzyıl Başlarında Osmanlı",
+      "ayt_tar|I. Dünya Savaşı"
+    ],
     "text": "Birinci Dünya Savaşı'nın başlamasına kıvılcım olan olay hangisidir?",
     "options": [
       "Almanya'nın Polonya'yı işgal etmesi",
@@ -3063,6 +3753,11 @@
     "id": "tar30",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "lgs_ink|Milli Uyanış",
+      "tyt_tar|XX. Yüzyıl Başlarında Osmanlı",
+      "ayt_tar|I. Dünya Savaşı"
+    ],
     "text": "Birinci Dünya Savaşı'nda Osmanlı Devleti'nin kazandığı ve İstanbul'un işgalini geciktiren cephe hangisidir?",
     "options": [
       "Kafkas Cephesi",
@@ -3078,6 +3773,10 @@
     "id": "tar31",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "tyt_tar|Milli Mücadele",
+      "ayt_tar|I. Dünya Savaşı"
+    ],
     "text": "Birinci Dünya Savaşı sonunda Osmanlı Devleti ile imzalanan ancak hiçbir zaman yürürlüğe girmeyen antlaşma hangisidir?",
     "options": [
       "Sevr Antlaşması",
@@ -3093,6 +3792,9 @@
     "id": "tar32",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "ayt_tar|II. Dünya Savaşı"
+    ],
     "text": "İkinci Dünya Savaşı'nın ardından 1945'te uluslararası barışı korumak amacıyla kurulan örgüt hangisidir?",
     "options": [
       "Milletler Cemiyeti",
@@ -3108,6 +3810,9 @@
     "id": "cog7",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Akdeniz ikliminin doğal bitki örtüsü hangisidir?",
     "options": [
       "Bozkır",
@@ -3123,6 +3828,9 @@
     "id": "cog8",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "İç Anadolu'da görülen karasal iklimin doğal bitki örtüsü hangisidir?",
     "options": [
       "Maki",
@@ -3138,6 +3846,9 @@
     "id": "cog9",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Troposferde yükseltiye bağlı olarak sıcaklık her 100 metrede ortalama kaç °C azalır?",
     "options": [
       "0,5",
@@ -3153,6 +3864,9 @@
     "id": "cog10",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Kuzey Yarım Küre'de güneye bakan yamaçların kuzeye bakan yamaçlardan daha sıcak olmasının temel nedeni nedir?",
     "options": [
       "Denize daha yakın olması",
@@ -3168,6 +3882,9 @@
     "id": "cog11",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Türkiye'de yıllık yağış miktarının en fazla olduğu kıyı kesimi hangisidir?",
     "options": [
       "Doğu Karadeniz kıyıları",
@@ -3183,6 +3900,9 @@
     "id": "cog12",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Aşağıdakilerden hangisi iklim elemanlarından biri değildir?",
     "options": [
       "Sıcaklık",
@@ -3198,6 +3918,9 @@
     "id": "cog13",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Dağların kıyıya paralel uzandığı bölgelerde aşağıdakilerden hangisi görülür?",
     "options": [
       "Kıyı ile iç kesimler arasındaki sıcaklık farkı azalır.",
@@ -3213,6 +3936,9 @@
     "id": "cog14",
     "subject": "Coğrafya",
     "topic": "Yer Şekilleri",
+    "cipTopics": [
+      "tyt_cog|Yer Şekilleri"
+    ],
     "text": "Türkiye'nin en yüksek dağı hangisidir?",
     "options": [
       "Erciyes Dağı",
@@ -3243,6 +3969,9 @@
     "id": "cog16",
     "subject": "Coğrafya",
     "topic": "Yer Şekilleri",
+    "cipTopics": [
+      "tyt_cog|Yer Şekilleri"
+    ],
     "text": "Akarsular tarafından derin vadilerle yarılmış, çevresine göre yüksekte kalmış geniş düzlüklere ne ad verilir?",
     "options": [
       "Ova",
@@ -3258,6 +3987,9 @@
     "id": "cog17",
     "subject": "Coğrafya",
     "topic": "Yer Şekilleri",
+    "cipTopics": [
+      "tyt_cog|Yer Şekilleri"
+    ],
     "text": "Akarsuların taşıdığı malzemeleri denize döküldükleri yerde biriktirmesiyle oluşan yer şekli hangisidir?",
     "options": [
       "Kanyon",
@@ -3273,6 +4005,9 @@
     "id": "cog18",
     "subject": "Coğrafya",
     "topic": "Yer Şekilleri",
+    "cipTopics": [
+      "tyt_cog|Yer Şekilleri"
+    ],
     "text": "Kalker (kireç taşı) gibi kayaçların suda çözünmesiyle oluşan karstik yer şekli hangisidir?",
     "options": [
       "Delta",
@@ -3288,6 +4023,9 @@
     "id": "cog19",
     "subject": "Coğrafya",
     "topic": "Yer Şekilleri",
+    "cipTopics": [
+      "tyt_cog|Harita Bilgisi"
+    ],
     "text": "1:500.000 ölçekli bir haritada 4 cm olarak ölçülen iki nokta arasındaki gerçek uzaklık kaç km'dir?",
     "options": [
       "20",
@@ -3303,6 +4041,9 @@
     "id": "cog20",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Bir yerde km²'ye düşen ortalama insan sayısına ne ad verilir?",
     "options": [
       "Nüfus artış hızı",
@@ -3318,6 +4059,9 @@
     "id": "cog21",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Bir ülkenin nüfus piramidinin tabanının geniş, tepesinin dar olması neyi gösterir?",
     "options": [
       "Yaşlı nüfus oranının yüksek olduğunu",
@@ -3333,6 +4077,9 @@
     "id": "cog22",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Yüzölçümü 800 km², nüfusu 40.000 olan bir ilçenin aritmetik nüfus yoğunluğu kaç kişi/km²'dir?",
     "options": [
       "500",
@@ -3348,6 +4095,9 @@
     "id": "cog23",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Türkiye'de nüfusun kıyılarda ve büyük şehirlerde yoğunlaşmasının temel nedeni aşağıdakilerden hangisidir?",
     "options": [
       "Sanayi, ticaret ve iş olanaklarının fazla olması",
@@ -3363,6 +4113,9 @@
     "id": "cog24",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "İnsanların yaşadıkları yerden başka bir yere yerleşmek amacıyla yer değiştirmesine ne ad verilir?",
     "options": [
       "Nüfus sayımı",
@@ -3378,6 +4131,9 @@
     "id": "cog25",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Bir ülkede doğum oranı binde 18, ölüm oranı binde 6 ise doğal nüfus artış hızı kaçtır?",
     "options": [
       "Binde 24",
@@ -3393,6 +4149,9 @@
     "id": "cog26",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Hakkari ve çevresinde nüfusun seyrek olmasının temel nedeni aşağıdakilerden hangisidir?",
     "options": [
       "Deniz kıyısında bulunması",
@@ -3408,6 +4167,9 @@
     "id": "cog27",
     "subject": "Coğrafya",
     "topic": "Türkiye'nin Bölgeleri",
+    "cipTopics": [
+      "tyt_cog|Bölgeler ve Ülkeler"
+    ],
     "text": "Türkiye kaç coğrafi bölgeye ayrılmıştır?",
     "options": [
       "7",
@@ -3423,6 +4185,9 @@
     "id": "cog28",
     "subject": "Coğrafya",
     "topic": "Türkiye'nin Bölgeleri",
+    "cipTopics": [
+      "ayt_cog|Türkiye'de Ekonomi"
+    ],
     "text": "Türkiye'de fındık ve çay üretiminin en fazla yapıldığı bölge hangisidir?",
     "options": [
       "Marmara Bölgesi",
@@ -3438,6 +4203,9 @@
     "id": "cog29",
     "subject": "Coğrafya",
     "topic": "Türkiye'nin Bölgeleri",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Türkiye'nin en az yağış alan bölgesi hangisidir?",
     "options": [
       "Karadeniz Bölgesi",
@@ -3468,6 +4236,9 @@
     "id": "cog31",
     "subject": "Coğrafya",
     "topic": "Türkiye'nin Bölgeleri",
+    "cipTopics": [
+      "ayt_cog|Türkiye'de Ekonomi"
+    ],
     "text": "GAP (Güneydoğu Anadolu Projesi) kapsamında başlıca hangi akarsulardan yararlanılmaktadır?",
     "options": [
       "Fırat ve Dicle",
@@ -3498,6 +4269,9 @@
     "id": "mat38",
     "subject": "Matematik",
     "topic": "Sayılar",
+    "cipTopics": [
+      "lgs_mat|Çarpanlar ve Katlar"
+    ],
     "text": "24 sayısının pozitif bölenlerinin sayısı kaçtır?",
     "options": [
       "6",
@@ -3513,6 +4287,9 @@
     "id": "mat39",
     "subject": "Matematik",
     "topic": "Sayılar",
+    "cipTopics": [
+      "tyt_mat|Rasyonel Sayılar"
+    ],
     "text": "0,5 + 0,25 · 4 işleminin sonucu kaçtır?",
     "options": [
       "0,75",
@@ -3528,6 +4305,10 @@
     "id": "mat40",
     "subject": "Matematik",
     "topic": "Sayılar",
+    "cipTopics": [
+      "lgs_mat|Çarpanlar ve Katlar",
+      "tyt_mat|EBOB - EKOK"
+    ],
     "text": "12 ile 18 sayılarının en küçük ortak katı (EKOK) kaçtır?",
     "options": [
       "6",
@@ -3543,6 +4324,9 @@
     "id": "mat41",
     "subject": "Matematik",
     "topic": "Sayılar",
+    "cipTopics": [
+      "tyt_mat|Sayı Basamakları"
+    ],
     "text": "Rakamları birbirinden farklı üç basamaklı en büyük çift sayı kaçtır?",
     "options": [
       "976",
@@ -3558,6 +4342,9 @@
     "id": "mat42",
     "subject": "Matematik",
     "topic": "Sayılar",
+    "cipTopics": [
+      "tyt_mat|Bölme ve Bölünebilme"
+    ],
     "text": "a ve b birer rakam olmak üzere dört basamaklı 3a5b sayısı hem 5 hem de 9 ile tam bölünebilmektedir. a'nın alabileceği değerlerin toplamı kaçtır?",
     "options": [
       "1",
@@ -3573,6 +4360,9 @@
     "id": "mat43",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "lgs_mat|Doğrusal Denklemler"
+    ],
     "text": "x/3 + 2 = 6 denkleminin çözümü kaçtır?",
     "options": [
       "8",
@@ -3588,6 +4378,9 @@
     "id": "mat44",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "lgs_mat|Cebirsel İfadeler ve Özdeşlikler"
+    ],
     "text": "a = 3 ve b = −2 için 2a² − b ifadesinin değeri kaçtır?",
     "options": [
       "14",
@@ -3603,6 +4396,10 @@
     "id": "mat45",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "lgs_mat|Cebirsel İfadeler ve Özdeşlikler",
+      "tyt_mat|Çarpanlara Ayırma"
+    ],
     "text": "(x + 3)² ifadesinin açılımı aşağıdakilerden hangisidir?",
     "options": [
       "x² + 6x + 9",
@@ -3618,6 +4415,9 @@
     "id": "mat46",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "lgs_mat|Doğrusal Denklemler"
+    ],
     "text": "3(x − 2) − 2(x + 1) = 4 denkleminin çözümü kaçtır?",
     "options": [
       "4",
@@ -3633,6 +4433,9 @@
     "id": "mat47",
     "subject": "Matematik",
     "topic": "Cebir ve Denklemler",
+    "cipTopics": [
+      "ayt_mat|İkinci Dereceden Denklemler"
+    ],
     "text": "x² − 4x + k = 0 denkleminin birbirine eşit (çakışık) iki kökü olması için k kaç olmalıdır?",
     "options": [
       "2",
@@ -3648,6 +4451,9 @@
     "id": "mat48",
     "subject": "Matematik",
     "topic": "Fonksiyonlar",
+    "cipTopics": [
+      "tyt_mat|Fonksiyonlar"
+    ],
     "text": "f(x) = 5 − 2x ise f(−1) kaçtır?",
     "options": [
       "−7",
@@ -3663,6 +4469,9 @@
     "id": "mat49",
     "subject": "Matematik",
     "topic": "Fonksiyonlar",
+    "cipTopics": [
+      "tyt_mat|Fonksiyonlar"
+    ],
     "text": "f(x) = 4x + 1 olmak üzere f(x) = 13 eşitliğini sağlayan x değeri kaçtır?",
     "options": [
       "3",
@@ -3678,6 +4487,9 @@
     "id": "mat50",
     "subject": "Matematik",
     "topic": "Fonksiyonlar",
+    "cipTopics": [
+      "tyt_mat|Fonksiyonlar"
+    ],
     "text": "f(x) = x² + 2x ve g(x) = x − 1 ise (g∘f)(2) kaçtır?",
     "options": [
       "3",
@@ -3693,6 +4505,9 @@
     "id": "mat51",
     "subject": "Matematik",
     "topic": "Fonksiyonlar",
+    "cipTopics": [
+      "tyt_mat|Fonksiyonlar"
+    ],
     "text": "f(x) = ax + 3 fonksiyonunda f(2) = 11 ise a kaçtır?",
     "options": [
       "2",
@@ -3708,6 +4523,9 @@
     "id": "mat52",
     "subject": "Matematik",
     "topic": "Fonksiyonlar",
+    "cipTopics": [
+      "tyt_mat|Fonksiyonlar"
+    ],
     "text": "x ≠ 3 olmak üzere f(x) = (2x + 1) / (x − 3) fonksiyonu için f⁻¹(3) kaçtır?",
     "options": [
       "−4",
@@ -3723,6 +4541,9 @@
     "id": "mat53",
     "subject": "Matematik",
     "topic": "Geometri",
+    "cipTopics": [
+      "tyt_geo|Çokgenler ve Dörtgenler"
+    ],
     "text": "Bir kenarı 7 cm olan karenin alanı kaç cm²'dir?",
     "options": [
       "14",
@@ -3738,6 +4559,9 @@
     "id": "mat54",
     "subject": "Matematik",
     "topic": "Geometri",
+    "cipTopics": [
+      "tyt_geo|Doğruda ve Üçgende Açılar"
+    ],
     "text": "Bütünler iki açıdan biri 65° ise diğeri kaç derecedir?",
     "options": [
       "25",
@@ -3753,6 +4577,10 @@
     "id": "mat55",
     "subject": "Matematik",
     "topic": "Geometri",
+    "cipTopics": [
+      "lgs_mat|Üçgenler",
+      "tyt_geo|Özel Üçgenler"
+    ],
     "text": "Bir dik üçgende hipotenüsün uzunluğu 13 cm, dik kenarlardan biri 5 cm ise diğer dik kenar kaç cm'dir?",
     "options": [
       "8",
@@ -3768,6 +4596,9 @@
     "id": "mat56",
     "subject": "Matematik",
     "topic": "Geometri",
+    "cipTopics": [
+      "tyt_geo|Çokgenler ve Dörtgenler"
+    ],
     "text": "Bir dış açısı 40° olan düzgün çokgen kaç kenarlıdır?",
     "options": [
       "8",
@@ -3783,6 +4614,10 @@
     "id": "mat57",
     "subject": "Matematik",
     "topic": "Geometri",
+    "cipTopics": [
+      "lgs_mat|Geometrik Cisimler",
+      "tyt_geo|Katı Cisimler"
+    ],
     "text": "Ayrıtları 2 cm, 3 cm ve 4 cm olan dikdörtgenler prizmasının yüzey alanı kaç cm²'dir?",
     "options": [
       "24",
@@ -3798,6 +4633,9 @@
     "id": "mat58",
     "subject": "Matematik",
     "topic": "Olasılık ve İstatistik",
+    "cipTopics": [
+      "tyt_mat|Veri - İstatistik"
+    ],
     "text": "4, 7, 7, 9, 7, 3 veri grubunun tepe değeri (modu) kaçtır?",
     "options": [
       "4",
@@ -3813,6 +4651,10 @@
     "id": "mat59",
     "subject": "Matematik",
     "topic": "Olasılık ve İstatistik",
+    "cipTopics": [
+      "lgs_mat|Basit Olayların Olma Olasılığı",
+      "tyt_mat|Olasılık"
+    ],
     "text": "Bir zar atıldığında üst yüze 4'ten büyük bir sayı gelme olasılığı kaçtır?",
     "options": [
       "1/3",
@@ -3828,6 +4670,9 @@
     "id": "mat60",
     "subject": "Matematik",
     "topic": "Olasılık ve İstatistik",
+    "cipTopics": [
+      "tyt_mat|Permütasyon - Kombinasyon"
+    ],
     "text": "4 kişi yan yana bir sıraya kaç farklı şekilde dizilebilir?",
     "options": [
       "4",
@@ -3843,6 +4688,9 @@
     "id": "mat61",
     "subject": "Matematik",
     "topic": "Olasılık ve İstatistik",
+    "cipTopics": [
+      "tyt_mat|Veri - İstatistik"
+    ],
     "text": "12, 5, 20, 8, 15 veri grubunun açıklığı kaçtır?",
     "options": [
       "8",
@@ -3858,6 +4706,9 @@
     "id": "mat62",
     "subject": "Matematik",
     "topic": "Olasılık ve İstatistik",
+    "cipTopics": [
+      "tyt_mat|Olasılık"
+    ],
     "text": "İki zar birlikte atıldığında üst yüzlerdeki sayıların toplamının 7 olma olasılığı kaçtır?",
     "options": [
       "1/6",
@@ -3873,6 +4724,9 @@
     "id": "mat63",
     "subject": "Matematik",
     "topic": "Problemler",
+    "cipTopics": [
+      "tyt_mat|Problemler"
+    ],
     "text": "30 kişilik bir sınıftaki öğrencilerin %40'ı kızdır. Bu sınıfta kaç erkek öğrenci vardır?",
     "options": [
       "12",
@@ -3888,6 +4742,9 @@
     "id": "mat64",
     "subject": "Matematik",
     "topic": "Problemler",
+    "cipTopics": [
+      "tyt_mat|Problemler"
+    ],
     "text": "Ardışık üç doğal sayının toplamı 48 ise bu sayıların en büyüğü kaçtır?",
     "options": [
       "15",
@@ -3903,6 +4760,9 @@
     "id": "mat65",
     "subject": "Matematik",
     "topic": "Problemler",
+    "cipTopics": [
+      "tyt_mat|Problemler"
+    ],
     "text": "Bir annenin yaşı kızının yaşının 4 katıdır. 5 yıl sonra annenin yaşı kızının yaşının 3 katı olacaktır. Kızın bugünkü yaşı kaçtır?",
     "options": [
       "8",
@@ -3918,6 +4778,9 @@
     "id": "mat66",
     "subject": "Matematik",
     "topic": "Problemler",
+    "cipTopics": [
+      "tyt_mat|Problemler"
+    ],
     "text": "Maliyeti 80 TL olan bir ürün %25 kârla satılırsa satış fiyatı kaç TL olur?",
     "options": [
       "95",
@@ -3933,6 +4796,9 @@
     "id": "mat67",
     "subject": "Matematik",
     "topic": "Problemler",
+    "cipTopics": [
+      "tyt_mat|Problemler"
+    ],
     "text": "Aralarında 360 km uzaklık bulunan iki araç, saatte 70 km ve 50 km hızlarla aynı anda birbirlerine doğru yola çıkıyor. Karşılaşmadan önce aralarındaki uzaklık kaç saat sonra 120 km olur?",
     "options": [
       "1",
@@ -3948,6 +4814,10 @@
     "id": "tur34",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Sözcükte Anlam",
+    "cipTopics": [
+      "lgs_tr|Sözcükte Anlam",
+      "tyt_tr|Sözcükte Anlam"
+    ],
     "text": "Aşağıdaki sözcük çiftlerinden hangisi zıt (karşıt) anlamlıdır?",
     "options": [
       "okul - mektep",
@@ -3963,6 +4833,10 @@
     "id": "tur35",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Sözcükte Anlam",
+    "cipTopics": [
+      "lgs_tr|Sözcükte Anlam",
+      "tyt_tr|Sözcükte Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde \"tatlı\" sözcüğü mecaz anlamda kullanılmıştır?",
     "options": [
       "Yemekten sonra tatlı yedik.",
@@ -3978,6 +4852,10 @@
     "id": "tur36",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Sözcükte Anlam",
+    "cipTopics": [
+      "lgs_tr|Sözcükte Anlam",
+      "tyt_tr|Sözcükte Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde ikileme kullanılmıştır?",
     "options": [
       "Kitabını masanın üstüne bıraktı.",
@@ -3993,6 +4871,10 @@
     "id": "tur37",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Sözcükte Anlam",
+    "cipTopics": [
+      "lgs_tr|Sözcükte Anlam",
+      "tyt_tr|Sözcükte Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde \"göz\" sözcüğü yan anlamda kullanılmıştır?",
     "options": [
       "Gözüne toz kaçınca ağlamaya başladı.",
@@ -4008,6 +4890,10 @@
     "id": "tur38",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Sözcükte Anlam",
+    "cipTopics": [
+      "lgs_tr|Sözcükte Anlam",
+      "tyt_tr|Sözcükte Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde deyim kullanılmıştır?",
     "options": [
       "Sabah erkenden kalkıp kahvaltı yaptık.",
@@ -4023,6 +4909,10 @@
     "id": "tur39",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Cümlede Anlam",
+    "cipTopics": [
+      "lgs_tr|Cümlede Anlam",
+      "tyt_tr|Cümlede Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde öznel bir yargı vardır?",
     "options": [
       "Film, saat 20.00'de başlayacak.",
@@ -4038,6 +4928,10 @@
     "id": "tur40",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Cümlede Anlam",
+    "cipTopics": [
+      "lgs_tr|Cümlede Anlam",
+      "tyt_tr|Cümlede Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde karşılaştırma yapılmıştır?",
     "options": [
       "Kar yağdığı için okullar tatil edildi.",
@@ -4053,6 +4947,10 @@
     "id": "tur41",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Cümlede Anlam",
+    "cipTopics": [
+      "lgs_tr|Cümlede Anlam",
+      "tyt_tr|Cümlede Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde abartma (mübalağa) vardır?",
     "options": [
       "Çantasını alıp hızla evden çıktı.",
@@ -4068,6 +4966,10 @@
     "id": "tur42",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Cümlede Anlam",
+    "cipTopics": [
+      "lgs_tr|Cümlede Anlam",
+      "tyt_tr|Cümlede Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde olasılık (ihtimal) anlamı vardır?",
     "options": [
       "Akşam yemeğinden sonra yürüyüşe çıktık.",
@@ -4083,6 +4985,10 @@
     "id": "tur43",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Cümlede Anlam",
+    "cipTopics": [
+      "lgs_tr|Cümlede Anlam",
+      "tyt_tr|Cümlede Anlam"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde ön yargı vardır?",
     "options": [
       "Onun yazdığı kitabı okumadım ama kesinlikle sıkıcıdır.",
@@ -4098,6 +5004,10 @@
     "id": "tur44",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Paragrafta Anlam",
+    "cipTopics": [
+      "lgs_tr|Paragrafta Anlam",
+      "tyt_tr|Paragraf"
+    ],
     "text": "Bir paragrafta \"Bu metin neyden söz ediyor?\" sorusunun cevabı aşağıdakilerden hangisidir?",
     "options": [
       "Ana düşünce",
@@ -4113,6 +5023,10 @@
     "id": "tur45",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Paragrafta Anlam",
+    "cipTopics": [
+      "lgs_tr|Paragrafta Anlam",
+      "tyt_tr|Paragraf"
+    ],
     "text": "\"Arılar, çiçekten çiçeğe konarak bitkilerin tozlaşmasını sağlar. Bu sayede pek çok meyve ve sebzenin oluşumuna katkıda bulunurlar. Arıların azalması, tarımsal üretimin de azalması anlamına gelir.\" Bu parçanın konusu aşağıdakilerden hangisidir?",
     "options": [
       "Bal üretiminin aşamaları",
@@ -4128,6 +5042,10 @@
     "id": "tur46",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Paragrafta Anlam",
+    "cipTopics": [
+      "lgs_tr|Paragrafta Anlam",
+      "tyt_tr|Paragraf"
+    ],
     "text": "Aşağıdaki cümlelerden hangisi bir paragrafın giriş cümlesi olmaya en uygundur?",
     "options": [
       "Bu nedenle her gün düzenli olarak yürüyüş yapmalıyız.",
@@ -4143,6 +5061,10 @@
     "id": "tur47",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Paragrafta Anlam",
+    "cipTopics": [
+      "lgs_tr|Paragrafta Anlam",
+      "tyt_tr|Paragraf"
+    ],
     "text": "\"Yazar, kitaplarını yazmadan önce uzun süre araştırma yapar; anlatacağı şehirlerin sokaklarını dolaşır, insanlarla konuşur. Ancak bu süreçte topladığı bilgilerin yalnızca küçük bir kısmını romanlarına aktarır.\" Bu parçadan yazarla ilgili aşağıdakilerden hangisi çıkarılabilir?",
     "options": [
       "Eserlerini yazmadan önce kapsamlı bir hazırlık yapar.",
@@ -4158,6 +5080,10 @@
     "id": "tur48",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Paragrafta Anlam",
+    "cipTopics": [
+      "lgs_tr|Paragrafta Anlam",
+      "tyt_tr|Paragraf"
+    ],
     "text": "\"Köyün girişinde, gövdesi yılların yükünü taşıyan yaşlı bir çınar vardı. Dalları kerpiç evlerin damlarına kadar uzanır, geniş yaprakları yaz günlerinde serin bir gölge oluştururdu. Ağacın dibindeki taş çeşmeden buz gibi bir su akardı.\" Bu parçada ağırlıklı olarak kullanılan anlatım biçimi hangisidir?",
     "options": [
       "Tartışma",
@@ -4173,6 +5099,10 @@
     "id": "tur49",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Yazım Kuralları",
+    "cipTopics": [
+      "lgs_tr|Yazım Kuralları",
+      "tyt_tr|Yazım Kuralları"
+    ],
     "text": "Aşağıdaki sözcüklerden hangisi yanlış yazılmıştır?",
     "options": [
       "yanlış",
@@ -4188,6 +5118,10 @@
     "id": "tur50",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Yazım Kuralları",
+    "cipTopics": [
+      "lgs_tr|Yazım Kuralları",
+      "tyt_tr|Yazım Kuralları"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde \"mi\" soru ekinin yazımı yanlıştır?",
     "options": [
       "Bu kitabı sen mi aldın?",
@@ -4203,6 +5137,10 @@
     "id": "tur51",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Yazım Kuralları",
+    "cipTopics": [
+      "lgs_tr|Yazım Kuralları",
+      "tyt_tr|Yazım Kuralları"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır?",
     "options": [
       "Bahçede hanımeli kokusu vardı.",
@@ -4218,6 +5156,10 @@
     "id": "tur52",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Yazım Kuralları",
+    "cipTopics": [
+      "lgs_tr|Yazım Kuralları",
+      "tyt_tr|Yazım Kuralları"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde kısaltmaya getirilen ekin yazımı yanlıştır?",
     "options": [
       "TDK'ya yeni bir sözlük önerisi gönderildi.",
@@ -4233,6 +5175,10 @@
     "id": "tur53",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Yazım Kuralları",
+    "cipTopics": [
+      "lgs_tr|Yazım Kuralları",
+      "tyt_tr|Yazım Kuralları"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde bitişik ya da ayrı yazılması gereken bir sözcükle ilgili yazım yanlışı yapılmıştır?",
     "options": [
       "Bu konuda birkaç önerim var.",
@@ -4248,6 +5194,10 @@
     "id": "tur54",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Noktalama İşaretleri",
+    "cipTopics": [
+      "lgs_tr|Noktalama İşaretleri",
+      "tyt_tr|Noktalama İşaretleri"
+    ],
     "text": "Aşağıdaki cümlelerden hangisinin sonuna ünlem işareti (!) konmalıdır?",
     "options": [
       "Eyvah, otobüsü kaçırdık",
@@ -4263,6 +5213,10 @@
     "id": "tur55",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Noktalama İşaretleri",
+    "cipTopics": [
+      "lgs_tr|Noktalama İşaretleri",
+      "tyt_tr|Noktalama İşaretleri"
+    ],
     "text": "Sıra bildiren sayılar rakamla yazılırken (örneğin \"3. sınıf\") rakamdan sonra hangi noktalama işareti kullanılır?",
     "options": [
       "Virgül",
@@ -4278,6 +5232,10 @@
     "id": "tur56",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Noktalama İşaretleri",
+    "cipTopics": [
+      "lgs_tr|Noktalama İşaretleri",
+      "tyt_tr|Noktalama İşaretleri"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde virgül, hitap (seslenme) sözünden sonra kullanılmıştır?",
     "options": [
       "Sevgili arkadaşlar, bugün yeni bir konuya başlıyoruz.",
@@ -4293,6 +5251,10 @@
     "id": "tur57",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Noktalama İşaretleri",
+    "cipTopics": [
+      "lgs_tr|Noktalama İşaretleri",
+      "tyt_tr|Noktalama İşaretleri"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde kesme işareti (') doğru kullanılmıştır?",
     "options": [
       "Ankara'ya yarın gideceğiz.",
@@ -4308,6 +5270,10 @@
     "id": "tur58",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Noktalama İşaretleri",
+    "cipTopics": [
+      "lgs_tr|Noktalama İşaretleri",
+      "tyt_tr|Noktalama İşaretleri"
+    ],
     "text": "Aşağıdaki cümlelerin hangisinde noktalı virgül (;) doğru kullanılmıştır?",
     "options": [
       "Yarın sabah; erkenden yola çıkacağız.",
@@ -4323,6 +5289,9 @@
     "id": "tur59",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Edebi Türler",
+    "cipTopics": [
+      "lgs_tr|Metin Türleri"
+    ],
     "text": "Yazarın yaşadığı ya da tanık olduğu olayları, günü gününe ve tarih belirterek yazdığı türe ne ad verilir?",
     "options": [
       "Anı",
@@ -4338,6 +5307,9 @@
     "id": "tur60",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Edebi Türler",
+    "cipTopics": [
+      "lgs_tr|Metin Türleri"
+    ],
     "text": "Hayvanların ve bitkilerin konuşturulduğu, sonunda bir ders (öğüt) verilen kısa anlatı türüne ne ad verilir?",
     "options": [
       "Destan",
@@ -4353,6 +5325,9 @@
     "id": "tur61",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Edebi Türler",
+    "cipTopics": [
+      "lgs_tr|Metin Türleri"
+    ],
     "text": "Bir konudaki görüşlerin kanıtlara dayanılarak bilimsel ve nesnel bir dille anlatıldığı düşünce yazısı türü hangisidir?",
     "options": [
       "Makale",
@@ -4368,6 +5343,9 @@
     "id": "tur62",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Edebi Türler",
+    "cipTopics": [
+      "lgs_tr|Metin Türleri"
+    ],
     "text": "Gezilip görülen yerlerin doğal güzelliklerini, tarihî yapılarını ve insanlarını anlatan yazı türüne ne ad verilir?",
     "options": [
       "Eleştiri",
@@ -4383,6 +5361,9 @@
     "id": "tur63",
     "subject": "Türk Dili ve Edebiyatı",
     "topic": "Edebi Türler",
+    "cipTopics": [
+      "ayt_edb|Servet-i Fünun ve Fecr-i Ati"
+    ],
     "text": "Aşağıdaki romanlardan hangisi Halit Ziya Uşaklıgil'e aittir?",
     "options": [
       "Sinekli Bakkal",
@@ -4398,6 +5379,9 @@
     "id": "fiz34",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet"
+    ],
     "text": "Sabit 15 m/s hızla hareket eden bir araç 20 saniyede kaç metre yol alır?",
     "options": [
       "35",
@@ -4413,6 +5397,9 @@
     "id": "fiz35",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet"
+    ],
     "text": "Kütlesi 50 kg olan bir cismin Dünya'daki ağırlığı kaç N'dur? (g = 10 m/s²)",
     "options": [
       "5",
@@ -4428,6 +5415,9 @@
     "id": "fiz36",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet"
+    ],
     "text": "Bir cisme aynı doğrultuda fakat zıt yönlü 30 N ve 18 N büyüklüğünde iki kuvvet uygulanıyor. Cisme etki eden net kuvvetin büyüklüğü kaç N'dur?",
     "options": [
       "12",
@@ -4443,6 +5433,10 @@
     "id": "fiz37",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet",
+      "ayt_fiz|Vektörler ve Bağıl Hareket"
+    ],
     "text": "Birbirine dik 6 N ve 8 N büyüklüğündeki iki kuvvetin bileşkesinin büyüklüğü kaç N'dur?",
     "options": [
       "2",
@@ -4458,6 +5452,10 @@
     "id": "fiz38",
     "subject": "Fizik",
     "topic": "Kuvvet ve Hareket",
+    "cipTopics": [
+      "tyt_fiz|Hareket ve Kuvvet",
+      "ayt_fiz|Newton'un Hareket Yasaları"
+    ],
     "text": "Yatay düzlemde durmakta olan 2 kg kütleli bir cisme 10 N büyüklüğünde yatay bir kuvvet uygulanıyor. Cisimle düzlem arasındaki sürtünme kuvveti 4 N olduğuna göre cismin 3 saniye sonraki hızı kaç m/s olur?",
     "options": [
       "6",
@@ -4473,6 +5471,9 @@
     "id": "fiz39",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "Bir duvarı tüm gücüyle ittiği hâlde yerinden oynatamayan bir kişinin duvar üzerinde fiziksel anlamda yaptığı iş için ne söylenebilir?",
     "options": [
       "Uyguladığı kuvvete eşittir.",
@@ -4488,6 +5489,9 @@
     "id": "fiz40",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "Gücü 50 W olan bir lamba 1 dakika boyunca çalışırsa kaç J enerji harcar?",
     "options": [
       "50",
@@ -4503,6 +5507,9 @@
     "id": "fiz41",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "Bir cismin hızı 2 katına çıkarılırsa kinetik enerjisi kaç katına çıkar?",
     "options": [
       "2",
@@ -4518,6 +5525,9 @@
     "id": "fiz42",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "Bir makineye verilen 800 J enerjinin 600 J'ü faydalı işe dönüşüyorsa makinenin verimi yüzde kaçtır?",
     "options": [
       "%75",
@@ -4533,6 +5543,9 @@
     "id": "fiz43",
     "subject": "Fizik",
     "topic": "İş, Güç ve Enerji",
+    "cipTopics": [
+      "tyt_fiz|İş, Güç ve Enerji"
+    ],
     "text": "Kütlesi 2 kg olan bir cisim yerden 20 m/s hızla düşey yukarı doğru atılıyor. Hava direnci önemsiz olduğuna göre cisim en fazla kaç metre yükselir? (g = 10 m/s²)",
     "options": [
       "2",
@@ -4548,6 +5561,9 @@
     "id": "fiz44",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "Bir devrede iki nokta arasındaki potansiyel farkını (gerilimi) ölçmek için kullanılan araç hangisidir?",
     "options": [
       "Ampermetre",
@@ -4563,6 +5579,9 @@
     "id": "fiz45",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "Elektrik akımının SI birimi nedir?",
     "options": [
       "Amper",
@@ -4578,6 +5597,9 @@
     "id": "fiz46",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "Bir iletkenden 4 A akım geçerken iletkenin uçları arasındaki gerilim 24 V ise iletkenin direnci kaç Ω'dur?",
     "options": [
       "6",
@@ -4593,6 +5615,9 @@
     "id": "fiz47",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "Gücü 2000 W olan bir ısıtıcı 3 saat çalıştırılıyor. Harcanan elektrik enerjisi kaç kWh'tir?",
     "options": [
       "2",
@@ -4608,6 +5633,9 @@
     "id": "fiz48",
     "subject": "Fizik",
     "topic": "Elektrik",
+    "cipTopics": [
+      "tyt_fiz|Elektrik ve Manyetizma"
+    ],
     "text": "2 Ω, 3 Ω ve 6 Ω'luk üç direnç birbirine paralel bağlanıyor. Eşdeğer direnç kaç Ω'dur?",
     "options": [
       "1",
@@ -4623,6 +5651,10 @@
     "id": "fiz49",
     "subject": "Fizik",
     "topic": "Basınç",
+    "cipTopics": [
+      "lgs_fen|Basınç",
+      "tyt_fiz|Basınç ve Kaldırma Kuvveti"
+    ],
     "text": "Ağırlığı değişmeyen bir katı cismin zemine temas eden yüzey alanı küçültülürse cismin zemine uyguladığı basınç nasıl değişir?",
     "options": [
       "Azalır",
@@ -4638,6 +5670,10 @@
     "id": "fiz50",
     "subject": "Fizik",
     "topic": "Basınç",
+    "cipTopics": [
+      "lgs_fen|Basınç",
+      "tyt_fiz|Basınç ve Kaldırma Kuvveti"
+    ],
     "text": "Açık hava basıncını ilk kez deneyle ölçen bilim insanı kimdir?",
     "options": [
       "Torricelli",
@@ -4653,6 +5689,10 @@
     "id": "fiz51",
     "subject": "Fizik",
     "topic": "Basınç",
+    "cipTopics": [
+      "lgs_fen|Basınç",
+      "tyt_fiz|Basınç ve Kaldırma Kuvveti"
+    ],
     "text": "Ağırlığı 600 N olan bir öğrencinin ayakkabılarının yere toplam temas alanı 0,03 m²'dir. Öğrencinin zemine uyguladığı basınç kaç Pa'dır?",
     "options": [
       "18",
@@ -4668,6 +5708,9 @@
     "id": "fiz52",
     "subject": "Fizik",
     "topic": "Basınç",
+    "cipTopics": [
+      "tyt_fiz|Basınç ve Kaldırma Kuvveti"
+    ],
     "text": "Sıvı içinde tamamen batmış bir cisme etki eden kaldırma kuvveti aşağıdakilerden hangisine bağlı değildir?",
     "options": [
       "Cismin sıvı içinde bulunduğu derinliğe",
@@ -4683,6 +5726,10 @@
     "id": "fiz53",
     "subject": "Fizik",
     "topic": "Basınç",
+    "cipTopics": [
+      "lgs_fen|Basınç",
+      "tyt_fiz|Basınç ve Kaldırma Kuvveti"
+    ],
     "text": "Bir su cenderesinde küçük pistonun kesit alanı 10 cm², büyük pistonun kesit alanı 200 cm²'dir. Küçük pistona 50 N'luk kuvvet uygulanırsa büyük pistona etki eden kuvvet kaç N olur? (Pistonların ağırlığı ve sürtünmeler önemsizdir.)",
     "options": [
       "2,5",
@@ -4698,6 +5745,9 @@
     "id": "fiz54",
     "subject": "Fizik",
     "topic": "Işık",
+    "cipTopics": [
+      "tyt_fiz|Optik"
+    ],
     "text": "Işığın boşluktaki hızı yaklaşık kaç m/s'dir?",
     "options": [
       "340",
@@ -4713,6 +5763,9 @@
     "id": "fiz55",
     "subject": "Fizik",
     "topic": "Işık",
+    "cipTopics": [
+      "tyt_fiz|Optik"
+    ],
     "text": "Kendiliğinden ışık yayan cisimlere ne ad verilir?",
     "options": [
       "Işık kaynağı",
@@ -4728,6 +5781,9 @@
     "id": "fiz56",
     "subject": "Fizik",
     "topic": "Işık",
+    "cipTopics": [
+      "tyt_fiz|Optik"
+    ],
     "text": "Gölge oluşumu ışığın hangi özelliğiyle açıklanır?",
     "options": [
       "Işığın kırılması",
@@ -4743,6 +5799,9 @@
     "id": "fiz57",
     "subject": "Fizik",
     "topic": "Işık",
+    "cipTopics": [
+      "tyt_fiz|Optik"
+    ],
     "text": "Çukur aynaya odak noktasından geçerek gelen bir ışın, aynada yansıdıktan sonra nasıl ilerler?",
     "options": [
       "Asal eksene paralel",
@@ -4758,6 +5817,9 @@
     "id": "fiz58",
     "subject": "Fizik",
     "topic": "Işık",
+    "cipTopics": [
+      "tyt_fiz|Optik"
+    ],
     "text": "Aralarındaki açı 60° olan iki düz aynanın arasına konan bir cismin bu aynalarda toplam kaç görüntüsü oluşur?",
     "options": [
       "3",
@@ -4773,6 +5835,9 @@
     "id": "kim35",
     "subject": "Kimya",
     "topic": "Madde ve Özellikleri",
+    "cipTopics": [
+      "tyt_kim|Kimya Bilimi"
+    ],
     "text": "Aşağıdakilerden hangisi bir bileşiktir?",
     "options": [
       "Oksijen (O₂)",
@@ -4788,6 +5853,10 @@
     "id": "kim36",
     "subject": "Kimya",
     "topic": "Madde ve Özellikleri",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Maddenin Halleri"
+    ],
     "text": "Katı hâldeki bir maddenin sıvı hâle geçmeden doğrudan gaz hâline geçmesine ne ad verilir?",
     "options": [
       "Buharlaşma",
@@ -4803,6 +5872,10 @@
     "id": "kim37",
     "subject": "Kimya",
     "topic": "Madde ve Özellikleri",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "Aşağıdakilerden hangisi fiziksel bir değişimdir?",
     "options": [
       "Kâğıdın yanması",
@@ -4818,6 +5891,9 @@
     "id": "kim38",
     "subject": "Kimya",
     "topic": "Madde ve Özellikleri",
+    "cipTopics": [
+      "tyt_fiz|Madde ve Özellikleri"
+    ],
     "text": "Özkütlesi 0,8 g/cm³ olan bir sıvının 250 cm³'ü kaç gramdır?",
     "options": [
       "80",
@@ -4833,6 +5909,9 @@
     "id": "kim39",
     "subject": "Kimya",
     "topic": "Madde ve Özellikleri",
+    "cipTopics": [
+      "tyt_kim|Karışımlar"
+    ],
     "text": "Kum, tuz ve sudan oluşan bir karışımdan tuzu elde etmek için sırasıyla hangi yöntemler uygulanmalıdır?",
     "options": [
       "Buharlaştırma, sonra süzme",
@@ -4848,6 +5927,9 @@
     "id": "kim40",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Atomda çekirdeğin çevresinde bulunan negatif yüklü tanecik hangisidir?",
     "options": [
       "Proton",
@@ -4863,6 +5945,9 @@
     "id": "kim41",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Periyodik sistemde 1A grubunda yer alan elementlere (hidrojen hariç) ne ad verilir?",
     "options": [
       "Alkali metaller",
@@ -4878,6 +5963,9 @@
     "id": "kim42",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Atom numarası 8 olan oksijen atomunun katmanlarındaki elektron dağılımı aşağıdakilerden hangisidir?",
     "options": [
       "2, 8",
@@ -4893,6 +5981,9 @@
     "id": "kim43",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "X²⁺ iyonunda 18 elektron bulunmaktadır. X elementinin atom numarası kaçtır?",
     "options": [
       "16",
@@ -4908,6 +5999,9 @@
     "id": "kim44",
     "subject": "Kimya",
     "topic": "Atom ve Periyodik Sistem",
+    "cipTopics": [
+      "tyt_kim|Atom ve Periyodik Sistem"
+    ],
     "text": "Atom numarası 19 olan potasyum (K) elementinin periyodik sistemdeki yeri neresidir?",
     "options": [
       "3. periyot, 1A grubu",
@@ -4923,6 +6017,9 @@
     "id": "kim45",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "Aşağıdaki kimyasal türlerden hangisi moleküldür?",
     "options": [
       "O₂",
@@ -4938,6 +6035,9 @@
     "id": "kim46",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "İki ametal atomu arasında elektronların ortaklaşa kullanılmasıyla oluşan bağ hangisidir?",
     "options": [
       "Kovalent bağ",
@@ -4953,6 +6053,9 @@
     "id": "kim47",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "Aşağıdaki moleküllerden hangisinde apolar kovalent bağ bulunur?",
     "options": [
       "HCl",
@@ -4968,6 +6071,9 @@
     "id": "kim48",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "Ca²⁺ ve Cl⁻ iyonlarından oluşan bileşiğin formülü aşağıdakilerden hangisidir?",
     "options": [
       "CaCl₂",
@@ -4983,6 +6089,9 @@
     "id": "kim49",
     "subject": "Kimya",
     "topic": "Kimyasal Türler",
+    "cipTopics": [
+      "tyt_kim|Kimyasal Türler Arası Etkileşimler"
+    ],
     "text": "Metalik bağ ile ilgili aşağıdakilerden hangisi doğrudur?",
     "options": [
       "İki ametal atomu arasında elektron ortaklaşmasıyla oluşur.",
@@ -4998,6 +6107,10 @@
     "id": "kim50",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Kimyanın Temel Kanunları"
+    ],
     "text": "Bir kimyasal tepkimede tepkimeye giren maddelere ne ad verilir?",
     "options": [
       "Girenler (reaktifler)",
@@ -5013,6 +6126,10 @@
     "id": "kim51",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Kimyanın Temel Kanunları"
+    ],
     "text": "Aşağıdaki olaylardan hangisinde kimyasal tepkime gerçekleşir?",
     "options": [
       "Mumun yanması",
@@ -5028,6 +6145,9 @@
     "id": "kim52",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "tyt_kim|Kimyanın Temel Kanunları"
+    ],
     "text": "N₂ + H₂ → NH₃ tepkimesi en küçük tam sayılarla denkleştirildiğinde H₂'nin katsayısı kaç olur?",
     "options": [
       "1",
@@ -5043,6 +6163,9 @@
     "id": "kim53",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "tyt_kim|Kimyanın Temel Kanunları"
+    ],
     "text": "Normal koşullarda (0 °C, 1 atm) 2 mol ideal gaz kaç litre hacim kaplar?",
     "options": [
       "2",
@@ -5058,6 +6181,9 @@
     "id": "kim54",
     "subject": "Kimya",
     "topic": "Kimyasal Tepkimeler",
+    "cipTopics": [
+      "tyt_kim|Kimyanın Temel Kanunları"
+    ],
     "text": "2H₂ + O₂ → 2H₂O tepkimesine göre 8 g H₂ gazının tamamen tepkimeye girmesiyle kaç gram su oluşur? (H = 1, O = 16)",
     "options": [
       "18",
@@ -5073,6 +6199,10 @@
     "id": "kim55",
     "subject": "Kimya",
     "topic": "Asitler ve Bazlar",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Asitler, Bazlar ve Tuzlar"
+    ],
     "text": "Asitlerin mavi turnusol kâğıdına etkisi nasıldır?",
     "options": [
       "Renk değiştirmez.",
@@ -5088,6 +6218,10 @@
     "id": "kim56",
     "subject": "Kimya",
     "topic": "Asitler ve Bazlar",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Asitler, Bazlar ve Tuzlar"
+    ],
     "text": "25 °C'de pH değeri 7 olan saf su için aşağıdakilerden hangisi doğrudur?",
     "options": [
       "Asidiktir.",
@@ -5103,6 +6237,10 @@
     "id": "kim57",
     "subject": "Kimya",
     "topic": "Asitler ve Bazlar",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Asitler, Bazlar ve Tuzlar"
+    ],
     "text": "Aşağıdakilerden hangisi günlük hayatta kullanılan asidik bir maddedir?",
     "options": [
       "Sirke",
@@ -5118,6 +6256,10 @@
     "id": "kim58",
     "subject": "Kimya",
     "topic": "Asitler ve Bazlar",
+    "cipTopics": [
+      "lgs_fen|Madde ve Endüstri",
+      "tyt_kim|Asitler, Bazlar ve Tuzlar"
+    ],
     "text": "Mide asidinin fazlalığından kaynaklanan yanmayı gidermek için kullanılan antiasit ilaçlar hangi özelliktedir?",
     "options": [
       "Bazik",
@@ -5133,6 +6275,9 @@
     "id": "kim59",
     "subject": "Kimya",
     "topic": "Asitler ve Bazlar",
+    "cipTopics": [
+      "tyt_kim|Asitler, Bazlar ve Tuzlar"
+    ],
     "text": "Aşağıdaki metallerden hangisi seyreltik HCl çözeltisiyle tepkimeye girerek H₂ gazı açığa çıkarmaz?",
     "options": [
       "Zn",
@@ -5148,6 +6293,9 @@
     "id": "biy33",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre ve Organeller"
+    ],
     "text": "Hücrenin yönetim merkezi olan ve kalıtım materyalini taşıyan yapı hangisidir?",
     "options": [
       "Ribozom",
@@ -5163,6 +6311,9 @@
     "id": "biy34",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre ve Organeller"
+    ],
     "text": "Sindirim enzimleri içeren ve hücre içi sindirimden sorumlu olan organel hangisidir?",
     "options": [
       "Golgi cisimciği",
@@ -5178,6 +6329,9 @@
     "id": "biy35",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre Bölünmeleri"
+    ],
     "text": "Vücut hücreleri 2n = 8 kromozomlu olan bir canlıda mayoz bölünme sonucu oluşan hücrelerin her birinde kaç kromozom bulunur?",
     "options": [
       "2",
@@ -5193,6 +6347,9 @@
     "id": "biy36",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre Bölünmeleri"
+    ],
     "text": "Aşağıdakilerden hangisi insanda mitoz bölünmenin görevlerinden biri değildir?",
     "options": [
       "Sperm ve yumurta hücrelerinin oluşması",
@@ -5208,6 +6365,9 @@
     "id": "biy37",
     "subject": "Biyoloji",
     "topic": "Hücre ve Hücre Bölünmeleri",
+    "cipTopics": [
+      "tyt_bio|Hücre Bölünmeleri"
+    ],
     "text": "Mitoz bölünmede sitoplazma bölünmesi (sitokinez) ile ilgili aşağıdakilerden hangisi doğrudur?",
     "options": [
       "Bitki hücrelerinde boğumlanmayla, hayvan hücrelerinde ara lamel oluşumuyla gerçekleşir.",
@@ -5223,6 +6383,9 @@
     "id": "biy38",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "Aşağıdaki canlılardan hangisi memeliler sınıfında yer alır?",
     "options": [
       "Penguen",
@@ -5238,6 +6401,9 @@
     "id": "biy39",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "Mantarlar âleminde yer alan ve hamurun mayalanmasında kullanılan canlı hangisidir?",
     "options": [
       "Öglena",
@@ -5253,6 +6419,9 @@
     "id": "biy40",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "Kurbağa hangi omurgalı sınıfında yer alır?",
     "options": [
       "Sürüngenler",
@@ -5268,6 +6437,9 @@
     "id": "biy41",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "Çok hücreli, ökaryot, hücre duvarında selüloz bulunan ve fotosentezle kendi besinini üreten canlılar hangi âlemde yer alır?",
     "options": [
       "Mantarlar",
@@ -5283,6 +6455,9 @@
     "id": "biy42",
     "subject": "Biyoloji",
     "topic": "Canlıların Sınıflandırılması",
+    "cipTopics": [
+      "tyt_bio|Canlıların Sınıflandırılması"
+    ],
     "text": "Sınıflandırmada alt kategorilerden üst kategorilere (türden âleme) doğru çıkıldıkça aşağıdakilerden hangisi gerçekleşir?",
     "options": [
       "Canlılar arasındaki benzerlik azalır.",
@@ -5298,6 +6473,10 @@
     "id": "biy43",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "lgs_fen|Enerji Dönüşümleri ve Çevre Bilimi",
+      "ayt_bio|Canlılarda Enerji Dönüşümleri"
+    ],
     "text": "Bitkilerin fotosentez yapabilmesi için gerekli olan yeşil renkli pigment hangisidir?",
     "options": [
       "Hemoglobin",
@@ -5313,6 +6492,10 @@
     "id": "biy44",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "tyt_bio|Canlıların Temel Bileşenleri",
+      "ayt_bio|Canlılarda Enerji Dönüşümleri"
+    ],
     "text": "Hücrelerde enerji gerektiren olaylarda doğrudan kullanılan enerji molekülü hangisidir?",
     "options": [
       "DNA",
@@ -5328,6 +6511,9 @@
     "id": "biy45",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "ayt_bio|Sindirim, Dolaşım ve Solunum"
+    ],
     "text": "İnsanda karbonhidratların kimyasal sindirimi ilk olarak nerede başlar?",
     "options": [
       "Ağız",
@@ -5343,6 +6529,10 @@
     "id": "biy46",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "lgs_fen|Enerji Dönüşümleri ve Çevre Bilimi",
+      "ayt_bio|Canlılarda Enerji Dönüşümleri"
+    ],
     "text": "Fotosentezde kullanılan inorganik ham maddeler aşağıdakilerden hangisidir?",
     "options": [
       "Oksijen ve glikoz",
@@ -5358,6 +6548,9 @@
     "id": "biy47",
     "subject": "Biyoloji",
     "topic": "Solunum ve Beslenme",
+    "cipTopics": [
+      "ayt_bio|Canlılarda Enerji Dönüşümleri"
+    ],
     "text": "Maya hücrelerinde gerçekleşen etil alkol fermantasyonu sonucunda glikozdan oluşan ürünler aşağıdakilerden hangisidir?",
     "options": [
       "Etil alkol, CO₂ ve ATP",
@@ -5373,6 +6566,9 @@
     "id": "biy48",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "tyt_bio|Ekosistem Ekolojisi"
+    ],
     "text": "Aşağıdakilerden hangisi ekosistemin canlı (biyotik) bileşenlerindendir?",
     "options": [
       "Toprak",
@@ -5388,6 +6584,9 @@
     "id": "biy49",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "tyt_bio|Ekosistem Ekolojisi"
+    ],
     "text": "Besinini kendisi üretemeyip dışarıdan hazır olarak alan canlılara ne ad verilir?",
     "options": [
       "Ototrof",
@@ -5403,6 +6602,9 @@
     "id": "biy50",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "ayt_bio|Komünite ve Popülasyon Ekolojisi"
+    ],
     "text": "İki tür arasındaki ilişkide bir türün yarar sağladığı, diğer türün ise bu ilişkiden ne yarar ne zarar gördüğü ilişki türü hangisidir?",
     "options": [
       "Mutualizm",
@@ -5418,6 +6620,10 @@
     "id": "biy51",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "lgs_fen|Enerji Dönüşümleri ve Çevre Bilimi",
+      "tyt_bio|Ekosistem Ekolojisi"
+    ],
     "text": "Karbon döngüsünde atmosferdeki karbondioksit miktarını azaltan olay hangisidir?",
     "options": [
       "Fotosentez",
@@ -5433,6 +6639,10 @@
     "id": "biy52",
     "subject": "Biyoloji",
     "topic": "Ekosistem",
+    "cipTopics": [
+      "lgs_fen|Enerji Dönüşümleri ve Çevre Bilimi",
+      "tyt_bio|Ekosistem Ekolojisi"
+    ],
     "text": "Bir besin piramidinde üreticilerde 10.000 kJ enerji bulunmaktadır. Her basamakta enerjinin yaklaşık %10'unun bir üst basamağa aktarıldığı kabul edilirse ikincil tüketicilere aktarılan enerji kaç kJ olur?",
     "options": [
       "1",
@@ -5448,6 +6658,10 @@
     "id": "tar33",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Uyanış",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Sivas Kongresi hangi yıl toplanmıştır?",
     "options": [
       "1918",
@@ -5463,6 +6677,10 @@
     "id": "tar34",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Bir Destan: Ya İstiklal Ya Ölüm",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Kurtuluş Savaşı'nda Doğu Cephesi'nde Ermenilere karşı mücadeleyi yöneten komutan kimdir?",
     "options": [
       "Kâzım Karabekir",
@@ -5478,6 +6696,10 @@
     "id": "tar35",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Bir Destan: Ya İstiklal Ya Ölüm",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Kurtuluş Savaşı sırasında Fransa ile imzalanan ve Güney Cephesi'ni kapatan antlaşma hangisidir?",
     "options": [
       "Ankara Antlaşması",
@@ -5493,6 +6715,10 @@
     "id": "tar36",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Uyanış",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Misak-ı Millî kararları hangi meclis tarafından kabul edilmiştir?",
     "options": [
       "Birinci TBMM",
@@ -5508,6 +6734,10 @@
     "id": "tar37",
     "subject": "Tarih",
     "topic": "Kurtuluş Savaşı",
+    "cipTopics": [
+      "lgs_ink|Milli Bir Destan: Ya İstiklal Ya Ölüm",
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "Sakarya Meydan Muharebesi öncesinde ordunun ihtiyaçlarını karşılamak amacıyla Mustafa Kemal'in Başkomutan sıfatıyla yayımladığı emirler hangisidir?",
     "options": [
       "Tekalif-i Milliye Emirleri",
@@ -5523,6 +6753,10 @@
     "id": "tar38",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Türkiye Cumhuriyeti'nin ilk cumhurbaşkanı kimdir?",
     "options": [
       "İsmet İnönü",
@@ -5538,6 +6772,10 @@
     "id": "tar39",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Ankara hangi yıl başkent ilan edilmiştir?",
     "options": [
       "1920",
@@ -5553,6 +6791,10 @@
     "id": "tar40",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Soyadı Kanunu hangi yıl kabul edilmiştir?",
     "options": [
       "1926",
@@ -5568,6 +6810,9 @@
     "id": "tar41",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "tyt_tar|Milli Mücadele"
+    ],
     "text": "TBMM'nin 1921'de kabul ettiği ilk anayasa hangisidir?",
     "options": [
       "Kanun-i Esasi",
@@ -5583,6 +6828,10 @@
     "id": "tar42",
     "subject": "Tarih",
     "topic": "TBMM ve Cumhuriyet",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Türk kadınlarına belediye seçimlerinde seçme ve seçilme hakkı hangi yıl tanınmıştır?",
     "options": [
       "1926",
@@ -5598,6 +6847,10 @@
     "id": "tar43",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Atatürk'ün temel ilkelerinin sayısı kaçtır?",
     "options": [
       "5",
@@ -5613,6 +6866,10 @@
     "id": "tar44",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Toplumun çağdaş uygarlık düzeyine ulaşması için yapılan yeniliklerin korunmasını ve sürekli yenileşmeyi öngören ilke hangisidir?",
     "options": [
       "Devletçilik",
@@ -5628,6 +6885,10 @@
     "id": "tar45",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Kanun önünde herkesin eşit olmasını ve hiçbir kişiye, aileye ya da sınıfa ayrıcalık tanınmamasını öngören ilke hangisidir?",
     "options": [
       "Devletçilik",
@@ -5643,6 +6904,10 @@
     "id": "tar46",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Atatürk'ün \"Ne mutlu Türküm diyene!\" sözü en çok hangi ilkesiyle ilgilidir?",
     "options": [
       "Milliyetçilik",
@@ -5658,6 +6923,10 @@
     "id": "tar47",
     "subject": "Tarih",
     "topic": "Atatürk İlkeleri",
+    "cipTopics": [
+      "lgs_ink|Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "tyt_tar|Atatürk İlke ve İnkılapları"
+    ],
     "text": "Aşağıdakilerden hangisi laiklik ilkesi doğrultusunda gerçekleştirilen bir inkılap değildir?",
     "options": [
       "Soyadı Kanunu'nun kabul edilmesi",
@@ -5673,6 +6942,11 @@
     "id": "tar48",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "lgs_ink|Milli Uyanış",
+      "tyt_tar|XX. Yüzyıl Başlarında Osmanlı",
+      "ayt_tar|I. Dünya Savaşı"
+    ],
     "text": "Birinci Dünya Savaşı hangi yıl başlamıştır?",
     "options": [
       "1912",
@@ -5688,6 +6962,10 @@
     "id": "tar49",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "lgs_ink|Atatürk'ün Ölümü ve Sonrası",
+      "ayt_tar|II. Dünya Savaşı"
+    ],
     "text": "İkinci Dünya Savaşı hangi yıl sona ermiştir?",
     "options": [
       "1939",
@@ -5703,6 +6981,10 @@
     "id": "tar50",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "lgs_ink|Atatürk'ün Ölümü ve Sonrası",
+      "ayt_tar|II. Dünya Savaşı"
+    ],
     "text": "İkinci Dünya Savaşı'nı başlatan olay olarak kabul edilen gelişme hangisidir?",
     "options": [
       "Japonya'nın Pearl Harbor'a saldırması",
@@ -5718,6 +7000,9 @@
     "id": "tar51",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "ayt_tar|I. Dünya Savaşı"
+    ],
     "text": "Birinci Dünya Savaşı'ndan sonra Almanya ile imzalanan barış antlaşması hangisidir?",
     "options": [
       "Sevr Antlaşması",
@@ -5733,6 +7018,9 @@
     "id": "tar52",
     "subject": "Tarih",
     "topic": "Dünya Savaşları",
+    "cipTopics": [
+      "ayt_tar|II. Dünya Savaşı"
+    ],
     "text": "ABD'nin İkinci Dünya Savaşı'na girmesine yol açan olay hangisidir?",
     "options": [
       "Normandiya Çıkarması",
@@ -5748,6 +7036,9 @@
     "id": "cog33",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Hava basıncını ölçmek için kullanılan araç hangisidir?",
     "options": [
       "Barometre",
@@ -5763,6 +7054,9 @@
     "id": "cog34",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Atmosferin yeryüzüne en yakın olan ve hava olaylarının görüldüğü katmanı hangisidir?",
     "options": [
       "Stratosfer",
@@ -5778,6 +7072,10 @@
     "id": "cog35",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "lgs_fen|Mevsimler ve İklim",
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Rüzgârlar genel olarak hangi yönde eser?",
     "options": [
       "Yüksek basınç alanından alçak basınç alanına",
@@ -5793,6 +7091,9 @@
     "id": "cog36",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Türkiye'de yazları sıcak ve kurak, kışları ılık ve yağışlı geçen iklim tipi hangisidir?",
     "options": [
       "Karadeniz iklimi",
@@ -5808,6 +7109,10 @@
     "id": "cog37",
     "subject": "Coğrafya",
     "topic": "İklim ve Hava Durumu",
+    "cipTopics": [
+      "lgs_fen|Mevsimler ve İklim",
+      "tyt_cog|İklim Bilgisi"
+    ],
     "text": "Ekvator'dan kutuplara doğru gidildikçe ortalama sıcaklığın azalmasının temel nedeni nedir?",
     "options": [
       "Yükseltinin artması",
@@ -5823,6 +7128,9 @@
     "id": "cog38",
     "subject": "Coğrafya",
     "topic": "Yer Şekilleri",
+    "cipTopics": [
+      "tyt_cog|Yer Şekilleri"
+    ],
     "text": "Türkiye'nin yüzölçümü en büyük ovası hangisidir?",
     "options": [
       "Konya Ovası",
@@ -5853,6 +7161,9 @@
     "id": "cog40",
     "subject": "Coğrafya",
     "topic": "Yer Şekilleri",
+    "cipTopics": [
+      "tyt_cog|Yer Şekilleri"
+    ],
     "text": "Rüzgâr aşındırmasıyla oluşan ve özellikle çöllerde görülen yer şekli hangisidir?",
     "options": [
       "Delta",
@@ -5868,6 +7179,9 @@
     "id": "cog41",
     "subject": "Coğrafya",
     "topic": "Yer Şekilleri",
+    "cipTopics": [
+      "tyt_cog|Yer Şekilleri"
+    ],
     "text": "Akarsuların menderes çizerek (kıvrılarak) aktığı yerlerde aşağıdakilerden hangisi görülür?",
     "options": [
       "Yatak eğimi azdır.",
@@ -5883,6 +7197,9 @@
     "id": "cog42",
     "subject": "Coğrafya",
     "topic": "Yer Şekilleri",
+    "cipTopics": [
+      "tyt_cog|Yer Şekilleri"
+    ],
     "text": "Türkiye'nin yer şekilleriyle ilgili aşağıdakilerden hangisi doğrudur?",
     "options": [
       "Ortalama yükseltisi Avrupa ortalamasından düşüktür.",
@@ -5898,6 +7215,9 @@
     "id": "cog43",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Cumhuriyet döneminin ilk genel nüfus sayımı hangi yıl yapılmıştır?",
     "options": [
       "1923",
@@ -5913,6 +7233,9 @@
     "id": "cog44",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Bir ülkenin sınırları içinde bir yerden başka bir yere yapılan göçe ne ad verilir?",
     "options": [
       "Dış göç",
@@ -5928,6 +7251,9 @@
     "id": "cog45",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Nüfusu 2.000.000, yüzölçümü 25.000 km² olan bir ilin aritmetik nüfus yoğunluğu kaç kişi/km²'dir?",
     "options": [
       "8",
@@ -5943,6 +7269,9 @@
     "id": "cog46",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Gelişmiş ülkelerin nüfus özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
     "options": [
       "Doğum oranı çok yüksektir.",
@@ -5958,6 +7287,9 @@
     "id": "cog47",
     "subject": "Coğrafya",
     "topic": "Nüfus",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Tarımla geçinen nüfusun tarım alanlarına bölünmesiyle bulunan değere ne ad verilir?",
     "options": [
       "Aritmetik nüfus yoğunluğu",
@@ -6003,6 +7335,9 @@
     "id": "cog50",
     "subject": "Coğrafya",
     "topic": "Türkiye'nin Bölgeleri",
+    "cipTopics": [
+      "tyt_cog|Nüfus ve Yerleşme"
+    ],
     "text": "Türkiye'de nüfus yoğunluğunun en fazla olduğu coğrafi bölge hangisidir?",
     "options": [
       "Karadeniz Bölgesi",
@@ -6033,6 +7368,9 @@
     "id": "cog52",
     "subject": "Coğrafya",
     "topic": "Türkiye'nin Bölgeleri",
+    "cipTopics": [
+      "ayt_cog|Türkiye'de Ekonomi"
+    ],
     "text": "Türkiye'de zeytin ve incir üretiminde ilk sırada yer alan coğrafi bölge hangisidir?",
     "options": [
       "Akdeniz Bölgesi",
